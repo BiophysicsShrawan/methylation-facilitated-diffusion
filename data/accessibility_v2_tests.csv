@@ -3,53 +3,53 @@ all184,W10k,d_meth_W10k,T1 meth vs access,pearson,184,0.14541527423371334,0.0488
 all184,W10k,d_meth_W10k,T1 meth vs access,spearman,184,0.013594427767925412,0.8546759494467435,negative,0.9049510052965519
 all184,W10k,meth_diff_dense10k,T1 meth vs access,pearson,184,0.2500742227912149,0.0006179389626868982,negative,0.0047669577121560724
 all184,W10k,meth_diff_dense10k,T1 meth vs access,spearman,184,0.10385761392462048,0.16061995481721383,negative,0.2891159186709849
-all184,W10k,-,T2 access vs sim dwell,pearson,184,-0.22287823814983077,0.0023578634656184405,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.014147180793710643
-all184,W10k,-,T2 access vs sim dwell,spearman,184,-0.08048972303064014,0.277417723392473,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.42801591609124406
+all184,W10k,-,T2 access vs sim dwell,pearson,184,-0.22287823814983077,0.0023578634656184405,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.014147180793710643
+all184,W10k,-,T2 access vs sim dwell,spearman,184,-0.08048972303064014,0.277417723392473,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.42801591609124406
 all184,C1k,d_meth_C1k,T1 meth vs access,pearson,181,-0.27992441671521967,0.0001353639949205133,negative,0.0014619311451415436
 all184,C1k,d_meth_C1k,T1 meth vs access,spearman,181,-0.3153542590006678,1.531432526908803e-05,negative,0.00022512835599973566
 all184,C1k,meth_diff_dense10k,T1 meth vs access,pearson,184,-0.02945531606495512,0.6914304177800129,negative,0.8116791860895805
 all184,C1k,meth_diff_dense10k,T1 meth vs access,spearman,184,-0.04204319324080394,0.5709412804286185,negative,0.7007006623442136
-all184,C1k,-,T2 access vs sim dwell,pearson,184,0.05018618886210126,0.498694152507315,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.6451981213470083
-all184,C1k,-,T2 access vs sim dwell,spearman,184,0.07302512574443967,0.32456194399233884,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.4617401134157107
+all184,C1k,-,T2 access vs sim dwell,pearson,184,0.05018618886210126,0.498694152507315,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.6451981213470083
+all184,C1k,-,T2 access vs sim dwell,spearman,184,0.07302512574443967,0.32456194399233884,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.4617401134157107
 all184,TSS1k,d_meth_TSS1k,T1 meth vs access,pearson,114,-0.4104894566929705,5.730224012637519e-06,negative,0.00022512835599973566
 all184,TSS1k,d_meth_TSS1k,T1 meth vs access,spearman,114,-0.2749600048601689,0.003069368648672453,negative,0.016574590702831245
 all184,TSS1k,meth_diff_dense10k,T1 meth vs access,pearson,115,0.2501989686631449,0.007000763522743025,negative,0.027002945016294525
 all184,TSS1k,meth_diff_dense10k,T1 meth vs access,spearman,115,0.2616428627791368,0.004734945391227429,negative,0.019668234702021628
-all184,TSS1k,-,T2 access vs sim dwell,pearson,115,-0.22624313841775287,0.015044927556138735,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.0477897698842054
-all184,TSS1k,-,T2 access vs sim dwell,spearman,115,-0.23998264025881796,0.009786601554623896,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.03302978024685565
+all184,TSS1k,-,T2 access vs sim dwell,pearson,115,-0.22624313841775287,0.015044927556138735,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.0477897698842054
+all184,TSS1k,-,T2 access vs sim dwell,spearman,115,-0.23998264025881796,0.009786601554623896,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.03302978024685565
 original53,W10k,d_meth_W10k,T1 meth vs access,pearson,53,0.14589555277786123,0.29722666447707446,negative,0.4458399967156117
 original53,W10k,d_meth_W10k,T1 meth vs access,spearman,53,-0.042009353330108044,0.765190384750142,negative,0.8432710362552585
 original53,W10k,meth_diff_dense10k,T1 meth vs access,pearson,53,0.283614543907887,0.03959217691017332,negative,0.10689887765746794
 original53,W10k,meth_diff_dense10k,T1 meth vs access,spearman,53,0.09893565553942912,0.48092244676324336,negative,0.6451981213470083
-original53,W10k,-,T2 access vs sim dwell,pearson,53,-0.204137066303224,0.1425959562212111,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.27500648699804997
-original53,W10k,-,T2 access vs sim dwell,spearman,53,-0.020158039025963557,0.8860786284470719,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.9074507901182974
+original53,W10k,-,T2 access vs sim dwell,pearson,53,-0.204137066303224,0.1425959562212111,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.27500648699804997
+original53,W10k,-,T2 access vs sim dwell,spearman,53,-0.020158039025963557,0.8860786284470719,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.9074507901182974
 original53,C1k,d_meth_C1k,T1 meth vs access,pearson,53,-0.23182379607769554,0.09486018499909422,negative,0.19701730730581107
 original53,C1k,d_meth_C1k,T1 meth vs access,spearman,53,-0.31535236252217386,0.02144318785220809,negative,0.06432956355662428
 original53,C1k,meth_diff_dense10k,T1 meth vs access,pearson,53,0.07469140567299463,0.5950453623112464,negative,0.7140544347734956
 original53,C1k,meth_diff_dense10k,T1 meth vs access,spearman,53,-0.0133849379132398,0.9242159748133716,negative,0.9242159748133716
-original53,C1k,-,T2 access vs sim dwell,pearson,53,0.02601952956039376,0.853276576001085,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.9049510052965519
-original53,C1k,-,T2 access vs sim dwell,spearman,53,0.13546202225447507,0.3334789708002355,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.4617401134157107
+original53,C1k,-,T2 access vs sim dwell,pearson,53,0.02601952956039376,0.853276576001085,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.9049510052965519
+original53,C1k,-,T2 access vs sim dwell,spearman,53,0.13546202225447507,0.3334789708002355,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.4617401134157107
 original53,TSS1k,d_meth_TSS1k,T1 meth vs access,pearson,34,-0.4396765004324803,0.009271931377475012,negative,0.03302978024685565
 original53,TSS1k,d_meth_TSS1k,T1 meth vs access,spearman,34,-0.2400305576776165,0.17151809517750322,negative,0.29877345611565076
 original53,TSS1k,meth_diff_dense10k,T1 meth vs access,pearson,34,0.3150350101834114,0.06955953523820342,negative,0.16331369142882543
 original53,TSS1k,meth_diff_dense10k,T1 meth vs access,spearman,34,0.22230710466004583,0.20635218404344755,negative,0.3303009099803232
-original53,TSS1k,-,T2 access vs sim dwell,pearson,34,-0.3241557816210739,0.06144273850478451,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.1508139945117438
-original53,TSS1k,-,T2 access vs sim dwell,spearman,34,-0.25133689839572193,0.1516149034235345,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.28231740637485736
+original53,TSS1k,-,T2 access vs sim dwell,pearson,34,-0.3241557816210739,0.06144273850478451,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.1508139945117438
+original53,TSS1k,-,T2 access vs sim dwell,spearman,34,-0.25133689839572193,0.1516149034235345,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.28231740637485736
 promoter+gene,W10k,d_meth_W10k,T1 meth vs access,pearson,83,0.14743996114205296,0.18346776361542097,negative,0.3096018511010229
 promoter+gene,W10k,d_meth_W10k,T1 meth vs access,spearman,83,0.06498467738550018,0.5594373663921356,negative,0.7007006623442136
 promoter+gene,W10k,meth_diff_dense10k,T1 meth vs access,pearson,83,0.30969689814234364,0.004384491599107648,negative,0.019668234702021628
 promoter+gene,W10k,meth_diff_dense10k,T1 meth vs access,spearman,83,0.10816086646236513,0.33040054934888274,negative,0.4617401134157107
-promoter+gene,W10k,-,T2 access vs sim dwell,pearson,83,-0.31074868291426755,0.0042461622641585895,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.019668234702021628
-promoter+gene,W10k,-,T2 access vs sim dwell,spearman,83,-0.16846479996641614,0.12790520551099274,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.2558104110219855
+promoter+gene,W10k,-,T2 access vs sim dwell,pearson,83,-0.31074868291426755,0.0042461622641585895,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.019668234702021628
+promoter+gene,W10k,-,T2 access vs sim dwell,spearman,83,-0.16846479996641614,0.12790520551099274,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.2558104110219855
 promoter+gene,C1k,d_meth_C1k,T1 meth vs access,pearson,83,-0.4636911995594845,1.0109840535733857e-05,negative,0.00022512835599973566
 promoter+gene,C1k,d_meth_C1k,T1 meth vs access,spearman,83,-0.39314050627597497,0.0002363895794176063,negative,0.0021275062147584566
 promoter+gene,C1k,meth_diff_dense10k,T1 meth vs access,pearson,83,-0.07475112307017594,0.501820761047673,negative,0.6451981213470083
 promoter+gene,C1k,meth_diff_dense10k,T1 meth vs access,spearman,83,0.015322614499811088,0.8906461458568474,negative,0.9074507901182974
-promoter+gene,C1k,-,T2 access vs sim dwell,pearson,83,0.03490050824010495,0.7541042942813672,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.8432710362552585
-promoter+gene,C1k,-,T2 access vs sim dwell,spearman,83,-0.03843247554678645,0.730128990893607,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.8388716065586124
+promoter+gene,C1k,-,T2 access vs sim dwell,pearson,83,0.03490050824010495,0.7541042942813672,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.8432710362552585
+promoter+gene,C1k,-,T2 access vs sim dwell,spearman,83,-0.03843247554678645,0.730128990893607,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.8388716065586124
 promoter+gene,TSS1k,d_meth_TSS1k,T1 meth vs access,pearson,81,-0.45857236146148483,1.6676174518498937e-05,negative,0.00022512835599973566
 promoter+gene,TSS1k,d_meth_TSS1k,T1 meth vs access,spearman,81,-0.3500225835591689,0.0013590277912544743,negative,0.009173437590967701
 promoter+gene,TSS1k,meth_diff_dense10k,T1 meth vs access,pearson,82,0.23061228715294793,0.037123007410764755,negative,0.10550749474638403
 promoter+gene,TSS1k,meth_diff_dense10k,T1 meth vs access,spearman,82,0.18727484463599656,0.0920363456965666,negative,0.19701730730581107
-promoter+gene,TSS1k,-,T2 access vs sim dwell,pearson,82,-0.19360955315519274,0.08136412754753133,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.1830692869819455
-promoter+gene,TSS1k,-,T2 access vs sim dwell,spearman,82,-0.14051871442409206,0.20796723961724053,negative (model: less methylation -> longer dwell; biology: less methylation -> more access),0.3303009099803232
+promoter+gene,TSS1k,-,T2 access vs sim dwell,pearson,82,-0.19360955315519274,0.08136412754753133,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.1830692869819455
+promoter+gene,TSS1k,-,T2 access vs sim dwell,spearman,82,-0.14051871442409206,0.20796723961724053,positive (model: less methylation -> longer dwell; biology: less methylation -> more access),0.3303009099803232

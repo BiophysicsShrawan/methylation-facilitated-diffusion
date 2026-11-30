@@ -26,7 +26,8 @@ CTCF motif: JASPAR MA0139.1. Genome: GRCh38.
 - `data/summaries/` summary JSON files with every reported statistic
 - `data/extra/` panel definitions and per-promoter accessibility values
 - `logs/` unedited console output of the reported runs
-- `figures/` final figures (PNG 600 dpi and PDF)
+- `figures/` final figures (PNG 600 dpi and PDF; Figure 1 at higher resolution)
+- `figures/si_figures/`, `figures/publication_figures/` source data plotted in Supplementary Figures S1-S4 and S6; to redraw those figures run `python3 ../code/make_supp_figures.py` inside `figures/`
 
 ## Running
 
@@ -64,8 +65,9 @@ Put the scripts and the downloaded ENCODE files in one folder and run the script
 | `generate_schematic_figure_landscape.py` | Figure 1 |
 | `make_figures_v3.py` | Figures 2, 3 and S5; confidence intervals of Table S14 |
 | `generate_validation_figures.py` | Figure 4 (accessibility) |
-| `generate_publication_figures.py` | Figure S6 and source data |
-| `generate_si_figures.py` | Figures S1-S4 |
+| `make_supp_figures.py` | Figures S1-S4 and S6 at 600 dpi, from the source data in figures/si_figures and figures/publication_figures |
+| `generate_publication_figures.py` | Source data for Figure S6 (figures/publication_figures) |
+| `generate_si_figures.py` | Source data for Figures S1-S4 (figures/si_figures) |
 | `generate_fig6.py` | Superseded genome-wide figure (now Figure 2C) |
 | `make_supp_tables.py` | Tables S8-S10 |
 | `make_supp_tables_v2.py` | Tables S11-S14 |
@@ -74,9 +76,9 @@ Put the scripts and the downloaded ENCODE files in one folder and run the script
 
 | Item | File(s) | Content |
 | --- | --- | --- |
-| S1 | `multi_locus_results_with_accessibility.csv` | 53-locus panel: coordinates, CpG counts, methylation, dwell time, fraction bound, Welch statistics |
+| S1 | `multi_locus_results_with_accessibility.csv` | 53-locus panel: coordinates, CpG counts, methylation, dwell time, fraction bound, Welch statistics (Figures S3, S4, S6A) |
 | S2 | `multi_locus_center_concentration.csv` | Positional concentration statistics and residuals (Figure S2) |
-| S3 | `multi_locus_residual_outliers.csv` | Residual-outlier test, six genes (Table S1) |
+| S3 | `multi_locus_residual_outliers.csv`, `actb_panel_size_trend.json` | Residual-outlier test, six genes (Table S1); ACTB residual significance as the control panel grew (Figure S6B) |
 | S4 | `accessibility_validation_summary.json` | Superseded peak-based accessibility correlations (Tables S3, S6) |
 | S5 | `actb_parameter_sensitivity.json` | ACTB-specific sweep before the data correction (Section S1.1) |
 | S6 | `MYC_sensitivity_sweep.json` | MYC-only parameter sweep (Figure S1) |
@@ -84,13 +86,13 @@ Put the scripts and the downloaded ENCODE files in one folder and run the script
 | S8 | `full_panel_parameter_sensitivity.json` | 53-locus parameter sweep (Table S7) |
 | S9 | `multi_locus_mannwhitney_robustness.csv` | Welch and Mann-Whitney p-values, 53 loci (Table S9) |
 | S10 | `genomewide_full_panel_results.csv` | All 184 loci (Figure 2, Table S10) |
-| S11 | `meanfield_exact.csv` | Closed-form dwell times on both landscapes, 184 loci (Figures 3, S5) |
+| S11 | `meanfield_exact.csv` | Closed-form dwell times on both landscapes, 184 loci (Figures 2C, 3, S5) |
 | S12 | `perworker_interp_locus_summary.csv`, `perworker_sparse_locus_summary.csv` | Per-locus dwell-time differences with 95% CIs on both landscapes (Table S12) |
-| S13 | `accessibility_v2_tests.csv`, `accessibility_v2_summary.json`, `followup_window_scale.csv` | Accessibility tests, positive control, window scale (Table S11) |
+| S13 | `accessibility_v2_tests.csv`, `accessibility_v2_summary.json`, `followup_window_scale.csv` | Accessibility tests, positive control, window scale (Figure 4, Table S11) |
 | S14 | `wgbs_replicates_locus.csv`, `followup_replicate_tau.csv` | WGBS replicate analysis (Table S13) |
 | S15 | `ctcf_anchored_scan.csv`, `ctcf_anchored_sim.csv` | CTCF-site scan and simulations (Table S14) |
 | S16 | `coverage_robustness_loci.csv` | Exact dwell times with every CpG and with >=5 or >=10 reads (Table S15) |
-| S17 | `ctcf_closed_form_sites.csv`, `closed_form_checks_summary.json` | Exact local occupancy at all 2,093 CTCF sites (Table S16) |
+| S17 | `ctcf_closed_form_sites.csv`, `closed_form_checks_summary.json` | Exact local occupancy at all 2,093 CTCF sites (Tables S15-S16) |
 | S18 | `ctcf_scale_sites.csv`, `ctcf_scale_profile.csv`, `ctcf_scale_summary.json` | CTCF scale profile: per-site differences at every half-width and the correlations (Figure 5, Table S17) |
 
 ## Licence and citation

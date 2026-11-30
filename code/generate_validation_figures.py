@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
-generate_validation_figures.py -- the two new main-text validation figures.
+generate_validation_figures.py -- Figure 4 of the paper (accessibility).
 
   fig4_accessibility_v2.png/.pdf  accessibility: positive control, window scale, mechanism
-  fig5_ctcf_sites.png/.pdf        CTCF sites: positive control, model vs ChIP, comparison
+  figure_ctcf() draws the first, superseded 80-site CTCF figure (fig_ctcf_80sites_first_version.png/.pdf)
+  and is not run by default: Figure 5 of the paper is drawn by ctcf_scale_followup.py.
 
 Reads only result files already produced (run in meth-data):
   accessibility_v2_summary.json, accessibility_v2_tests.csv, followup_window_scale.csv,
@@ -132,8 +133,9 @@ def figure_accessibility():
         ax.plot([ci.loc[k, 0], ci.loc[k, 1]], [i, i], color=col, lw=1.2)
         ax.scatter(b, i, s=26, color=col, marker=mk, edgecolor="white", lw=0.6, zorder=3)
         p = fit.pvalues[k]
-        ax.text(b, i - 0.22, f"β = {b:+.2f}\np = {p:.0e}".replace("e-0", "e−"), ha="center",
-                va="bottom", fontsize=6, color=INK)
+        mant, expo = f"{p:.0e}".split("e")
+        ax.text(b, i - 0.22, f"β = {b:+.2f}".replace("-", "−") + "\n" + rf"p = ${mant}\times10^{{{int(expo)}}}$",
+                ha="center", va="bottom", fontsize=6, color=INK)
     rho_t = stats.spearmanr(ws.d_meth_dense10k, ws.d_meth_tss, nan_policy="omit")[0]
     rho_r = stats.spearmanr(ws.d_meth_dense10k, ws.d_meth_rest, nan_policy="omit")[0]
     ax.set_yticks([0, 1])
@@ -259,7 +261,7 @@ def figure_ctcf():
     panel_label(ax, "C")
 
     for ext in ("png", "pdf"):
-        fig.savefig(f"fig5_ctcf_sites.{ext}")
+        fig.savefig(f"fig_ctcf_80sites_first_version.{ext}")   # superseded; Figure 5: ctcf_scale_followup.py
     plt.close(fig)
     return items
 
@@ -267,7 +269,5 @@ def figure_ctcf():
 if __name__ == "__main__":
     f = figure_accessibility()
     print("Fig 4 C coefficients:", f.params.round(3).to_dict(), f.pvalues.to_dict())
-    it = figure_ctcf()
-    for l, r_, lo, hi, *_ in it:
-        print("Fig 5 C:", l.replace("\n", " "), round(r_, 3), round(lo, 3), round(hi, 3))
-    print("Saved fig4_accessibility_v2.png/pdf, fig5_ctcf_sites.png/pdf")
+    # figure_ctcf() (superseded 80-site CTCF figure) is not run: Figure 5 comes from ctcf_scale_followup.py
+    print("Saved fig4_accessibility_v2.png/pdf")

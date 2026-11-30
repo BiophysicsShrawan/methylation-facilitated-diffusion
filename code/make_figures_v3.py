@@ -135,7 +135,11 @@ def figure_genes_vs_controls(d):
     for r in order.itertuples():
         ax.plot([r.dm, r.dm], [0, top * 1.08], color=BLUE, lw=0.9, zorder=3)
     ax.set_ylim(0, top * 1.85)
-    lines = ["{} {:.0f}th".format(r.locus, stats.percentileofscore(ctl.dm, r.dm)) for r in order.itertuples()]
+    def ordinal(v):
+        n = int(round(v))
+        return "{}{}".format(n, "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th"))
+
+    lines = ["{} {}".format(r.locus, ordinal(stats.percentileofscore(ctl.dm, r.dm))) for r in order.itertuples()]
     ax.text(0.02, 0.98, "Gene percentiles\namong controls:\n" + "\n".join(lines), transform=ax.transAxes,
             ha="left", va="top", fontsize=5.8, color=BLUE, linespacing=1.05)
     zero_line(ax)

@@ -5,7 +5,7 @@ Study-design figure (Figure 1), landscape layout.
   B  Locus panel: 6 named genes + 178 blind control loci on 23 chromosomes,
      positions taken from genomewide_full_panel_results.csv (hg38).
 
-Usage:  python generate_schematic_figure.py genomewide_full_panel_results.csv [out_prefix]
+Usage:  python generate_schematic_figure_landscape.py genomewide_full_panel_results.csv [out_prefix]
 Writes  <out_prefix>.png (600 dpi), .pdf, .tiff
 """
 import sys
@@ -132,8 +132,7 @@ for i, c in enumerate(order):
     L = HG38[c] / mb
     bx.plot([i, i], [0, L], color="#B9B9C4", lw=11.5, solid_capstyle="round", zorder=1)
     bx.plot([i, i], [0, L], color="#E6E6EC", lw=9.5, solid_capstyle="round", zorder=1.1)
-#bx.set_xlim(-0.9, n - 0.1); bx.set_ylim(268, -22)
-bx.set_xlim(-0.9, n - 0.1); bx.set_ylim(268, -42)
+bx.set_xlim(-0.9, n - 0.1); bx.set_ylim(268, -22)
 bx.set_xticks(range(n)); bx.set_xticklabels([c.replace("chr", "") for c in order], fontsize=8.5)
 bx.set_ylabel("Position (Mb, hg38)")
 bx.set_xlabel("Chromosome")
@@ -144,55 +143,31 @@ bx.tick_params(axis="x", length=0, pad=3)
 bx.grid(axis="y", color="#EEEEEE", lw=0.6, zorder=0); bx.set_axisbelow(True)
 bx.text(-0.9, -34, "", fontsize=1)
 
+GENE_COL = {"MYC": "#1F4E9C", "SOCS1": "#C2185B", "GAPDH": "#7B3FB0",
+            "ACTB": "#D62728", "CD19": "#00A6C8", "MPO": "#5B3A29"}
 LANE = {"peak_anchored": -0.42, "random_control": 0.0, "promoter_anchored": 0.42}
 for t, (lab, mk, col) in TIERS.items():
     s = d[d.tier == t]
     pos = (s.start + s.end) / 2 / mb
     xx = np.array([order.index(c) for c in s.chrom]) + LANE[t]
     bx.scatter(xx, pos, marker=mk, s=26, c=col, edgecolors="white", linewidths=0.5, zorder=3)
-'''
 g = d[d.tier == "gene"]
 for _, r in g.iterrows():
     xi, py = order.index(r.chrom), (r.start + r.end) / 2 / mb
-    bx.scatter(xi, py, s=95, c=BLUE, edgecolors="white", linewidths=1.2, zorder=6)
-    right = r.locus not in ("ACTB", "SOCS1")
-    bx.annotate(r.locus, (xi, py), xytext=((10, 0) if right else (-10, 0)), textcoords="offset points",
-                ha="left" if right else "right", va="center", fontsize=8, style="italic",
-                fontweight="bold", color=BLUE, zorder=7,
-                bbox=dict(fc="white", ec=BLUE, lw=0.6, alpha=0.92, pad=1.6, boxstyle="round,pad=0.25"))
+    bx.scatter(xi, py, s=110, c=GENE_COL[r.locus], edgecolors="white", linewidths=1.3, zorder=6)
 
-g = d[d.tier == "gene"]
-LABEL_POS = {"ACTB": (5.55, -25), "MYC": (7.35, -46), "GAPDH": (11.0, -25),
-             "SOCS1": (15.35, -25), "CD19": (16.05, -46), "MPO": (16.75, -25)}
-for _, r in g.iterrows():
-    xi, py = order.index(r.chrom), (r.start + r.end) / 2 / mb
-    bx.scatter(xi, py, s=95, c=BLUE, edgecolors="white", linewidths=1.2, zorder=6)
-    lx, ly = LABEL_POS.get(r.locus, (xi, -25))
-    bx.annotate(r.locus, (xi, py), xytext=(lx, ly), textcoords="data", ha="center", va="center",
-                fontsize=8.5, style="italic", fontweight="bold", color=BLUE, zorder=7,
-                arrowprops=dict(arrowstyle="-", color=BLUE, lw=0.8, shrinkA=6, shrinkB=5,
-                                relpos=(0.5, 0.0)),
-                bbox=dict(fc="white", ec=BLUE, lw=0.6, pad=1.4, boxstyle="round,pad=0.25"))
-'''
-
-g = d[d.tier == "gene"]
-for _, r in g.iterrows():
-    xi, py = order.index(r.chrom), (r.start + r.end) / 2 / mb
-    bx.scatter(xi, py, s=95, c=BLUE, edgecolors="white", linewidths=1.2, zorder=6)
-
-names = g.groupby("chrom")["locus"].apply(lambda s: " / ".join(s))   # chr16 -> "SOCS1 / CD19"
-for c, txt in names.items():
-    xi = order.index(c)
-    bx.plot([xi, xi], [-6, -17], color=BLUE, lw=1.0, zorder=2)        # short straight stem
-    bx.text(xi, -22, txt, ha="center", va="bottom", fontsize=8, style="italic",
-            fontweight="bold", color=BLUE, zorder=7)
-
-
-h = [Line2D([], [], marker="o", ls="", ms=9, mfc=BLUE, mec="white", label=f"Named gene (n={n_genes})")]
+h = []
 for t, (lab, mk, col) in TIERS.items():
     h.append(Line2D([], [], marker=mk, ls="", ms=6.5, mfc=col, mec="white", label=f"{lab} (n={counts.get(t, 0)})"))
-bx.legend(handles=h, loc="lower right", bbox_to_anchor=(1.0, 0.0), ncol=1, frameon=True, fontsize=8.5,
-          title="Locus class", title_fontsize=9, borderpad=0.8, framealpha=0.95, edgecolor="#DDD")
+leg1 = bx.legend(handles=h, loc="lower right", bbox_to_anchor=(1.0, 0.0), ncol=1, frameon=True, fontsize=8.5,
+          title="Control-locus class", title_fontsize=9, borderpad=0.8, framealpha=0.95, edgecolor="#DDD")
+
+bx.add_artist(leg1)
+gh = [Line2D([], [], marker="o", ls="", ms=9, mfc=GENE_COL[k], mec="white", label=k)
+      for k in ["MYC", "SOCS1", "GAPDH", "ACTB", "CD19", "MPO"]]
+bx.legend(handles=gh, loc="lower right", bbox_to_anchor=(0.60, 0.0), ncol=2, frameon=True, fontsize=8.5,
+          title="Named genes", title_fontsize=9, borderpad=0.8, framealpha=0.95, edgecolor="#DDD",
+          labelspacing=0.6, columnspacing=1.4)
 
 # ------------------------------------------------------------ panel C : composition
 cx = fig.add_subplot(gs[1, 1])
@@ -224,6 +199,6 @@ title(ax, "A", "Facilitated-diffusion model on a methylation-derived energy land
 title(bx, "B", f"{n_genes} named genes + {n_ctrl} control loci chosen blind to gene identity, across {n_chr} chromosomes")
 title(cx, "C", "Panel composition")
 
-for ext_, kw in (("png", dict(dpi=600)), ("pdf", {}), ("tiff", dict(dpi=300))):
+for ext_, kw in (("png", dict(dpi=1200)), ("pdf", {}), ("tiff", dict(dpi=1200))):
     fig.savefig(f"{out}.{ext_}", facecolor="white", **kw)
 print(f"{out}: {n_genes} genes + {n_ctrl} controls ({n_orig} original-6-chr + {n_ext} new) on {n_chr} chromosomes; tiers {counts}")
