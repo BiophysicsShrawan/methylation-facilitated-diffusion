@@ -1,0 +1,46 @@
+{
+  "tau_flat": {
+    "r_diff": 0.9819897838927426,
+    "r_abs_K562": 0.9904081146277464,
+    "r_abs_GM12878": 0.9779018368051046,
+    "sim_over_pred_median": 1.114469235423405,
+    "rmse_abs_s": 0.03239567439148895
+  },
+  "tau_eq": {
+    "r_diff": 0.9894604090874572,
+    "r_abs_K562": 0.9961448720127544,
+    "r_abs_GM12878": 0.9917602451855311,
+    "sim_over_pred_median": 0.9977302151171131,
+    "rmse_abs_s": 0.009337618102139658
+  },
+  "tau_unif": {
+    "r_diff": 0.9602207248385215,
+    "r_abs_K562": 0.9743506778316217,
+    "r_abs_GM12878": 0.9419716287572026,
+    "sim_over_pred_median": 1.246289242530377,
+    "rmse_abs_s": 0.06024508488417283
+  },
+  "sparse_vs_interp": {
+    "K562": {
+      "mean_U_interp_median": 0.5888163683631638,
+      "mean_U_sparse_median": 0.0899546557148745,
+      "U_sd_interp_median": 0.429464235700251,
+      "U_sd_sparse_median": 0.3052120583972544
+    },
+    "GM12878": {
+      "mean_U_interp_median": 0.744896385361464,
+      "mean_U_sparse_median": 0.11520693383997874,
+      "U_sd_interp_median": 0.517044184748918,
+      "U_sd_sparse_median": 0.3541384082702217
+    },
+    "predicted_sparse_diff_vs_meth_diff": {
+      "r": -0.783629357422455,
+      "p": 1.7680486457214044e-39
+    },
+    "predicted_sparse_diff_vs_interp_sim_diff": {
+      "r": 0.793368695615527
+    },
+    "predicted_sparse_diff_median_abs_s": 0.0058103642156353275,
+    "interp_sim_diff_median_abs_s": 0.0510960565080182
+  }
+}

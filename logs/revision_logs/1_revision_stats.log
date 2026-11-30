@@ -1,0 +1,27 @@
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-78v_a4_h because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+========================================================================
+CORRELATIONS (Fisher-z 95% CI)
+  gene panel                             n=  6  r=-0.883  [-0.987, -0.252]
+  controls, original 6 chromosomes       n= 47  r=-0.960  [-0.978, -0.929]
+  controls, 17 new chromosomes           n=131  r=-0.981  [-0.986, -0.973]
+  controls, all 23 chromosomes           n=178  r=-0.975  [-0.981, -0.967]
+
+ANCOVA  dwell_diff ~ meth_diff * gene
+  6 genes + 178 controls: slope diff +0.014 [-0.156, +0.183] p=0.874 (HC3 p=0.904); intercept shift -0.0087 s [-0.0247, +0.0073] p=0.286; resid SD 0.0196 s
+  6 genes + 47 controls: slope diff +0.044 [-0.160, +0.248] p=0.665 (HC3 p=0.706); intercept shift -0.0127 s [-0.0325, +0.0070] p=0.200; resid SD 0.0228 s
+  80%-power MDE at n=6 genes: intercept shift 0.025 s; slope x1.75 (median |dwell diff| in controls 0.0514 s)
+
+MEAN-FIELD (flat window)
+  simulated vs tau_flat, k562                r=0.9904
+  simulated vs tau_flat, gm12878             r=0.9779
+  simulated diff vs tau_flat diff            r=0.9820
+  simulated/flat ratio: K562 median 1.090, GM12878 median 1.140
+  OLS: sim_diff = 0.939 * flat_diff + -0.0071
+
+TEST 1 vs TEST 2 (53 loci; r(meth, dwell) = -0.956)
+  raw              Test1 r=+0.071   Test2 r=+0.013
+  rank-normalised  Test1 r=+0.350   Test2 r=-0.319
+
+LOCUS EFFECT SIZES: median |dwell diff| 0.0511 s, median approx SE 0.0103 s
+Saved revision_stats_summary.json, locus_effect_sizes.csv, fig_meanfield_check.png/pdf

@@ -1,0 +1,7 @@
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-r18r656h because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Resuming: 184 loci already in perworker_sparse.csv
+  controls n=178 r=-0.738 [-0.798, -0.663]
+  genes    n=  6 r=-0.281 [-0.890, +0.688]
+  all      n=184 r=-0.727 [-0.789, -0.651]
+  boundary: median fraction of time at a window edge = 0.0028 (max 0.0063)

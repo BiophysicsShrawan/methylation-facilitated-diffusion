@@ -1,0 +1,65 @@
+[
+  {
+    "condition": "baseline",
+    "n_genes": 6,
+    "n_controls": 47,
+    "actb_p_value": 0.0015094181622992142,
+    "actb_t_stat": -3.3793761636653334,
+    "actb_residual": -0.07404279121001112,
+    "actb_significant_bonferroni": true
+  },
+  {
+    "condition": "U_max x0.5",
+    "n_genes": 6,
+    "n_controls": 47,
+    "actb_p_value": 0.026290409648119795,
+    "actb_t_stat": -2.297565723342248,
+    "actb_residual": -0.05011705269748461,
+    "actb_significant_bonferroni": false
+  },
+  {
+    "condition": "U_max x2",
+    "n_genes": 6,
+    "n_controls": 47,
+    "actb_p_value": 0.029059027710071517,
+    "actb_t_stat": -2.2547964436218058,
+    "actb_residual": -0.07251903291044184,
+    "actb_significant_bonferroni": false
+  },
+  {
+    "condition": "k_off0 x0.5",
+    "n_genes": 6,
+    "n_controls": 47,
+    "actb_p_value": 0.14553077439003648,
+    "actb_t_stat": -1.4811667159065258,
+    "actb_residual": -0.08637698476849509,
+    "actb_significant_bonferroni": false
+  },
+  {
+    "condition": "k_off0 x2",
+    "n_genes": 6,
+    "n_controls": 47,
+    "actb_p_value": 0.09346688164477146,
+    "actb_t_stat": -1.7136931878203447,
+    "actb_residual": -0.013814772022002694,
+    "actb_significant_bonferroni": false
+  },
+  {
+    "condition": "k_on x0.5",
+    "n_genes": 6,
+    "n_controls": 47,
+    "actb_p_value": 0.0008867982145106534,
+    "actb_t_stat": -3.560872545428118,
+    "actb_residual": -0.07480472086649587,
+    "actb_significant_bonferroni": true
+  },
+  {
+    "condition": "k_on x2",
+    "n_genes": 6,
+    "n_controls": 47,
+    "actb_p_value": 0.006290825110009113,
+    "actb_t_stat": -2.866546276982831,
+    "actb_residual": -0.05698024560079076,
+    "actb_significant_bonferroni": true
+  }
+]

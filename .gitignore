@@ -1,0 +1,10 @@
+*.bed.gz
+*.bigWig
+*.bigBed
+*.tiff
+locus_cache/
+genomewide_locus_cache/
+replicate_cache/
+wgbs_extract_*.csv.gz
+__pycache__/
+*.pyc

@@ -1,0 +1,88 @@
+{
+  "A_window_scale": {
+    "n_tss_loci": 115,
+    "access_vs_meth_tss (expect -)": {
+      "n": 114,
+      "rho": -0.2749600048601689,
+      "p": 0.003069368648672453
+    },
+    "access_vs_meth_rest_of_window": {
+      "n": 115,
+      "rho": 0.30740945316815277,
+      "p": 0.0008320943360659199
+    },
+    "access_vs_meth_dense10k": {
+      "n": 115,
+      "rho": 0.2616428627791368,
+      "p": 0.004734945391227429
+    },
+    "meth_dense10k_vs_meth_tss": {
+      "n": 114,
+      "rho": 0.28947570928089755,
+      "p": 0.0017849551942195861
+    },
+    "meth_dense10k_vs_meth_rest": {
+      "n": 115,
+      "rho": 0.7342933796259765,
+      "p": 9.875494110755431e-21
+    },
+    "sim_dwell_vs_access_tss (model expects +)": {
+      "n": 115,
+      "rho": -0.23998264025881796,
+      "p": 0.009786601554623896
+    },
+    "rank_regression_access_on_tss_and_rest": {
+      "n": 114,
+      "beta_tss": -0.3524240319857256,
+      "p_tss": 7.739759461708115e-05,
+      "beta_rest": 0.3821047970719328,
+      "p_rest": 2.0429796735546712e-05
+    }
+  },
+  "B_replicates": {
+    "pairings": [
+      "dtau_K562_rep1__GM12878_rep1",
+      "dtau_K562_rep1__GM12878_rep2",
+      "dtau_K562_rep2__GM12878_rep1",
+      "dtau_K562_rep2__GM12878_rep2"
+    ],
+    "median_sd_dtau_across_pairings_s": 0.011973492055332687,
+    "median_sim_se_s": 0.01032657988314735,
+    "median_total_sd_s": 0.016166155459254254,
+    "fraction_sign_consistent": 0.9347826086956522,
+    "per_pairing": [
+      {
+        "pairing": "dtau_K562_rep1__GM12878_rep1",
+        "r_with_pairing_meth_diff": -0.9846967760564468,
+        "r_with_published_sim": 0.9894604090874572,
+        "ancova_slope_p": 0.7814994557839948,
+        "ancova_offset_s": -0.006760513259209818,
+        "ancova_offset_p": 0.2716360541921511
+      },
+      {
+        "pairing": "dtau_K562_rep1__GM12878_rep2",
+        "r_with_pairing_meth_diff": -0.9824552452024351,
+        "r_with_published_sim": 0.9455299805785027,
+        "ancova_slope_p": 0.5208122220679521,
+        "ancova_offset_s": -0.006696976801202485,
+        "ancova_offset_p": 0.31284577269991637
+      },
+      {
+        "pairing": "dtau_K562_rep2__GM12878_rep1",
+        "r_with_pairing_meth_diff": -0.9850484182631094,
+        "r_with_published_sim": 0.9843621257701536,
+        "ancova_slope_p": 0.8771052388290176,
+        "ancova_offset_s": -0.006118431573118675,
+        "ancova_offset_p": 0.30700733827660825
+      },
+      {
+        "pairing": "dtau_K562_rep2__GM12878_rep2",
+        "r_with_pairing_meth_diff": -0.9826168023507714,
+        "r_with_published_sim": 0.9430815586710252,
+        "ancova_slope_p": 0.9115207685091512,
+        "ancova_offset_s": -0.006052381483698249,
+        "ancova_offset_p": 0.3508044369086263
+      }
+    ]
+  }
+}

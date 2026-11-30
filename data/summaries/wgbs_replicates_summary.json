@@ -1,0 +1,31 @@
+{
+  "files": {
+    "K562": {
+      "1": "ENCFF660IHA",
+      "2": "ENCFF328NMN"
+    },
+    "GM12878": {
+      "1": "ENCFF570TIL",
+      "2": "ENCFF614QHA"
+    }
+  },
+  "dwell_per_meth_slope_s": -0.43444968855851246,
+  "meth_K562_rep1__meth_K562_rep2": {
+    "r": 0.9965398918504833,
+    "median_abs_dev": 0.01381086891310862
+  },
+  "meth_GM12878_rep1__meth_GM12878_rep2": {
+    "r": 0.9474614006753608,
+    "median_abs_dev": 0.04538046195380459
+  },
+  "median_abs_meth_diff_used": 0.13161608839116085,
+  "median_sd_meth_diff_across_pairings": 0.029079034069367467,
+  "fraction_loci_sign_consistent": 0.9293478260869565,
+  "median_implied_dwell_diff_sd_s": 0.01263337729501907,
+  "r_dwell_vs_meth_diff_per_pairing": [
+    -0.9742477825831308,
+    -0.9349050717099862,
+    -0.9711813638815793,
+    -0.934512570260551
+  ]
+}

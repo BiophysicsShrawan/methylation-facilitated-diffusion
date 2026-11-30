@@ -1,0 +1,24 @@
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-499yc8t4 because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+  20/184 loci (5s)
+  40/184 loci (5s)
+  60/184 loci (9s)
+  80/184 loci (17s)
+  100/184 loci (19s)
+  120/184 loci (19s)
+  140/184 loci (21s)
+  160/184 loci (21s)
+  180/184 loci (21s)
+
+Simulated (interpolated landscape) vs closed-form predictions, 184 loci
+  tau_flat  r(diff)=0.9820  r(abs) K562=0.9904 GM=0.9779  sim/pred median=1.114  RMSE=0.0324 s
+  tau_eq    r(diff)=0.9895  r(abs) K562=0.9961 GM=0.9918  sim/pred median=0.998  RMSE=0.0093 s
+  tau_unif  r(diff)=0.9602  r(abs) K562=0.9744 GM=0.9420  sim/pred median=1.246  RMSE=0.0602 s
+
+Sparse (mC-only) vs interpolated landscape
+  K562     median mean U: interp 0.589 kT, sparse 0.090 kT | median SD(U): interp 0.429, sparse 0.305
+  GM12878  median mean U: interp 0.745 kT, sparse 0.115 kT | median SD(U): interp 0.517, sparse 0.354
+  sparse tau_eq diff vs meth diff: r=-0.784; vs published sim diff: r=0.793
+  median |predicted diff|: sparse 0.0058 s vs published 0.0511 s
+
+Saved meanfield_exact.csv, meanfield_exact_summary.json

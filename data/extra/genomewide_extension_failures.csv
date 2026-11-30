@@ -1,0 +1,3 @@
+locus,chrom,tier,error
+GW_GW_RANDOM_8_chr15,chr15,random_control,No CpGs found in chr15:17309886-17319886 (cache: genomewide_locus_cache/ENCFF660IHA__chr15.csv)
+GW_GW_RANDOM_23_chr1,chr1,random_control,No CpGs found in chr1:140911569-140921569 (cache: genomewide_locus_cache/ENCFF660IHA__chr1.csv)

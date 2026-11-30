@@ -1,0 +1,42 @@
+{
+  "config": {
+    "D0_bp2_per_s": 1000000.0,
+    "D3D_bp2_per_s": 50000000.0,
+    "U_max_kT": 1.5,
+    "k_off0_per_s": 2.0,
+    "k_on_per_s": 4.0,
+    "dt_s": 1.8e-05,
+    "steps": 3333333,
+    "num_workers": 14
+  },
+  "results": [
+    {
+      "cell_line": "K562",
+      "n_workers": 14,
+      "fraction_bound_mean": 0.6208503620850362,
+      "fraction_bound_sem": 0.011909513805331869,
+      "mean_dwell_s_mean": 0.41300269443981596,
+      "mean_dwell_s_sem": 0.01502614193455126
+    },
+    {
+      "cell_line": "GM12878",
+      "n_workers": 14,
+      "fraction_bound_mean": 0.6800976680097669,
+      "fraction_bound_sem": 0.006674997263300811,
+      "mean_dwell_s_mean": 0.536442891520487,
+      "mean_dwell_s_sem": 0.014539958197431013
+    }
+  ],
+  "significance_tests": [
+    {
+      "metric": "fraction_bound",
+      "t_stat": -4.339651430912759,
+      "p_value": 0.0003045677961170557
+    },
+    {
+      "metric": "mean_dwell_time_s",
+      "t_stat": -5.903626198825605,
+      "p_value": 3.171017599350303e-06
+    }
+  ]
+}

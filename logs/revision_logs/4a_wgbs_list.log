@@ -1,0 +1,14 @@
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-ml23k93s because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+K562 (ENCSR765JPC): 4 released CpG bed file(s)
+   ENCFF867JRG  bio_reps=[1]  preferred_default=None  0.65 GB
+   ENCFF721JMB  bio_reps=[2]  preferred_default=None  0.64 GB
+   ENCFF660IHA  bio_reps=[1]  preferred_default=True  0.59 GB   <- used in manuscript
+   ENCFF328NMN  bio_reps=[2]  preferred_default=None  0.61 GB
+   single-replicate files chosen: {1: 'ENCFF660IHA', 2: 'ENCFF328NMN'}
+GM12878 (ENCSR890UQO): 4 released CpG bed file(s)
+   ENCFF279HCL  bio_reps=[1]  preferred_default=None  0.67 GB
+   ENCFF835NTC  bio_reps=[2]  preferred_default=None  0.67 GB
+   ENCFF570TIL  bio_reps=[1]  preferred_default=True  0.65 GB   <- used in manuscript
+   ENCFF614QHA  bio_reps=[2]  preferred_default=None  0.64 GB
+   single-replicate files chosen: {1: 'ENCFF570TIL', 2: 'ENCFF614QHA'}

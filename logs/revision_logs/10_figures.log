@@ -1,0 +1,8 @@
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-9ovpxo5u because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Fig 4 C coefficients: {'Intercept': 0.0, 'd_meth_tss': -0.352, 'd_meth_rest': 0.382} {'Intercept': 1.0, 'd_meth_tss': 7.739759461708218e-05, 'd_meth_rest': 2.042979673554693e-05}
+Fig 5 C: Motif methylation (sign reversed) 0.312 0.086 0.508
+Fig 5 C: Simulated local occupancy 0.278 0.042 0.479
+Fig 5 C: Simulated window dwell time 0.226 0.012 0.443
+Fig 5 C: Local occupancy, motif methylation held fixed 0.087 -0.151 0.31
+Saved fig4_accessibility_v2.png/pdf, fig5_ctcf_sites.png/pdf

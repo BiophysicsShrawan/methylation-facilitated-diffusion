@@ -1,0 +1,254 @@
+{
+  "correlations": [
+    {
+      "label": "gene panel",
+      "n": 6,
+      "r": -0.8829423136521177,
+      "ci95": [
+        -0.9871497776269561,
+        -0.251839848542619
+      ],
+      "p": 0.019751761312944618
+    },
+    {
+      "label": "controls, original 6 chromosomes",
+      "n": 47,
+      "r": -0.9599620591771038,
+      "ci95": [
+        -0.9776271371662354,
+        -0.9288508624101305
+      ],
+      "p": 1.6636813107706725e-26
+    },
+    {
+      "label": "controls, 17 new chromosomes",
+      "n": 131,
+      "r": -0.9805993995330741,
+      "ci95": [
+        -0.9862412830166204,
+        -0.9726758380956899
+      ],
+      "p": 3.6445308074176907e-93
+    },
+    {
+      "label": "controls, all 23 chromosomes",
+      "n": 178,
+      "r": -0.9750753610637888,
+      "ci95": [
+        -0.9814078545760011,
+        -0.9666223503218029
+      ],
+      "p": 5.0594877593878715e-117
+    }
+  ],
+  "ancova": [
+    {
+      "panel": "6 genes + 178 controls",
+      "n_total": 184,
+      "n_genes": 6,
+      "control_slope": -0.43417153766635697,
+      "slope_diff_gene_minus_control": 0.013653576155369954,
+      "slope_diff_ci95": [
+        -0.155652213180262,
+        0.1829593654910019
+      ],
+      "slope_diff_p": 0.8737447341895066,
+      "slope_diff_p_HC3": 0.9044990547485144,
+      "intercept_shift_s": -0.00868287111583554,
+      "intercept_shift_ci95_s": [
+        -0.024691555313054704,
+        0.0073258130813836225
+      ],
+      "intercept_shift_p": 0.28594945285617207,
+      "residual_sd_s": 0.019576882409749603
+    },
+    {
+      "panel": "6 genes + 47 controls",
+      "n_total": 53,
+      "n_genes": 6,
+      "control_slope": -0.4647896932048191,
+      "slope_diff_gene_minus_control": 0.044271731693832535,
+      "slope_diff_ci95": [
+        -0.15972366108855168,
+        0.24826712447621674
+      ],
+      "slope_diff_p": 0.6646619807665899,
+      "slope_diff_p_HC3": 0.7056538884310871,
+      "intercept_shift_s": -0.012736089418230208,
+      "intercept_shift_ci95_s": [
+        -0.032450291302611456,
+        0.006978112466151038
+      ],
+      "intercept_shift_p": 0.2003789963486374,
+      "residual_sd_s": 0.022773439980063225
+    }
+  ],
+  "min_detectable_effect": {
+    "method": "simulation from control-panel fit, 400 reps per grid point, alpha 0.05, power 0.8",
+    "intercept_shift_power": [
+      [
+        0.005,
+        0.0975
+      ],
+      [
+        0.0075,
+        0.125
+      ],
+      [
+        0.01,
+        0.2475
+      ],
+      [
+        0.0125,
+        0.3025
+      ],
+      [
+        0.015,
+        0.4775
+      ],
+      [
+        0.0175,
+        0.6175
+      ],
+      [
+        0.02,
+        0.645
+      ],
+      [
+        0.0225,
+        0.785
+      ],
+      [
+        0.025,
+        0.8475
+      ],
+      [
+        0.0275,
+        0.92
+      ],
+      [
+        0.03,
+        0.96
+      ],
+      [
+        0.0325,
+        0.97
+      ],
+      [
+        0.035,
+        0.9875
+      ],
+      [
+        0.0375,
+        0.995
+      ],
+      [
+        0.04,
+        1.0
+      ]
+    ],
+    "mde_intercept_shift_s": 0.025,
+    "slope_multiplier_power": [
+      [
+        1.25,
+        0.26
+      ],
+      [
+        1.5,
+        0.6675
+      ],
+      [
+        1.75,
+        0.9375
+      ],
+      [
+        2.0,
+        0.9975
+      ],
+      [
+        2.5,
+        1.0
+      ],
+      [
+        3.0,
+        1.0
+      ]
+    ],
+    "mde_slope_multiplier": 1.75,
+    "median_abs_dwell_diff_controls_s": 0.05143232132830535
+  },
+  "meanfield_flat": {
+    "k562": {
+      "label": "simulated vs tau_flat, k562",
+      "n": 184,
+      "r": 0.9904081146277464,
+      "ci95": [
+        0.9871844088903551,
+        0.9928238396963637
+      ],
+      "p": 2.1500276163578508e-158,
+      "sim_over_flat_median": 1.09030331879541,
+      "sim_over_flat_range": [
+        0.9496586337160176,
+        1.265635183982562
+      ]
+    },
+    "gm12878": {
+      "label": "simulated vs tau_flat, gm12878",
+      "n": 184,
+      "r": 0.9779018368051047,
+      "ci95": [
+        0.9705371540228491,
+        0.9834410756981431
+      ],
+      "p": 1.1801781610226924e-125,
+      "sim_over_flat_median": 1.1397201163743809,
+      "sim_over_flat_range": [
+        0.9682714028112503,
+        1.2867029469004134
+      ]
+    },
+    "difference": {
+      "label": "simulated diff vs tau_flat diff",
+      "n": 184,
+      "r": 0.9819897838927423,
+      "ci95": [
+        0.9759709449903127,
+        0.9865113051929385
+      ],
+      "p": 1.1683260343667693e-133,
+      "ols_slope": 0.9388876708974938,
+      "ols_intercept_s": -0.007120579494569498
+    },
+    "linear_in_meth_diff": {
+      "label": "simulated diff vs meth diff (all 184)",
+      "n": 184,
+      "r": -0.9742477825831306,
+      "ci95": [
+        -0.9806940250647179,
+        -0.9656864353428273
+      ],
+      "p": 1.1173632018155419e-119
+    }
+  },
+  "effect_sizes_note": "approximate CIs reconstructed from Welch p with df=13; exact CIs require per-worker values (optional rerun)",
+  "dwell_diff_median_abs_s": 0.0510960565080182,
+  "dwell_diff_median_se_s": 0.01032657988314738,
+  "test1_vs_test2": {
+    "r_meth_vs_dwell_53": -0.9560217828067593,
+    "rows": [
+      {
+        "accessibility": "raw",
+        "n": 53,
+        "test1_r_meth_vs_access": 0.0711838227949897,
+        "test2_r_access_vs_dwell": 0.013040257824340519
+      },
+      {
+        "accessibility": "rank-normalised",
+        "n": 53,
+        "test1_r_meth_vs_access": 0.34988656789894246,
+        "test2_r_access_vs_dwell": -0.3189124314304839
+      }
+    ]
+  }
+}

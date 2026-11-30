@@ -1,0 +1,43 @@
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-lx11ln4m because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+A. WINDOW SCALE (loci with a RefSeq TSS in the 10-kb window, n=115)
+  access_vs_meth_tss (expect -)                  rho=-0.275 p=0.00307 n=114
+  access_vs_meth_rest_of_window                  rho=+0.307 p=0.000832 n=115
+  access_vs_meth_dense10k                        rho=+0.262 p=0.00473 n=115
+  meth_dense10k_vs_meth_tss                      rho=+0.289 p=0.00178 n=114
+  meth_dense10k_vs_meth_rest                     rho=+0.734 p=9.88e-21 n=115
+  sim_dwell_vs_access_tss (model expects +)      rho=-0.240 p=0.00979 n=115
+  joint rank regression: TSS meth beta=-0.352 (p=7.74e-05); rest-of-window beta=+0.382 (p=2.04e-05)
+  chr1 done
+  chr10 done
+  chr11 done
+  chr12 done
+  chr13 done
+  chr14 done
+  chr15 done
+  chr16 done
+  chr17 done
+  chr18 done
+  chr19 done
+  chr2 done
+  chr20 done
+  chr21 done
+  chr22 done
+  chr3 done
+  chr4 done
+  chr5 done
+  chr6 done
+  chr7 done
+  chr8 done
+  chr9 done
+  chrX done
+
+B. REPLICATE PAIRINGS (closed-form tau_eq, 184 loci)
+  dtau_K562_rep1__GM12878_rep1               r(meth)=-0.985 r(sim)=+0.989  ANCOVA slope p=0.78, offset -0.0068 s p=0.27
+  dtau_K562_rep1__GM12878_rep2               r(meth)=-0.982 r(sim)=+0.946  ANCOVA slope p=0.52, offset -0.0067 s p=0.31
+  dtau_K562_rep2__GM12878_rep1               r(meth)=-0.985 r(sim)=+0.984  ANCOVA slope p=0.88, offset -0.0061 s p=0.31
+  dtau_K562_rep2__GM12878_rep2               r(meth)=-0.983 r(sim)=+0.943  ANCOVA slope p=0.91, offset -0.0061 s p=0.35
+  median SD of dwell diff across pairings 0.0120 s; simulation SE 0.0103 s; combined 0.0162 s
+  sign of dwell diff consistent across all pairings: 93.5% of loci
+
+Saved followup_window_scale.csv, followup_replicate_tau.csv, followup_summary.json

@@ -1,0 +1,1922 @@
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-w4pak1u_ because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Added 15 accessibility-informed control loci (each guaranteed to overlap a real ATAC-seq peak).
+Added 20 promoter-anchored control loci (real TSS, accessibility-confirmed) for the promoter-restricted validation.
+Using the full 47-locus control panel.
+Building/checking chromosome caches (6 needed)...
+All chromosome caches already exist for ENCFF660IHA.bed.gz -- skipping scan.
+All chromosome caches already exist for GM12878_wgbs_methylation.bed.gz -- skipping scan.
+
+======================================================================
+CONDITION 1/7: baseline
+======================================================================
+
+--- MYC (chr8:127735000-127745000) ---
+  661 CpGs (K562), 704 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.10, p=0.0046  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.42, p=0.0002  <- significant at alpha=0.05
+
+--- CDKN2A (chr9:21991000-22001000) ---
+
+--- SOCS1 (chr16:11252000-11262000) ---
+  680 CpGs (K562), 748 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.41, p=0.6844
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.72, p=0.4824
+
+--- GAPDH (chr12:6530000-6540000) ---
+  567 CpGs (K562), 620 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.82, p=0.4224
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.39, p=0.1766
+
+--- ACTB (chr7:5559000-5569000) ---
+  554 CpGs (K562), 582 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.03, p=0.3131
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.47, p=0.6426
+
+--- CD19 (chr16:28928000-28938000) ---
+  394 CpGs (K562), 405 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-3.00, p=0.0077  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-3.98, p=0.0010  <- significant at alpha=0.05
+
+--- MPO (chr17:58276000-58286000) ---
+  362 CpGs (K562), 375 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.56, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.87, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_1_chr8 (chr8:6313128-6323128) ---
+  282 CpGs (K562), 288 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=9.19, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=11.62, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_2_chr9 (chr9:2585368-2595368) ---
+  54 CpGs (K562), 54 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.35, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.59, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_3_chr7 (chr7:107057119-107067119) ---
+  159 CpGs (K562), 157 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-9.14, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-11.12, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_4_chr9 (chr9:32645635-32655635) ---
+  108 CpGs (K562), 108 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.93, p=0.0664
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.02, p=0.0056  <- significant at alpha=0.05
+
+--- RANDOM_5_chr12 (chr12:76835546-76845546) ---
+  88 CpGs (K562), 91 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.15, p=0.2634
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.55, p=0.1324
+
+--- RANDOM_6_chr7 (chr7:67162076-67172076) ---
+  203 CpGs (K562), 201 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-4.52, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-5.20, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_7_chr17 (chr17:12759022-12769022) ---
+  180 CpGs (K562), 179 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.58, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=8.29, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_8_chr9 (chr9:108277956-108287956) ---
+  131 CpGs (K562), 131 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.51, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.93, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_9_chr12 (chr12:47055897-47065897) ---
+  143 CpGs (K562), 156 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.85, p=0.0007  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.03, p=0.0007  <- significant at alpha=0.05
+
+--- RANDOM_10_chr16 (chr16:76925287-76935287) ---
+  143 CpGs (K562), 143 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.14, p=0.0003  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.50, p=0.0001  <- significant at alpha=0.05
+
+--- RANDOM_11_chr12 (chr12:52421576-52431576) ---
+  214 CpGs (K562), 214 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.55, p=0.0015  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.09, p=0.0004  <- significant at alpha=0.05
+
+--- RANDOM_12_chr8 (chr8:34074656-34084656) ---
+  114 CpGs (K562), 118 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.27, p=0.0030  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.89, p=0.0001  <- significant at alpha=0.05
+
+--- PEAK_1_chr7 (chr7:33414894-33424894) ---
+  106 CpGs (K562), 106 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=8.41, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=11.96, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_2_chr17 (chr17:49209803-49219803) ---
+  337 CpGs (K562), 358 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.63, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.72, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_3_chr12 (chr12:42476730-42486730) ---
+  456 CpGs (K562), 486 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.19, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.02, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_4_chr12 (chr12:48955482-48965482) ---
+  389 CpGs (K562), 385 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.80, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.35, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_5_chr12 (chr12:131887737-131897737) ---
+  644 CpGs (K562), 669 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.84, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.44, p=0.0002  <- significant at alpha=0.05
+
+--- PEAK_6_chr16 (chr16:12611266-12621266) ---
+  248 CpGs (K562), 253 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.04, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.39, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_7_chr7 (chr7:23229604-23239604) ---
+  214 CpGs (K562), 213 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.84, p=0.0009  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.00, p=0.0005  <- significant at alpha=0.05
+
+--- PEAK_8_chr16 (chr16:70430370-70440370) ---
+  432 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.11, p=0.2772
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.71, p=0.1002
+
+--- PEAK_9_chr17 (chr17:56847238-56857238) ---
+  172 CpGs (K562), 173 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.31, p=0.0002  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.75, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_10_chr17 (chr17:75454921-75464921) ---
+  381 CpGs (K562), 419 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.95, p=0.0073  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.20, p=0.0036  <- significant at alpha=0.05
+
+--- PEAK_11_chr16 (chr16:2746318-2756318) ---
+  659 CpGs (K562), 702 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.82, p=0.0092  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.01, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_12_chr12 (chr12:24198316-24208316) ---
+  130 CpGs (K562), 129 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=12.70, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=11.34, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_13_chr7 (chr7:149085074-149095074) ---
+  610 CpGs (K562), 598 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.89, p=0.3841
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.80, p=0.0832
+
+--- PEAK_14_chr7 (chr7:74170019-74180019) ---
+  536 CpGs (K562), 554 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.15, p=0.2625
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.45, p=0.1634
+
+--- PEAK_15_chr9 (chr9:136337554-136347554) ---
+  746 CpGs (K562), 770 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-7.37, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-9.69, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_1_chr7 (chr7:101178654-101188654) ---
+  532 CpGs (K562), 543 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.61, p=0.5472
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.21, p=0.0368  <- significant at alpha=0.05
+
+--- PROM_2_chr8 (chr8:124839092-124849092) ---
+  215 CpGs (K562), 222 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-5.55, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-6.88, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_3_chr16 (chr16:229655-239655) ---
+  692 CpGs (K562), 711 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.84, p=0.0801
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.93, p=0.0688
+
+--- PROM_4_chr7 (chr7:76978201-76988201) ---
+  216 CpGs (K562), 283 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.10, p=0.0046  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.03, p=0.0004  <- significant at alpha=0.05
+
+--- PROM_5_chr9 (chr9:92126034-92136034) ---
+  187 CpGs (K562), 194 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.85, p=0.4032
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.65, p=0.1113
+
+--- PROM_6_chr8 (chr8:106722194-106732194) ---
+  108 CpGs (K562), 110 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.63, p=0.5379
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.34, p=0.1911
+
+--- PROM_7_chr9 (chr9:137616511-137626511) ---
+  582 CpGs (K562), 617 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.38, p=0.1830
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-2.92, p=0.0083  <- significant at alpha=0.05
+
+--- PROM_8_chr16 (chr16:86713096-86723096) ---
+  314 CpGs (K562), 314 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.86, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.39, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_9_chr17 (chr17:50864531-50874531) ---
+  586 CpGs (K562), 603 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.65, p=0.5239
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.70, p=0.4934
+
+--- PROM_10_chr16 (chr16:30918872-30928872) ---
+  573 CpGs (K562), 627 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.82, p=0.0803
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.38, p=0.7099
+
+--- PROM_11_chr8 (chr8:116871507-116881507) ---
+  269 CpGs (K562), 285 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.01, p=0.0562
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.26, p=0.0323  <- significant at alpha=0.05
+
+--- PROM_12_chr9 (chr9:14689884-14699884) ---
+  212 CpGs (K562), 248 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=8.45, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=10.98, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_13_chr17 (chr17:35112255-35122255) ---
+  439 CpGs (K562), 458 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.36, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.40, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_14_chr7 (chr7:5278009-5288009) ---
+  506 CpGs (K562), 518 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.91, p=0.0074  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.13, p=0.0003  <- significant at alpha=0.05
+
+--- PROM_15_chr16 (chr16:24532435-24542435) ---
+  480 CpGs (K562), 467 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.11, p=0.9132
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.75, p=0.4629
+
+--- PROM_16_chr7 (chr7:77792783-77802783) ---
+  459 CpGs (K562), 461 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.28, p=0.2112
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.24, p=0.8094
+
+--- PROM_17_chr9 (chr9:129711644-129721644) ---
+  569 CpGs (K562), 564 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.55, p=0.5907
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.14, p=0.0420  <- significant at alpha=0.05
+
+--- PROM_18_chr8 (chr8:85373218-85383218) ---
+  134 CpGs (K562), 136 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-3.73, p=0.0009  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-6.99, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_19_chr12 (chr12:55719384-55729384) ---
+  466 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.69, p=0.1027
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.72, p=0.0979
+
+--- PROM_20_chr17 (chr17:76729642-76739642) ---
+  656 CpGs (K562), 641 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.18, p=0.0388  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.39, p=0.1786
+  r_genes=-0.883 (p=0.0198, dir 5/6)  r_controls=-0.960 (p=0.0000, dir 46/47)  Bonferroni outliers: none
+
+======================================================================
+CONDITION 2/7: U_max x0.5
+======================================================================
+
+--- MYC (chr8:127735000-127745000) ---
+  661 CpGs (K562), 704 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.18, p=0.2481
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.98, p=0.0598
+
+--- CDKN2A (chr9:21991000-22001000) ---
+
+--- SOCS1 (chr16:11252000-11262000) ---
+  680 CpGs (K562), 748 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.98, p=0.0581
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.46, p=0.1602
+
+--- GAPDH (chr12:6530000-6540000) ---
+  567 CpGs (K562), 620 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.29, p=0.7748
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.57, p=0.5761
+
+--- ACTB (chr7:5559000-5569000) ---
+  554 CpGs (K562), 582 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.23, p=0.0345  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.71, p=0.4863
+
+--- CD19 (chr16:28928000-28938000) ---
+  394 CpGs (K562), 405 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.13, p=0.9011
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-2.08, p=0.0483  <- significant at alpha=0.05
+
+--- MPO (chr17:58276000-58286000) ---
+  362 CpGs (K562), 375 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.86, p=0.0760
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.90, p=0.0081  <- significant at alpha=0.05
+
+--- RANDOM_1_chr8 (chr8:6313128-6323128) ---
+  282 CpGs (K562), 288 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.65, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.79, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_2_chr9 (chr9:2585368-2595368) ---
+  54 CpGs (K562), 54 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.01, p=0.0582
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.49, p=0.0026  <- significant at alpha=0.05
+
+--- RANDOM_3_chr7 (chr7:107057119-107067119) ---
+  159 CpGs (K562), 157 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-3.86, p=0.0007  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-5.72, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_4_chr9 (chr9:32645635-32655635) ---
+  108 CpGs (K562), 108 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.51, p=0.1469
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.93, p=0.0657
+
+--- RANDOM_5_chr12 (chr12:76835546-76845546) ---
+  88 CpGs (K562), 91 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.31, p=0.0294  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.26, p=0.0345  <- significant at alpha=0.05
+
+--- RANDOM_6_chr7 (chr7:67162076-67172076) ---
+  203 CpGs (K562), 201 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.80, p=0.0835
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.74, p=0.0955
+
+--- RANDOM_7_chr17 (chr17:12759022-12769022) ---
+  180 CpGs (K562), 179 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.63, p=0.0013  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.88, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_8_chr9 (chr9:108277956-108287956) ---
+  131 CpGs (K562), 131 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.11, p=0.0004  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.61, p=0.0001  <- significant at alpha=0.05
+
+--- RANDOM_9_chr12 (chr12:47055897-47065897) ---
+  143 CpGs (K562), 156 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.70, p=0.0011  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.51, p=0.0001  <- significant at alpha=0.05
+
+--- RANDOM_10_chr16 (chr16:76925287-76935287) ---
+  143 CpGs (K562), 143 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.11, p=0.0046  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.80, p=0.0095  <- significant at alpha=0.05
+
+--- RANDOM_11_chr12 (chr12:52421576-52431576) ---
+  214 CpGs (K562), 214 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.39, p=0.0244  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.53, p=0.0190  <- significant at alpha=0.05
+
+--- RANDOM_12_chr8 (chr8:34074656-34084656) ---
+  114 CpGs (K562), 118 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.30, p=0.2060
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.46, p=0.0219  <- significant at alpha=0.05
+
+--- PEAK_1_chr7 (chr7:33414894-33424894) ---
+  106 CpGs (K562), 106 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.97, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=9.16, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_2_chr17 (chr17:49209803-49219803) ---
+  337 CpGs (K562), 358 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.03, p=0.0537
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.58, p=0.0022  <- significant at alpha=0.05
+
+--- PEAK_3_chr12 (chr12:42476730-42486730) ---
+  456 CpGs (K562), 486 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.23, p=0.0351  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.30, p=0.0035  <- significant at alpha=0.05
+
+--- PEAK_4_chr12 (chr12:48955482-48965482) ---
+  389 CpGs (K562), 385 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.23, p=0.0037  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.84, p=0.0087  <- significant at alpha=0.05
+
+--- PEAK_5_chr12 (chr12:131887737-131897737) ---
+  644 CpGs (K562), 669 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.63, p=0.0142  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.52, p=0.0184  <- significant at alpha=0.05
+
+--- PEAK_6_chr16 (chr16:12611266-12621266) ---
+  248 CpGs (K562), 253 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.09, p=0.0468  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.37, p=0.0025  <- significant at alpha=0.05
+
+--- PEAK_7_chr7 (chr7:23229604-23239604) ---
+  214 CpGs (K562), 213 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.68, p=0.1053
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.37, p=0.0255  <- significant at alpha=0.05
+
+--- PEAK_8_chr16 (chr16:70430370-70440370) ---
+  432 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.53, p=0.1383
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.07, p=0.0501
+
+--- PEAK_9_chr17 (chr17:56847238-56857238) ---
+  172 CpGs (K562), 173 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.03, p=0.0524
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.99, p=0.0005  <- significant at alpha=0.05
+
+--- PEAK_10_chr17 (chr17:75454921-75464921) ---
+  381 CpGs (K562), 419 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.44, p=0.6646
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.67, p=0.5117
+
+--- PEAK_11_chr16 (chr16:2746318-2756318) ---
+  659 CpGs (K562), 702 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.26, p=0.8004
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.67, p=0.1078
+
+--- PEAK_12_chr12 (chr12:24198316-24208316) ---
+  130 CpGs (K562), 129 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.47, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.62, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_13_chr7 (chr7:149085074-149095074) ---
+  610 CpGs (K562), 598 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.98, p=0.3362
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.06, p=0.3005
+
+--- PEAK_14_chr7 (chr7:74170019-74180019) ---
+  536 CpGs (K562), 554 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.24, p=0.8096
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.16, p=0.8755
+
+--- PEAK_15_chr9 (chr9:136337554-136347554) ---
+  746 CpGs (K562), 770 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-4.55, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-6.17, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_1_chr7 (chr7:101178654-101188654) ---
+  532 CpGs (K562), 543 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.84, p=0.0091  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.33, p=0.0003  <- significant at alpha=0.05
+
+--- PROM_2_chr8 (chr8:124839092-124849092) ---
+  215 CpGs (K562), 222 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.76, p=0.0122  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-3.57, p=0.0014  <- significant at alpha=0.05
+
+--- PROM_3_chr16 (chr16:229655-239655) ---
+  692 CpGs (K562), 711 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.42, p=0.1665
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.20, p=0.0368  <- significant at alpha=0.05
+
+--- PROM_4_chr7 (chr7:76978201-76988201) ---
+  216 CpGs (K562), 283 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.66, p=0.5164
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.72, p=0.0967
+
+--- PROM_5_chr9 (chr9:92126034-92136034) ---
+  187 CpGs (K562), 194 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.02, p=0.9834
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.47, p=0.6398
+
+--- PROM_6_chr8 (chr8:106722194-106732194) ---
+  108 CpGs (K562), 110 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.50, p=0.1466
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.33, p=0.0289  <- significant at alpha=0.05
+
+--- PROM_7_chr9 (chr9:137616511-137626511) ---
+  582 CpGs (K562), 617 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.34, p=0.7353
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.91, p=0.3737
+
+--- PROM_8_chr16 (chr16:86713096-86723096) ---
+  314 CpGs (K562), 314 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.94, p=0.0007  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.81, p=0.0001  <- significant at alpha=0.05
+
+--- PROM_9_chr17 (chr17:50864531-50874531) ---
+  586 CpGs (K562), 603 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.80, p=0.4349
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.50, p=0.1473
+
+--- PROM_10_chr16 (chr16:30918872-30928872) ---
+  573 CpGs (K562), 627 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.17, p=0.8695
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.72, p=0.4808
+
+--- PROM_11_chr8 (chr8:116871507-116881507) ---
+  269 CpGs (K562), 285 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.41, p=0.0237  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.86, p=0.0746
+
+--- PROM_12_chr9 (chr9:14689884-14699884) ---
+  212 CpGs (K562), 248 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.97, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.37, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_13_chr17 (chr17:35112255-35122255) ---
+  439 CpGs (K562), 458 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.72, p=0.0011  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.86, p=0.0085  <- significant at alpha=0.05
+
+--- PROM_14_chr7 (chr7:5278009-5288009) ---
+  506 CpGs (K562), 518 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.90, p=0.0078  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.51, p=0.0019  <- significant at alpha=0.05
+
+--- PROM_15_chr16 (chr16:24532435-24542435) ---
+  480 CpGs (K562), 467 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.04, p=0.3122
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.81, p=0.0833
+
+--- PROM_16_chr7 (chr7:77792783-77802783) ---
+  459 CpGs (K562), 461 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.05, p=0.9587
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.08, p=0.2897
+
+--- PROM_17_chr9 (chr9:129711644-129721644) ---
+  569 CpGs (K562), 564 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.41, p=0.1719
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.67, p=0.0130  <- significant at alpha=0.05
+
+--- PROM_18_chr8 (chr8:85373218-85383218) ---
+  134 CpGs (K562), 136 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.19, p=0.0379  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-3.06, p=0.0051  <- significant at alpha=0.05
+
+--- PROM_19_chr12 (chr12:55719384-55729384) ---
+  466 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.58, p=0.5698
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.46, p=0.6512
+
+--- PROM_20_chr17 (chr17:76729642-76739642) ---
+  656 CpGs (K562), 641 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.20, p=0.0372  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.28, p=0.2117
+  r_genes=-0.841 (p=0.0360, dir 6/6)  r_controls=-0.937 (p=0.0000, dir 44/47)  Bonferroni outliers: none
+
+======================================================================
+CONDITION 3/7: U_max x2
+======================================================================
+
+--- MYC (chr8:127735000-127745000) ---
+  661 CpGs (K562), 704 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.31, p=0.0003  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.22, p=0.0003  <- significant at alpha=0.05
+
+--- CDKN2A (chr9:21991000-22001000) ---
+
+--- SOCS1 (chr16:11252000-11262000) ---
+  680 CpGs (K562), 748 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.48, p=0.6361
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.49, p=0.6261
+
+--- GAPDH (chr12:6530000-6540000) ---
+  567 CpGs (K562), 620 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.91, p=0.0670
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-2.42, p=0.0231  <- significant at alpha=0.05
+
+--- ACTB (chr7:5559000-5569000) ---
+  554 CpGs (K562), 582 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.66, p=0.0133  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.86, p=0.3978
+
+--- CD19 (chr16:28928000-28938000) ---
+  394 CpGs (K562), 405 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-8.59, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-8.90, p=0.0000  <- significant at alpha=0.05
+
+--- MPO (chr17:58276000-58286000) ---
+  362 CpGs (K562), 375 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.47, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=9.14, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_1_chr8 (chr8:6313128-6323128) ---
+  282 CpGs (K562), 288 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=17.57, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=19.05, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_2_chr9 (chr9:2585368-2595368) ---
+  54 CpGs (K562), 54 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=10.09, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=12.82, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_3_chr7 (chr7:107057119-107067119) ---
+  159 CpGs (K562), 157 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-15.92, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-15.11, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_4_chr9 (chr9:32645635-32655635) ---
+  108 CpGs (K562), 108 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.86, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.21, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_5_chr12 (chr12:76835546-76845546) ---
+  88 CpGs (K562), 91 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.68, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.34, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_6_chr7 (chr7:67162076-67172076) ---
+  203 CpGs (K562), 201 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-7.02, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-7.42, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_7_chr17 (chr17:12759022-12769022) ---
+  180 CpGs (K562), 179 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=8.64, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=11.06, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_8_chr9 (chr9:108277956-108287956) ---
+  131 CpGs (K562), 131 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.37, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.56, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_9_chr12 (chr12:47055897-47065897) ---
+  143 CpGs (K562), 156 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.37, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.53, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_10_chr16 (chr16:76925287-76935287) ---
+  143 CpGs (K562), 143 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.54, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.60, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_11_chr12 (chr12:52421576-52431576) ---
+  214 CpGs (K562), 214 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.49, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.53, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_12_chr8 (chr8:34074656-34084656) ---
+  114 CpGs (K562), 118 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.78, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=8.18, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_1_chr7 (chr7:33414894-33424894) ---
+  106 CpGs (K562), 106 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=20.25, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=20.50, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_2_chr17 (chr17:49209803-49219803) ---
+  337 CpGs (K562), 358 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=10.47, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=10.22, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_3_chr12 (chr12:42476730-42486730) ---
+  456 CpGs (K562), 486 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.23, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.49, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_4_chr12 (chr12:48955482-48965482) ---
+  389 CpGs (K562), 385 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.95, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.09, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_5_chr12 (chr12:131887737-131897737) ---
+  644 CpGs (K562), 669 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.36, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.14, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_6_chr16 (chr16:12611266-12621266) ---
+  248 CpGs (K562), 253 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=9.80, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=9.69, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_7_chr7 (chr7:23229604-23239604) ---
+  214 CpGs (K562), 213 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.01, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.54, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_8_chr16 (chr16:70430370-70440370) ---
+  432 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.41, p=0.6819
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.58, p=0.1290
+
+--- PEAK_9_chr17 (chr17:56847238-56857238) ---
+  172 CpGs (K562), 173 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.83, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=9.31, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_10_chr17 (chr17:75454921-75464921) ---
+  381 CpGs (K562), 419 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.45, p=0.6579
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.49, p=0.6314
+
+--- PEAK_11_chr16 (chr16:2746318-2756318) ---
+  659 CpGs (K562), 702 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.48, p=0.0019  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.27, p=0.0003  <- significant at alpha=0.05
+
+--- PEAK_12_chr12 (chr12:24198316-24208316) ---
+  130 CpGs (K562), 129 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=20.61, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=16.34, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_13_chr7 (chr7:149085074-149095074) ---
+  610 CpGs (K562), 598 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-3.77, p=0.0009  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-4.67, p=0.0001  <- significant at alpha=0.05
+
+--- PEAK_14_chr7 (chr7:74170019-74180019) ---
+  536 CpGs (K562), 554 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.61, p=0.0147  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-3.54, p=0.0016  <- significant at alpha=0.05
+
+--- PEAK_15_chr9 (chr9:136337554-136347554) ---
+  746 CpGs (K562), 770 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-17.87, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-16.72, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_1_chr7 (chr7:101178654-101188654) ---
+  532 CpGs (K562), 543 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.33, p=0.7478
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.58, p=0.1269
+
+--- PROM_2_chr8 (chr8:124839092-124849092) ---
+  215 CpGs (K562), 222 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-5.10, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-7.79, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_3_chr16 (chr16:229655-239655) ---
+  692 CpGs (K562), 711 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.42, p=0.0023  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.17, p=0.0003  <- significant at alpha=0.05
+
+--- PROM_4_chr7 (chr7:76978201-76988201) ---
+  216 CpGs (K562), 283 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.18, p=0.8576
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.33, p=0.7433
+
+--- PROM_5_chr9 (chr9:92126034-92136034) ---
+  187 CpGs (K562), 194 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.52, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.37, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_6_chr8 (chr8:106722194-106732194) ---
+  108 CpGs (K562), 110 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.22, p=0.8291
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.57, p=0.5774
+
+--- PROM_7_chr9 (chr9:137616511-137626511) ---
+  582 CpGs (K562), 617 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.85, p=0.0087  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-3.71, p=0.0010  <- significant at alpha=0.05
+
+--- PROM_8_chr16 (chr16:86713096-86723096) ---
+  314 CpGs (K562), 314 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=10.05, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=10.56, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_9_chr17 (chr17:50864531-50874531) ---
+  586 CpGs (K562), 603 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.86, p=0.4000
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.01, p=0.3235
+
+--- PROM_10_chr16 (chr16:30918872-30928872) ---
+  573 CpGs (K562), 627 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.11, p=0.9127
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.97, p=0.3413
+
+--- PROM_11_chr8 (chr8:116871507-116881507) ---
+  269 CpGs (K562), 285 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.95, p=0.0006  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.97, p=0.0005  <- significant at alpha=0.05
+
+--- PROM_12_chr9 (chr9:14689884-14699884) ---
+  212 CpGs (K562), 248 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=10.87, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=12.95, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_13_chr17 (chr17:35112255-35122255) ---
+  439 CpGs (K562), 458 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.98, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.32, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_14_chr7 (chr7:5278009-5288009) ---
+  506 CpGs (K562), 518 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.80, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.07, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_15_chr16 (chr16:24532435-24542435) ---
+  480 CpGs (K562), 467 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.19, p=0.2457
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.20, p=0.2425
+
+--- PROM_16_chr7 (chr7:77792783-77802783) ---
+  459 CpGs (K562), 461 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.37, p=0.7136
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.53, p=0.1377
+
+--- PROM_17_chr9 (chr9:129711644-129721644) ---
+  569 CpGs (K562), 564 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.50, p=0.1448
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.96, p=0.0604
+
+--- PROM_18_chr8 (chr8:85373218-85383218) ---
+  134 CpGs (K562), 136 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-7.53, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-9.87, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_19_chr12 (chr12:55719384-55729384) ---
+  466 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.63, p=0.0013  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.61, p=0.0013  <- significant at alpha=0.05
+
+--- PROM_20_chr17 (chr17:76729642-76739642) ---
+  656 CpGs (K562), 641 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.70, p=0.0122  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-2.36, p=0.0260  <- significant at alpha=0.05
+  r_genes=-0.922 (p=0.0088, dir 6/6)  r_controls=-0.933 (p=0.0000, dir 46/47)  Bonferroni outliers: none
+
+======================================================================
+CONDITION 4/7: k_off0 x0.5
+======================================================================
+
+--- MYC (chr8:127735000-127745000) ---
+  661 CpGs (K562), 704 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.86, p=0.0092  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.01, p=0.0059  <- significant at alpha=0.05
+
+--- CDKN2A (chr9:21991000-22001000) ---
+
+--- SOCS1 (chr16:11252000-11262000) ---
+  680 CpGs (K562), 748 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.68, p=0.1046
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.27, p=0.2171
+
+--- GAPDH (chr12:6530000-6540000) ---
+  567 CpGs (K562), 620 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.06, p=0.2978
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.74, p=0.4647
+
+--- ACTB (chr7:5559000-5569000) ---
+  554 CpGs (K562), 582 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.29, p=0.0307  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.55, p=0.1337
+
+--- CD19 (chr16:28928000-28938000) ---
+  394 CpGs (K562), 405 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.34, p=0.1945
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-2.74, p=0.0121  <- significant at alpha=0.05
+
+--- MPO (chr17:58276000-58286000) ---
+  362 CpGs (K562), 375 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.07, p=0.0051  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.43, p=0.0002  <- significant at alpha=0.05
+
+--- RANDOM_1_chr8 (chr8:6313128-6323128) ---
+  282 CpGs (K562), 288 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.23, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=9.93, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_2_chr9 (chr9:2585368-2595368) ---
+  54 CpGs (K562), 54 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.86, p=0.0007  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.10, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_3_chr7 (chr7:107057119-107067119) ---
+  159 CpGs (K562), 157 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-9.90, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-11.65, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_4_chr9 (chr9:32645635-32655635) ---
+  108 CpGs (K562), 108 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.16, p=0.0040  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.66, p=0.0016  <- significant at alpha=0.05
+
+--- RANDOM_5_chr12 (chr12:76835546-76845546) ---
+  88 CpGs (K562), 91 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.12, p=0.0006  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.61, p=0.0015  <- significant at alpha=0.05
+
+--- RANDOM_6_chr7 (chr7:67162076-67172076) ---
+  203 CpGs (K562), 201 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-4.24, p=0.0003  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-4.13, p=0.0004  <- significant at alpha=0.05
+
+--- RANDOM_7_chr17 (chr17:12759022-12769022) ---
+  180 CpGs (K562), 179 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.96, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.89, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_8_chr9 (chr9:108277956-108287956) ---
+  131 CpGs (K562), 131 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.12, p=0.0048  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.27, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_9_chr12 (chr12:47055897-47065897) ---
+  143 CpGs (K562), 156 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.93, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.91, p=0.0001  <- significant at alpha=0.05
+
+--- RANDOM_10_chr16 (chr16:76925287-76935287) ---
+  143 CpGs (K562), 143 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.37, p=0.0002  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.03, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_11_chr12 (chr12:52421576-52431576) ---
+  214 CpGs (K562), 214 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.90, p=0.0701
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.07, p=0.0054  <- significant at alpha=0.05
+
+--- RANDOM_12_chr8 (chr8:34074656-34084656) ---
+  114 CpGs (K562), 118 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.75, p=0.0112  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.62, p=0.0001  <- significant at alpha=0.05
+
+--- PEAK_1_chr7 (chr7:33414894-33424894) ---
+  106 CpGs (K562), 106 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.77, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=9.50, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_2_chr17 (chr17:49209803-49219803) ---
+  337 CpGs (K562), 358 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.33, p=0.0033  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.19, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_3_chr12 (chr12:42476730-42486730) ---
+  456 CpGs (K562), 486 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.58, p=0.0160  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.77, p=0.0001  <- significant at alpha=0.05
+
+--- PEAK_4_chr12 (chr12:48955482-48965482) ---
+  389 CpGs (K562), 385 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.09, p=0.0059  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.80, p=0.0009  <- significant at alpha=0.05
+
+--- PEAK_5_chr12 (chr12:131887737-131897737) ---
+  644 CpGs (K562), 669 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.88, p=0.0721
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.57, p=0.0171  <- significant at alpha=0.05
+
+--- PEAK_6_chr16 (chr16:12611266-12621266) ---
+  248 CpGs (K562), 253 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.90, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.69, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_7_chr7 (chr7:23229604-23239604) ---
+  214 CpGs (K562), 213 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.30, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=8.17, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_8_chr16 (chr16:70430370-70440370) ---
+  432 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.22, p=0.0350  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.85, p=0.0088  <- significant at alpha=0.05
+
+--- PEAK_9_chr17 (chr17:56847238-56857238) ---
+  172 CpGs (K562), 173 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.86, p=0.0008  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.66, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_10_chr17 (chr17:75454921-75464921) ---
+  381 CpGs (K562), 419 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.60, p=0.5548
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.66, p=0.1105
+
+--- PEAK_11_chr16 (chr16:2746318-2756318) ---
+  659 CpGs (K562), 702 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.51, p=0.0193  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.81, p=0.0098  <- significant at alpha=0.05
+
+--- PEAK_12_chr12 (chr12:24198316-24208316) ---
+  130 CpGs (K562), 129 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=12.24, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=11.86, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_13_chr7 (chr7:149085074-149095074) ---
+  610 CpGs (K562), 598 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.85, p=0.0764
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-3.03, p=0.0056  <- significant at alpha=0.05
+
+--- PEAK_14_chr7 (chr7:74170019-74180019) ---
+  536 CpGs (K562), 554 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.34, p=0.7373
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.66, p=0.5182
+
+--- PEAK_15_chr9 (chr9:136337554-136347554) ---
+  746 CpGs (K562), 770 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-6.62, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-8.44, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_1_chr7 (chr7:101178654-101188654) ---
+  532 CpGs (K562), 543 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.62, p=0.5386
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.54, p=0.1362
+
+--- PROM_2_chr8 (chr8:124839092-124849092) ---
+  215 CpGs (K562), 222 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-5.23, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-7.03, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_3_chr16 (chr16:229655-239655) ---
+  692 CpGs (K562), 711 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.74, p=0.0930
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.92, p=0.0656
+
+--- PROM_4_chr7 (chr7:76978201-76988201) ---
+  216 CpGs (K562), 283 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.90, p=0.0695
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.35, p=0.0267  <- significant at alpha=0.05
+
+--- PROM_5_chr9 (chr9:92126034-92136034) ---
+  187 CpGs (K562), 194 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.33, p=0.7423
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.62, p=0.5380
+
+--- PROM_6_chr8 (chr8:106722194-106732194) ---
+  108 CpGs (K562), 110 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.01, p=0.0554
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.87, p=0.0084  <- significant at alpha=0.05
+
+--- PROM_7_chr9 (chr9:137616511-137626511) ---
+  582 CpGs (K562), 617 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.78, p=0.0883
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-2.30, p=0.0328  <- significant at alpha=0.05
+
+--- PROM_8_chr16 (chr16:86713096-86723096) ---
+  314 CpGs (K562), 314 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.51, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.25, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_9_chr17 (chr17:50864531-50874531) ---
+  586 CpGs (K562), 603 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.25, p=0.8027
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.39, p=0.6975
+
+--- PROM_10_chr16 (chr16:30918872-30928872) ---
+  573 CpGs (K562), 627 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.38, p=0.0257  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.40, p=0.1733
+
+--- PROM_11_chr8 (chr8:116871507-116881507) ---
+  269 CpGs (K562), 285 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.60, p=0.0153  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.22, p=0.0377  <- significant at alpha=0.05
+
+--- PROM_12_chr9 (chr9:14689884-14699884) ---
+  212 CpGs (K562), 248 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.65, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=10.54, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_13_chr17 (chr17:35112255-35122255) ---
+  439 CpGs (K562), 458 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.00, p=0.0061  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.91, p=0.0085  <- significant at alpha=0.05
+
+--- PROM_14_chr7 (chr7:5278009-5288009) ---
+  506 CpGs (K562), 518 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.18, p=0.0039  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.63, p=0.0001  <- significant at alpha=0.05
+
+--- PROM_15_chr16 (chr16:24532435-24542435) ---
+  480 CpGs (K562), 467 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.92, p=0.3668
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.48, p=0.1520
+
+--- PROM_16_chr7 (chr7:77792783-77802783) ---
+  459 CpGs (K562), 461 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.42, p=0.6759
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.40, p=0.6893
+
+--- PROM_17_chr9 (chr9:129711644-129721644) ---
+  569 CpGs (K562), 564 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.33, p=0.1951
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.92, p=0.0082  <- significant at alpha=0.05
+
+--- PROM_18_chr8 (chr8:85373218-85383218) ---
+  134 CpGs (K562), 136 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-3.06, p=0.0051  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-4.60, p=0.0001  <- significant at alpha=0.05
+
+--- PROM_19_chr12 (chr12:55719384-55729384) ---
+  466 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.04, p=0.0054  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.81, p=0.0827
+
+--- PROM_20_chr17 (chr17:76729642-76739642) ---
+  656 CpGs (K562), 641 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.34, p=0.7404
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.08, p=0.9385
+  r_genes=-0.944 (p=0.0046, dir 6/6)  r_controls=-0.945 (p=0.0000, dir 45/47)  Bonferroni outliers: none
+
+======================================================================
+CONDITION 5/7: k_off0 x2
+======================================================================
+
+--- MYC (chr8:127735000-127745000) ---
+  661 CpGs (K562), 704 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.41, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.07, p=0.0000  <- significant at alpha=0.05
+
+--- CDKN2A (chr9:21991000-22001000) ---
+
+--- SOCS1 (chr16:11252000-11262000) ---
+  680 CpGs (K562), 748 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.75, p=0.4581
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.96, p=0.3478
+
+--- GAPDH (chr12:6530000-6540000) ---
+  567 CpGs (K562), 620 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.75, p=0.0920
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.86, p=0.0749
+
+--- ACTB (chr7:5559000-5569000) ---
+  554 CpGs (K562), 582 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.34, p=0.1921
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.68, p=0.5055
+
+--- CD19 (chr16:28928000-28938000) ---
+  394 CpGs (K562), 405 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-3.69, p=0.0010  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-5.36, p=0.0000  <- significant at alpha=0.05
+
+--- MPO (chr17:58276000-58286000) ---
+  362 CpGs (K562), 375 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.84, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.75, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_1_chr8 (chr8:6313128-6323128) ---
+  282 CpGs (K562), 288 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=15.57, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=15.88, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_2_chr9 (chr9:2585368-2595368) ---
+  54 CpGs (K562), 54 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=9.56, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=12.02, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_3_chr7 (chr7:107057119-107067119) ---
+  159 CpGs (K562), 157 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-16.90, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-18.72, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_4_chr9 (chr9:32645635-32655635) ---
+  108 CpGs (K562), 108 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.84, p=0.0007  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.65, p=0.0001  <- significant at alpha=0.05
+
+--- RANDOM_5_chr12 (chr12:76835546-76845546) ---
+  88 CpGs (K562), 91 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.02, p=0.0541
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.19, p=0.0380  <- significant at alpha=0.05
+
+--- RANDOM_6_chr7 (chr7:67162076-67172076) ---
+  203 CpGs (K562), 201 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-5.41, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-5.63, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_7_chr17 (chr17:12759022-12769022) ---
+  180 CpGs (K562), 179 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.16, p=0.0003  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=8.78, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_8_chr9 (chr9:108277956-108287956) ---
+  131 CpGs (K562), 131 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.97, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=9.34, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_9_chr12 (chr12:47055897-47065897) ---
+  143 CpGs (K562), 156 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.31, p=0.0004  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.78, p=0.0001  <- significant at alpha=0.05
+
+--- RANDOM_10_chr16 (chr16:76925287-76935287) ---
+  143 CpGs (K562), 143 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.00, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.55, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_11_chr12 (chr12:52421576-52431576) ---
+  214 CpGs (K562), 214 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.61, p=0.0014  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.26, p=0.0004  <- significant at alpha=0.05
+
+--- RANDOM_12_chr8 (chr8:34074656-34084656) ---
+  114 CpGs (K562), 118 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.98, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=9.43, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_1_chr7 (chr7:33414894-33424894) ---
+  106 CpGs (K562), 106 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=16.91, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=16.26, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_2_chr17 (chr17:49209803-49219803) ---
+  337 CpGs (K562), 358 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.51, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.81, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_3_chr12 (chr12:42476730-42486730) ---
+  456 CpGs (K562), 486 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.20, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.33, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_4_chr12 (chr12:48955482-48965482) ---
+  389 CpGs (K562), 385 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.42, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.42, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_5_chr12 (chr12:131887737-131897737) ---
+  644 CpGs (K562), 669 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.78, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.37, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_6_chr16 (chr16:12611266-12621266) ---
+  248 CpGs (K562), 253 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.62, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=8.81, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_7_chr7 (chr7:23229604-23239604) ---
+  214 CpGs (K562), 213 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.85, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.48, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_8_chr16 (chr16:70430370-70440370) ---
+  432 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.78, p=0.0111  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.92, p=0.0082  <- significant at alpha=0.05
+
+--- PEAK_9_chr17 (chr17:56847238-56857238) ---
+  172 CpGs (K562), 173 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.18, p=0.0003  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.46, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_10_chr17 (chr17:75454921-75464921) ---
+  381 CpGs (K562), 419 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.03, p=0.0004  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.83, p=0.0007  <- significant at alpha=0.05
+
+--- PEAK_11_chr16 (chr16:2746318-2756318) ---
+  659 CpGs (K562), 702 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.08, p=0.0482  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.92, p=0.0071  <- significant at alpha=0.05
+
+--- PEAK_12_chr12 (chr12:24198316-24208316) ---
+  130 CpGs (K562), 129 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=13.89, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=14.59, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_13_chr7 (chr7:149085074-149095074) ---
+  610 CpGs (K562), 598 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.88, p=0.3893
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.31, p=0.2053
+
+--- PEAK_14_chr7 (chr7:74170019-74180019) ---
+  536 CpGs (K562), 554 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.83, p=0.0830
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.58, p=0.1259
+
+--- PEAK_15_chr9 (chr9:136337554-136347554) ---
+  746 CpGs (K562), 770 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-9.57, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-14.92, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_1_chr7 (chr7:101178654-101188654) ---
+  532 CpGs (K562), 543 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.66, p=0.1111
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.85, p=0.0007  <- significant at alpha=0.05
+
+--- PROM_2_chr8 (chr8:124839092-124849092) ---
+  215 CpGs (K562), 222 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-7.15, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-9.07, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_3_chr16 (chr16:229655-239655) ---
+  692 CpGs (K562), 711 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.85, p=0.4045
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.64, p=0.1137
+
+--- PROM_4_chr7 (chr7:76978201-76988201) ---
+  216 CpGs (K562), 283 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.02, p=0.3193
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.83, p=0.0795
+
+--- PROM_5_chr9 (chr9:92126034-92136034) ---
+  187 CpGs (K562), 194 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.79, p=0.0856
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.34, p=0.0002  <- significant at alpha=0.05
+
+--- PROM_6_chr8 (chr8:106722194-106732194) ---
+  108 CpGs (K562), 110 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.03, p=0.9742
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.92, p=0.3678
+
+--- PROM_7_chr9 (chr9:137616511-137626511) ---
+  582 CpGs (K562), 617 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.19, p=0.2473
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.89, p=0.0754
+
+--- PROM_8_chr16 (chr16:86713096-86723096) ---
+  314 CpGs (K562), 314 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=8.24, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=12.96, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_9_chr17 (chr17:50864531-50874531) ---
+  586 CpGs (K562), 603 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.31, p=0.7564
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.93, p=0.3634
+
+--- PROM_10_chr16 (chr16:30918872-30928872) ---
+  573 CpGs (K562), 627 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.48, p=0.6369
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.53, p=0.6018
+
+--- PROM_11_chr8 (chr8:116871507-116881507) ---
+  269 CpGs (K562), 285 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.00, p=0.3259
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.73, p=0.0957
+
+--- PROM_12_chr9 (chr9:14689884-14699884) ---
+  212 CpGs (K562), 248 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=8.92, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=12.32, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_13_chr17 (chr17:35112255-35122255) ---
+  439 CpGs (K562), 458 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.98, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.83, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_14_chr7 (chr7:5278009-5288009) ---
+  506 CpGs (K562), 518 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.67, p=0.0011  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.97, p=0.0005  <- significant at alpha=0.05
+
+--- PROM_15_chr16 (chr16:24532435-24542435) ---
+  480 CpGs (K562), 467 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.49, p=0.0199  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.37, p=0.1824
+
+--- PROM_16_chr7 (chr7:77792783-77802783) ---
+  459 CpGs (K562), 461 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.55, p=0.5894
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.54, p=0.1353
+
+--- PROM_17_chr9 (chr9:129711644-129721644) ---
+  569 CpGs (K562), 564 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.90, p=0.3783
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.64, p=0.0161  <- significant at alpha=0.05
+
+--- PROM_18_chr8 (chr8:85373218-85383218) ---
+  134 CpGs (K562), 136 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-4.12, p=0.0004  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-6.81, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_19_chr12 (chr12:55719384-55729384) ---
+  466 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.59, p=0.0156  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.46, p=0.0209  <- significant at alpha=0.05
+
+--- PROM_20_chr17 (chr17:76729642-76739642) ---
+  656 CpGs (K562), 641 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.62, p=0.5432
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.72, p=0.4768
+  r_genes=-0.958 (p=0.0026, dir 6/6)  r_controls=-0.971 (p=0.0000, dir 46/47)  Bonferroni outliers: none
+
+======================================================================
+CONDITION 6/7: k_on x0.5
+======================================================================
+
+--- MYC (chr8:127735000-127745000) ---
+  661 CpGs (K562), 704 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.48, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.95, p=0.0006  <- significant at alpha=0.05
+
+--- CDKN2A (chr9:21991000-22001000) ---
+
+--- SOCS1 (chr16:11252000-11262000) ---
+  680 CpGs (K562), 748 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.45, p=0.6596
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.29, p=0.7746
+
+--- GAPDH (chr12:6530000-6540000) ---
+  567 CpGs (K562), 620 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.65, p=0.0137  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-2.30, p=0.0303  <- significant at alpha=0.05
+
+--- ACTB (chr7:5559000-5569000) ---
+  554 CpGs (K562), 582 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.32, p=0.1997
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.54, p=0.5933
+
+--- CD19 (chr16:28928000-28938000) ---
+  394 CpGs (K562), 405 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.22, p=0.0361  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-3.71, p=0.0014  <- significant at alpha=0.05
+
+--- MPO (chr17:58276000-58286000) ---
+  362 CpGs (K562), 375 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.01, p=0.3244
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.76, p=0.0108  <- significant at alpha=0.05
+
+--- RANDOM_1_chr8 (chr8:6313128-6323128) ---
+  282 CpGs (K562), 288 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.20, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=9.81, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_2_chr9 (chr9:2585368-2595368) ---
+  54 CpGs (K562), 54 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.06, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.68, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_3_chr7 (chr7:107057119-107067119) ---
+  159 CpGs (K562), 157 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-9.37, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-10.62, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_4_chr9 (chr9:32645635-32655635) ---
+  108 CpGs (K562), 108 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.21, p=0.2362
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.83, p=0.0786
+
+--- RANDOM_5_chr12 (chr12:76835546-76845546) ---
+  88 CpGs (K562), 91 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.88, p=0.3862
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.05, p=0.0508
+
+--- RANDOM_6_chr7 (chr7:67162076-67172076) ---
+  203 CpGs (K562), 201 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.83, p=0.0100  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-3.94, p=0.0007  <- significant at alpha=0.05
+
+--- RANDOM_7_chr17 (chr17:12759022-12769022) ---
+  180 CpGs (K562), 179 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.83, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.16, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_8_chr9 (chr9:108277956-108287956) ---
+  131 CpGs (K562), 131 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.14, p=0.0432  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.21, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_9_chr12 (chr12:47055897-47065897) ---
+  143 CpGs (K562), 156 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.67, p=0.1075
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.08, p=0.2926
+
+--- RANDOM_10_chr16 (chr16:76925287-76935287) ---
+  143 CpGs (K562), 143 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.87, p=0.3917
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.23, p=0.0351  <- significant at alpha=0.05
+
+--- RANDOM_11_chr12 (chr12:52421576-52431576) ---
+  214 CpGs (K562), 214 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.43, p=0.1643
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.93, p=0.0070  <- significant at alpha=0.05
+
+--- RANDOM_12_chr8 (chr8:34074656-34084656) ---
+  114 CpGs (K562), 118 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.95, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.72, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_1_chr7 (chr7:33414894-33424894) ---
+  106 CpGs (K562), 106 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=8.84, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=11.14, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_2_chr17 (chr17:49209803-49219803) ---
+  337 CpGs (K562), 358 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.07, p=0.0050  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.26, p=0.0003  <- significant at alpha=0.05
+
+--- PEAK_3_chr12 (chr12:42476730-42486730) ---
+  456 CpGs (K562), 486 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.84, p=0.0007  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.15, p=0.0004  <- significant at alpha=0.05
+
+--- PEAK_4_chr12 (chr12:48955482-48965482) ---
+  389 CpGs (K562), 385 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.25, p=0.0034  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.33, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_5_chr12 (chr12:131887737-131897737) ---
+  644 CpGs (K562), 669 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.14, p=0.0043  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.70, p=0.0001  <- significant at alpha=0.05
+
+--- PEAK_6_chr16 (chr16:12611266-12621266) ---
+  248 CpGs (K562), 253 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.86, p=0.0007  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.17, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_7_chr7 (chr7:23229604-23239604) ---
+  214 CpGs (K562), 213 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.86, p=0.0007  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.07, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_8_chr16 (chr16:70430370-70440370) ---
+  432 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.85, p=0.4029
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.48, p=0.6362
+
+--- PEAK_9_chr17 (chr17:56847238-56857238) ---
+  172 CpGs (K562), 173 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.13, p=0.0446  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.24, p=0.0003  <- significant at alpha=0.05
+
+--- PEAK_10_chr17 (chr17:75454921-75464921) ---
+  381 CpGs (K562), 419 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.43, p=0.6710
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.03, p=0.0530
+
+--- PEAK_11_chr16 (chr16:2746318-2756318) ---
+  659 CpGs (K562), 702 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.38, p=0.0023  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.28, p=0.0030  <- significant at alpha=0.05
+
+--- PEAK_12_chr12 (chr12:24198316-24208316) ---
+  130 CpGs (K562), 129 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=8.29, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=8.54, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_13_chr7 (chr7:149085074-149095074) ---
+  610 CpGs (K562), 598 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.35, p=0.1916
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.58, p=0.1318
+
+--- PEAK_14_chr7 (chr7:74170019-74180019) ---
+  536 CpGs (K562), 554 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.27, p=0.0337  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.71, p=0.1042
+
+--- PEAK_15_chr9 (chr9:136337554-136347554) ---
+  746 CpGs (K562), 770 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-6.90, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-9.46, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_1_chr7 (chr7:101178654-101188654) ---
+  532 CpGs (K562), 543 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.80, p=0.4310
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.78, p=0.0899
+
+--- PROM_2_chr8 (chr8:124839092-124849092) ---
+  215 CpGs (K562), 222 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-5.24, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-6.04, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_3_chr16 (chr16:229655-239655) ---
+  692 CpGs (K562), 711 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.99, p=0.3319
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.70, p=0.1019
+
+--- PROM_4_chr7 (chr7:76978201-76988201) ---
+  216 CpGs (K562), 283 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.27, p=0.7911
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.64, p=0.1143
+
+--- PROM_5_chr9 (chr9:92126034-92136034) ---
+  187 CpGs (K562), 194 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.14, p=0.2694
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.39, p=0.0248  <- significant at alpha=0.05
+
+--- PROM_6_chr8 (chr8:106722194-106732194) ---
+  108 CpGs (K562), 110 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.84, p=0.0786
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.65, p=0.1120
+
+--- PROM_7_chr9 (chr9:137616511-137626511) ---
+  582 CpGs (K562), 617 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.73, p=0.4738
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.10, p=0.2811
+
+--- PROM_8_chr16 (chr16:86713096-86723096) ---
+  314 CpGs (K562), 314 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.63, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.08, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_9_chr17 (chr17:50864531-50874531) ---
+  586 CpGs (K562), 603 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.05, p=0.0059  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.37, p=0.0257  <- significant at alpha=0.05
+
+--- PROM_10_chr16 (chr16:30918872-30928872) ---
+  573 CpGs (K562), 627 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.36, p=0.1853
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.03, p=0.9793
+
+--- PROM_11_chr8 (chr8:116871507-116881507) ---
+  269 CpGs (K562), 285 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.32, p=0.2006
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.21, p=0.2374
+
+--- PROM_12_chr9 (chr9:14689884-14699884) ---
+  212 CpGs (K562), 248 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.25, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=9.94, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_13_chr17 (chr17:35112255-35122255) ---
+  439 CpGs (K562), 458 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.32, p=0.0300  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.83, p=0.0111  <- significant at alpha=0.05
+
+--- PROM_14_chr7 (chr7:5278009-5288009) ---
+  506 CpGs (K562), 518 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.81, p=0.0823
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.16, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_15_chr16 (chr16:24532435-24542435) ---
+  480 CpGs (K562), 467 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.58, p=0.5643
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.62, p=0.5405
+
+--- PROM_16_chr7 (chr7:77792783-77802783) ---
+  459 CpGs (K562), 461 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.73, p=0.0964
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.11, p=0.9095
+
+--- PROM_17_chr9 (chr9:129711644-129721644) ---
+  569 CpGs (K562), 564 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.96, p=0.3452
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.59, p=0.1243
+
+--- PROM_18_chr8 (chr8:85373218-85383218) ---
+  134 CpGs (K562), 136 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-4.79, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-4.43, p=0.0002  <- significant at alpha=0.05
+
+--- PROM_19_chr12 (chr12:55719384-55729384) ---
+  466 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.86, p=0.3976
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.35, p=0.7293
+
+--- PROM_20_chr17 (chr17:76729642-76739642) ---
+  656 CpGs (K562), 641 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-0.51, p=0.6135
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.28, p=0.7803
+  r_genes=-0.979 (p=0.0006, dir 5/6)  r_controls=-0.955 (p=0.0000, dir 44/47)  Bonferroni outliers: none
+
+======================================================================
+CONDITION 7/7: k_on x2
+======================================================================
+
+--- MYC (chr8:127735000-127745000) ---
+  661 CpGs (K562), 704 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.08, p=0.0477  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.19, p=0.0039  <- significant at alpha=0.05
+
+--- CDKN2A (chr9:21991000-22001000) ---
+
+--- SOCS1 (chr16:11252000-11262000) ---
+  680 CpGs (K562), 748 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.19, p=0.8526
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.55, p=0.5890
+
+--- GAPDH (chr12:6530000-6540000) ---
+  567 CpGs (K562), 620 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.21, p=0.2375
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.18, p=0.2469
+
+--- ACTB (chr7:5559000-5569000) ---
+  554 CpGs (K562), 582 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.08, p=0.2903
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.20, p=0.8397
+
+--- CD19 (chr16:28928000-28938000) ---
+  394 CpGs (K562), 405 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.19, p=0.0384  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-2.97, p=0.0070  <- significant at alpha=0.05
+
+--- MPO (chr17:58276000-58286000) ---
+  362 CpGs (K562), 375 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.39, p=0.0002  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.98, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_1_chr8 (chr8:6313128-6323128) ---
+  282 CpGs (K562), 288 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=8.98, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=17.77, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_2_chr9 (chr9:2585368-2595368) ---
+  54 CpGs (K562), 54 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.61, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=9.50, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_3_chr7 (chr7:107057119-107067119) ---
+  159 CpGs (K562), 157 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-13.38, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-11.62, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_4_chr9 (chr9:32645635-32655635) ---
+  108 CpGs (K562), 108 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.14, p=0.0005  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.06, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_5_chr12 (chr12:76835546-76845546) ---
+  88 CpGs (K562), 91 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.03, p=0.0057  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.10, p=0.0053  <- significant at alpha=0.05
+
+--- RANDOM_6_chr7 (chr7:67162076-67172076) ---
+  203 CpGs (K562), 201 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-4.12, p=0.0004  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-5.55, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_7_chr17 (chr17:12759022-12769022) ---
+  180 CpGs (K562), 179 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.21, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=9.16, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_8_chr9 (chr9:108277956-108287956) ---
+  131 CpGs (K562), 131 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.84, p=0.0009  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.75, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_9_chr12 (chr12:47055897-47065897) ---
+  143 CpGs (K562), 156 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.88, p=0.0007  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.45, p=0.0002  <- significant at alpha=0.05
+
+--- RANDOM_10_chr16 (chr16:76925287-76935287) ---
+  143 CpGs (K562), 143 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=2.96, p=0.0065  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.82, p=0.0009  <- significant at alpha=0.05
+
+--- RANDOM_11_chr12 (chr12:52421576-52431576) ---
+  214 CpGs (K562), 214 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.94, p=0.0006  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.91, p=0.0007  <- significant at alpha=0.05
+
+--- RANDOM_12_chr8 (chr8:34074656-34084656) ---
+  114 CpGs (K562), 118 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.07, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.01, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_1_chr7 (chr7:33414894-33424894) ---
+  106 CpGs (K562), 106 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.93, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=13.77, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_2_chr17 (chr17:49209803-49219803) ---
+  337 CpGs (K562), 358 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=8.86, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=10.27, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_3_chr12 (chr12:42476730-42486730) ---
+  456 CpGs (K562), 486 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.60, p=0.0018  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.66, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_4_chr12 (chr12:48955482-48965482) ---
+  389 CpGs (K562), 385 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.54, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=8.32, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_5_chr12 (chr12:131887737-131897737) ---
+  644 CpGs (K562), 669 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.61, p=0.0015  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.08, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_6_chr16 (chr16:12611266-12621266) ---
+  248 CpGs (K562), 253 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.19, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.00, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_7_chr7 (chr7:23229604-23239604) ---
+  214 CpGs (K562), 213 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.35, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.17, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_8_chr16 (chr16:70430370-70440370) ---
+  432 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.37, p=0.1811
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.57, p=0.0192  <- significant at alpha=0.05
+
+--- PEAK_9_chr17 (chr17:56847238-56857238) ---
+  172 CpGs (K562), 173 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.39, p=0.0003  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.68, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_10_chr17 (chr17:75454921-75464921) ---
+  381 CpGs (K562), 419 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=4.80, p=0.0001  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.66, p=0.0012  <- significant at alpha=0.05
+
+--- PEAK_11_chr16 (chr16:2746318-2756318) ---
+  659 CpGs (K562), 702 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.97, p=0.0005  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.25, p=0.0032  <- significant at alpha=0.05
+
+--- PEAK_12_chr12 (chr12:24198316-24208316) ---
+  130 CpGs (K562), 129 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=13.09, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=13.66, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_13_chr7 (chr7:149085074-149095074) ---
+  610 CpGs (K562), 598 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.84, p=0.0787
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-2.48, p=0.0198  <- significant at alpha=0.05
+
+--- PEAK_14_chr7 (chr7:74170019-74180019) ---
+  536 CpGs (K562), 554 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.84, p=0.0783
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.97, p=0.0591
+
+--- PEAK_15_chr9 (chr9:136337554-136347554) ---
+  746 CpGs (K562), 770 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-10.27, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-12.55, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_1_chr7 (chr7:101178654-101188654) ---
+  532 CpGs (K562), 543 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.61, p=0.1208
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.78, p=0.0107  <- significant at alpha=0.05
+
+--- PROM_2_chr8 (chr8:124839092-124849092) ---
+  215 CpGs (K562), 222 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-5.31, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-6.73, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_3_chr16 (chr16:229655-239655) ---
+  692 CpGs (K562), 711 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.07, p=0.2966
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.71, p=0.4855
+
+--- PROM_4_chr7 (chr7:76978201-76988201) ---
+  216 CpGs (K562), 283 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=5.31, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.36, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_5_chr9 (chr9:92126034-92136034) ---
+  187 CpGs (K562), 194 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.30, p=0.2048
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.23, p=0.0036  <- significant at alpha=0.05
+
+--- PROM_6_chr8 (chr8:106722194-106732194) ---
+  108 CpGs (K562), 110 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.63, p=0.1152
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.69, p=0.0125  <- significant at alpha=0.05
+
+--- PROM_7_chr9 (chr9:137616511-137626511) ---
+  582 CpGs (K562), 617 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.03, p=0.3125
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.77, p=0.0884
+
+--- PROM_8_chr16 (chr16:86713096-86723096) ---
+  314 CpGs (K562), 314 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.12, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=8.37, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_9_chr17 (chr17:50864531-50874531) ---
+  586 CpGs (K562), 603 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.73, p=0.0955
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.49, p=0.1484
+
+--- PROM_10_chr16 (chr16:30918872-30928872) ---
+  573 CpGs (K562), 627 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-1.08, p=0.2880
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.23, p=0.8187
+
+--- PROM_11_chr8 (chr8:116871507-116881507) ---
+  269 CpGs (K562), 285 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.81, p=0.0009  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.49, p=0.0194  <- significant at alpha=0.05
+
+--- PROM_12_chr9 (chr9:14689884-14699884) ---
+  212 CpGs (K562), 248 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=7.71, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=11.30, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_13_chr17 (chr17:35112255-35122255) ---
+  439 CpGs (K562), 458 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=6.46, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.81, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_14_chr7 (chr7:5278009-5288009) ---
+  506 CpGs (K562), 518 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.31, p=0.0027  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.26, p=0.0002  <- significant at alpha=0.05
+
+--- PROM_15_chr16 (chr16:24532435-24542435) ---
+  480 CpGs (K562), 467 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.91, p=0.3731
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.01, p=0.9920
+
+--- PROM_16_chr7 (chr7:77792783-77802783) ---
+  459 CpGs (K562), 461 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=0.91, p=0.3732
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.80, p=0.4319
+
+--- PROM_17_chr9 (chr9:129711644-129721644) ---
+  569 CpGs (K562), 564 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=1.97, p=0.0602
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.14, p=0.0418  <- significant at alpha=0.05
+
+--- PROM_18_chr8 (chr8:85373218-85383218) ---
+  134 CpGs (K562), 136 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-5.82, p=0.0000  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-7.15, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_19_chr12 (chr12:55719384-55729384) ---
+  466 CpGs (K562), 454 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=3.05, p=0.0059  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.72, p=0.0115  <- significant at alpha=0.05
+
+--- PROM_20_chr17 (chr17:76729642-76739642) ---
+  656 CpGs (K562), 641 CpGs (GM12878)
+Welch's t-test [fraction_bound]: K562 vs GM12878: t=-2.38, p=0.0251  <- significant at alpha=0.05
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.30, p=0.2065
+  r_genes=-0.868 (p=0.0252, dir 6/6)  r_controls=-0.968 (p=0.0000, dir 46/47)  Bonferroni outliers: none
+
+######################################################################
+# ROBUSTNESS SUMMARY across all 7 conditions
+######################################################################
+Conditions with ZERO Bonferroni-significant gene-panel outliers: 7/7
+Gene-panel r range across conditions: -0.979 to -0.841
+Control-panel r range across conditions: -0.971 to -0.933
+
+Saved full_panel_parameter_sensitivity.json
+Total wall time: 1805.5s

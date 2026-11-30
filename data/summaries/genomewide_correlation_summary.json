@@ -1,0 +1,102 @@
+{
+  "n_original_loci": 53,
+  "n_new_loci": 131,
+  "n_new_failures": 2,
+  "three_way_correlation": {
+    "original_6chr": {
+      "pearson_r": -0.9599620591771038,
+      "pearson_p": 1.6636813107706725e-26,
+      "n": 47,
+      "direction_matched": 46,
+      "direction_total": 47
+    },
+    "genomewide_extension": {
+      "pearson_r": -0.9805993995330742,
+      "pearson_p": 3.6445308074150256e-93,
+      "n": 131,
+      "direction_matched": 125,
+      "direction_total": 131
+    },
+    "combined_23chr": {
+      "pearson_r": -0.9750753610637887,
+      "pearson_p": 5.0594877593917895e-117,
+      "n": 178,
+      "direction_matched": 171,
+      "direction_total": 178
+    }
+  },
+  "residual_outlier_test_vs_full_baseline": [
+    {
+      "locus": "MYC",
+      "meth_diff": -0.2082276772322767,
+      "dwell_diff_actual": 0.0678007138492939,
+      "dwell_diff_predicted_from_random_baseline": 0.08608780645187256,
+      "residual": -0.01828709260257866,
+      "se_pred": 0.01948360447303621,
+      "t_stat": -0.9385887825780168,
+      "p_value": 0.3492281880360948,
+      "outlier_p<0.05": false,
+      "outlier_bonferroni": false
+    },
+    {
+      "locus": "SOCS1",
+      "meth_diff": -0.0697900209979002,
+      "dwell_diff_actual": 0.0136938506825879,
+      "dwell_diff_predicted_from_random_baseline": 0.025982116373666805,
+      "residual": -0.012288265691078906,
+      "se_pred": 0.019476156187860885,
+      "t_stat": -0.6309389580033223,
+      "p_value": 0.5288989190376348,
+      "outlier_p<0.05": false,
+      "outlier_bonferroni": false
+    },
+    {
+      "locus": "GAPDH",
+      "meth_diff": 0.0495790420957904,
+      "dwell_diff_actual": -0.0154048559867986,
+      "dwell_diff_predicted_from_random_baseline": -0.025844533299513205,
+      "residual": 0.010439677312714606,
+      "se_pred": 0.019513509387916454,
+      "t_stat": 0.534997426920002,
+      "p_value": 0.5933269204938334,
+      "outlier_p<0.05": false,
+      "outlier_bonferroni": false
+    },
+    {
+      "locus": "ACTB",
+      "meth_diff": -0.0887016298370161,
+      "dwell_diff_actual": -0.0048008924033418,
+      "dwell_diff_predicted_from_random_baseline": 0.03419299866309042,
+      "residual": -0.03899389106643222,
+      "se_pred": 0.019473955615893573,
+      "t_stat": -2.002361093737296,
+      "p_value": 0.046781301662349284,
+      "outlier_p<0.05": true,
+      "outlier_bonferroni": false
+    },
+    {
+      "locus": "CD19",
+      "meth_diff": 0.0482561743825616,
+      "dwell_diff_actual": -0.043469652791087,
+      "dwell_diff_predicted_from_random_baseline": -0.02527018179033148,
+      "residual": -0.01819947100075552,
+      "se_pred": 0.019512873923540175,
+      "t_stat": -0.9326904418113328,
+      "p_value": 0.3522575515541986,
+      "outlier_p<0.05": false,
+      "outlier_bonferroni": false
+    },
+    {
+      "locus": "MPO",
+      "meth_diff": -0.1388886111388861,
+      "dwell_diff_actual": 0.0812472826608747,
+      "dwell_diff_predicted_from_random_baseline": 0.05598275750575601,
+      "residual": 0.0252645251551187,
+      "se_pred": 0.019473053135080975,
+      "t_stat": 1.2974095525680207,
+      "p_value": 0.19618832075193415,
+      "outlier_p<0.05": false,
+      "outlier_bonferroni": false
+    }
+  ]
+}

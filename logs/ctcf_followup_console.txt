@@ -1,0 +1,47 @@
+Sites: 2093
+[1] Methylation averages and exact occupancy at 8 half-widths
+    500/2093 sites (2 s)
+    1000/2093 sites (4 s)
+    1500/2093 sites (7 s)
+    2000/2093 sites (9 s)
+  check: +/-50 bp occupancy vs ctcf_closed_form_sites.csv, max |difference| = 1.0e-16
+  complete sites: 2093
+[2] Spearman correlations with ChIP-seq occupancy (bootstrap 2000 resamples, shared indices)
+  motif CpGs                 +/-    2 bp  rho = -0.297 [-0.339, -0.256]
+  CpG average                +/-   25 bp  rho = -0.328 [-0.368, -0.287]
+  CpG average                +/-   50 bp  rho = -0.366 [-0.405, -0.326]
+  CpG average                +/-  100 bp  rho = -0.405 [-0.444, -0.366]
+  CpG average                +/-  250 bp  rho = -0.371 [-0.410, -0.330]
+  CpG average                +/-  500 bp  rho = -0.306 [-0.344, -0.266]
+  CpG average                +/- 1000 bp  rho = -0.232 [-0.274, -0.190]
+  CpG average                +/- 2500 bp  rho = -0.151 [-0.193, -0.106]
+  CpG average                +/- 5000 bp  rho = -0.109 [-0.150, -0.064]
+  landscape average          +/-   25 bp  rho = -0.372 [-0.412, -0.331]
+  landscape average          +/-   50 bp  rho = -0.389 [-0.428, -0.350]
+  landscape average          +/-  100 bp  rho = -0.399 [-0.436, -0.359]
+  landscape average          +/-  250 bp  rho = -0.350 [-0.389, -0.310]
+  landscape average          +/-  500 bp  rho = -0.264 [-0.304, -0.221]
+  landscape average          +/- 1000 bp  rho = -0.189 [-0.230, -0.147]
+  landscape average          +/- 2500 bp  rho = -0.082 [-0.123, -0.039]
+  landscape average          +/- 5000 bp  rho = -0.042 [-0.082, +0.002]
+  model occupancy            +/-   25 bp  rho = +0.349 [+0.310, +0.389]
+  model occupancy            +/-   50 bp  rho = +0.379 [+0.342, +0.417]
+  model occupancy            +/-  100 bp  rho = +0.406 [+0.366, +0.443]
+  model occupancy            +/-  250 bp  rho = +0.380 [+0.342, +0.417]
+  model occupancy            +/-  500 bp  rho = +0.318 [+0.275, +0.357]
+  model occupancy            +/- 1000 bp  rho = +0.257 [+0.216, +0.299]
+  model occupancy            +/- 2500 bp  rho = +0.131 [+0.086, +0.171]
+  model occupancy            +/- 5000 bp  rho = +0.051 [+0.007, +0.092]
+  model dwell time (10 kb)   +/- 5000 bp  rho = +0.041 [-0.002, +0.083]
+  best plain average: +/-100 bp (agreement +0.405); best model readout: +/-100 bp (+0.406)
+  model(+/-50) minus plain(+/-50): +0.013 [-0.013, +0.041]
+  model(+/-50) minus motif CpGs:  +0.083 [+0.049, +0.116]
+[3] Partial Spearman correlations with occupancy (bootstrap 2000 resamples)
+  model occupancy | motif CpGs                   partial rho = +0.254 [+0.213, +0.297]  p = 2.8e-32
+  model occupancy | CpG average +/-50 bp         partial rho = +0.169 [+0.127, +0.211]  p = 7.4e-15
+  model occupancy | landscape average +/-50 bp   partial rho = +0.133 [+0.092, +0.174]  p = 9.2e-10
+  CpG average +/-50 bp | motif CpGs              partial rho = -0.224 [-0.266, -0.183]  p = 3e-25
+  motif CpGs | CpG average +/-50 bp              partial rho = -0.023 [-0.066, +0.018]  p = 0.29
+  model occupancy | motif CpGs, 10-kb mean       partial rho = +0.281 [+0.239, +0.323]  p = 3.6e-39
+
+Wrote ctcf_scale_sites.csv, ctcf_scale_profile.csv, ctcf_scale_summary.json, supp_tables_v4.tex (Table S17), fig5_ctcf_sites.png/.pdf (previous version kept as fig5_ctcf_sites_v3.*). 46 s.

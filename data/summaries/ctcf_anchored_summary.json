@@ -1,0 +1,62 @@
+{
+  "n_scanned": 5721,
+  "n_motif": 4791,
+  "n_motif_cpg_covered": 2093,
+  "class_counts_motif_cpg": {
+    "shared": 783,
+    "K562_up": 658,
+    "GM12878_up": 652
+  },
+  "scan_diagnostics": {
+    "scanned": {
+      "GM12878_up": 2000,
+      "K562_up": 2000,
+      "shared": 1721
+    },
+    "motif": {
+      "GM12878_up": 1798,
+      "K562_up": 1458,
+      "shared": 1535
+    },
+    "motif_with_CpG": {
+      "GM12878_up": 657,
+      "K562_up": 665,
+      "shared": 785
+    },
+    "CpG_covered_both": {
+      "GM12878_up": 652,
+      "K562_up": 658,
+      "shared": 783
+    }
+  },
+  "positive_control_all": {
+    "n": 2093,
+    "rho": -0.29712620687453983,
+    "p": 6.307377426387261e-44
+  },
+  "positive_control_absdmeth_ge_0.2": {
+    "n": 601,
+    "rho": -0.2919554594669271,
+    "p": 2.8318719983624043e-13
+  },
+  "model_local_occ_vs_chip (expect +)": {
+    "n": 80,
+    "rho": 0.27822315986872953,
+    "p": 0.012458342243159566
+  },
+  "model_window_dwell_vs_chip": {
+    "n": 80,
+    "rho": 0.2261134552273793,
+    "p": 0.04371728002839714
+  },
+  "motif_meth_vs_chip_on_simulated_set (expect -)": {
+    "n": 80,
+    "rho": -0.31214516468192094,
+    "p": 0.004820847685980168
+  },
+  "model_local_occ_vs_motif_meth (expect -)": {
+    "n": 80,
+    "rho": -0.7032381350340053,
+    "p": 3.5129145527040433e-13
+  }
+}

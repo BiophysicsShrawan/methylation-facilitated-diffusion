@@ -1,0 +1,81 @@
+{
+  "conditions": [
+    {
+      "label": "baseline",
+      "U_MAX_KT": 1.5,
+      "K_OFF_0_PER_S": 2.0,
+      "K_ON_PER_S": 4.0,
+      "meth_diff_k562_minus_gm": -0.20822767723227675,
+      "dwell_diff_k562_minus_gm": 0.06780071384929398,
+      "dwell_time_p": 0.0001570047023721069,
+      "dwell_time_significant": true,
+      "dwell_time_direction_preserved": true
+    },
+    {
+      "label": "U_MAX_KT=0.75",
+      "U_MAX_KT": 0.75,
+      "K_OFF_0_PER_S": 2.0,
+      "K_ON_PER_S": 4.0,
+      "meth_diff_k562_minus_gm": -0.20822767723227675,
+      "dwell_diff_k562_minus_gm": 0.031096773403634426,
+      "dwell_time_p": 0.05979619568492247,
+      "dwell_time_significant": false,
+      "dwell_time_direction_preserved": true
+    },
+    {
+      "label": "U_MAX_KT=3",
+      "U_MAX_KT": 3.0,
+      "K_OFF_0_PER_S": 2.0,
+      "K_ON_PER_S": 4.0,
+      "meth_diff_k562_minus_gm": -0.20822767723227675,
+      "dwell_diff_k562_minus_gm": 0.07208638026484843,
+      "dwell_time_p": 0.00034273309224015514,
+      "dwell_time_significant": true,
+      "dwell_time_direction_preserved": true
+    },
+    {
+      "label": "K_OFF_0_PER_S=1",
+      "U_MAX_KT": 1.5,
+      "K_OFF_0_PER_S": 1.0,
+      "K_ON_PER_S": 4.0,
+      "meth_diff_k562_minus_gm": -0.20822767723227675,
+      "dwell_diff_k562_minus_gm": 0.12888075808614663,
+      "dwell_time_p": 0.005867727065841761,
+      "dwell_time_significant": true,
+      "dwell_time_direction_preserved": true
+    },
+    {
+      "label": "K_OFF_0_PER_S=4",
+      "U_MAX_KT": 1.5,
+      "K_OFF_0_PER_S": 4.0,
+      "K_ON_PER_S": 4.0,
+      "meth_diff_k562_minus_gm": -0.20822767723227675,
+      "dwell_diff_k562_minus_gm": 0.04115462835167705,
+      "dwell_time_p": 2.156315530043509e-06,
+      "dwell_time_significant": true,
+      "dwell_time_direction_preserved": true
+    },
+    {
+      "label": "K_ON_PER_S=2",
+      "U_MAX_KT": 1.5,
+      "K_OFF_0_PER_S": 2.0,
+      "K_ON_PER_S": 2.0,
+      "meth_diff_k562_minus_gm": -0.20822767723227675,
+      "dwell_diff_k562_minus_gm": 0.08292615441799078,
+      "dwell_time_p": 0.0005757093482643857,
+      "dwell_time_significant": true,
+      "dwell_time_direction_preserved": true
+    },
+    {
+      "label": "K_ON_PER_S=8",
+      "U_MAX_KT": 1.5,
+      "K_OFF_0_PER_S": 2.0,
+      "K_ON_PER_S": 8.0,
+      "meth_diff_k562_minus_gm": -0.20822767723227675,
+      "dwell_diff_k562_minus_gm": 0.05108060797734204,
+      "dwell_time_p": 0.003882220428099597,
+      "dwell_time_significant": true,
+      "dwell_time_direction_preserved": true
+    }
+  ]
+}

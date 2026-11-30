@@ -1,0 +1,233 @@
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-hfcma6us because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Added 15 accessibility-informed control loci (each guaranteed to overlap a real ATAC-seq peak).
+Added 20 promoter-anchored control loci (real TSS, accessibility-confirmed) for the promoter-restricted validation.
+Building/checking chromosome caches (6 needed)...
+All chromosome caches already exist for ENCFF660IHA.bed.gz -- skipping scan.
+All chromosome caches already exist for GM12878_wgbs_methylation.bed.gz -- skipping scan.
+
+--- MYC (chr8:127735000-127745000) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.42, p=0.0002  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=172.0, p=0.0007  <- significant at alpha=0.05
+
+--- CDKN2A (chr9:21991000-22001000) [Welch's t + Mann-Whitney U] ---
+  SKIPPED CDKN2A: No CpGs found in chr9:21991000-22001000 (cache: locus_cache/ENCFF660IHA__chr9.csv)
+
+--- SOCS1 (chr16:11252000-11262000) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.72, p=0.4824
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=133.0, p=0.1129
+
+--- GAPDH (chr12:6530000-6540000) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.39, p=0.1766
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=53.0, p=0.0409  <- significant at alpha=0.05
+
+--- ACTB (chr7:5559000-5569000) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.47, p=0.6426
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=86.0, p=0.5972
+
+--- CD19 (chr16:28928000-28938000) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-3.98, p=0.0010  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=29.0, p=0.0016  <- significant at alpha=0.05
+
+--- MPO (chr17:58276000-58286000) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.87, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=184.0, p=0.0001  <- significant at alpha=0.05
+
+--- RANDOM_1_chr8 (chr8:6313128-6323128) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=11.62, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=196.0, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_2_chr9 (chr9:2585368-2595368) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.59, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=188.0, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_3_chr7 (chr7:107057119-107067119) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-11.12, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=0.0, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_4_chr9 (chr9:32645635-32655635) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.02, p=0.0056  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=161.0, p=0.0041  <- significant at alpha=0.05
+
+--- RANDOM_5_chr12 (chr12:76835546-76845546) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.55, p=0.1324
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=130.0, p=0.1478
+
+--- RANDOM_6_chr7 (chr7:67162076-67172076) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-5.20, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=17.0, p=0.0002  <- significant at alpha=0.05
+
+--- RANDOM_7_chr17 (chr17:12759022-12769022) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=8.29, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=194.0, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_8_chr9 (chr9:108277956-108287956) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.93, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=187.0, p=0.0000  <- significant at alpha=0.05
+
+--- RANDOM_9_chr12 (chr12:47055897-47065897) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.03, p=0.0007  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=171.0, p=0.0009  <- significant at alpha=0.05
+
+--- RANDOM_10_chr16 (chr16:76925287-76935287) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.50, p=0.0001  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=179.0, p=0.0002  <- significant at alpha=0.05
+
+--- RANDOM_11_chr12 (chr12:52421576-52431576) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.09, p=0.0004  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=174.0, p=0.0005  <- significant at alpha=0.05
+
+--- RANDOM_12_chr8 (chr8:34074656-34084656) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.89, p=0.0001  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=184.0, p=0.0001  <- significant at alpha=0.05
+
+--- PEAK_1_chr7 (chr7:33414894-33424894) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=11.96, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=196.0, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_2_chr17 (chr17:49209803-49219803) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.72, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=192.0, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_3_chr12 (chr12:42476730-42486730) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.02, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=181.0, p=0.0002  <- significant at alpha=0.05
+
+--- PEAK_4_chr12 (chr12:48955482-48965482) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.35, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=181.0, p=0.0002  <- significant at alpha=0.05
+
+--- PEAK_5_chr12 (chr12:131887737-131897737) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.44, p=0.0002  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=173.0, p=0.0006  <- significant at alpha=0.05
+
+--- PEAK_6_chr16 (chr16:12611266-12621266) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.39, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=195.0, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_7_chr7 (chr7:23229604-23239604) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.00, p=0.0005  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=165.0, p=0.0022  <- significant at alpha=0.05
+
+--- PEAK_8_chr16 (chr16:70430370-70440370) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.71, p=0.1002
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=126.0, p=0.2064
+
+--- PEAK_9_chr17 (chr17:56847238-56857238) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.75, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=191.0, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_10_chr17 (chr17:75454921-75464921) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=3.20, p=0.0036  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=160.0, p=0.0047  <- significant at alpha=0.05
+
+--- PEAK_11_chr16 (chr16:2746318-2756318) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=5.01, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=181.0, p=0.0002  <- significant at alpha=0.05
+
+--- PEAK_12_chr12 (chr12:24198316-24208316) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=11.34, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=196.0, p=0.0000  <- significant at alpha=0.05
+
+--- PEAK_13_chr7 (chr7:149085074-149095074) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.80, p=0.0832
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=61.0, p=0.0935
+
+--- PEAK_14_chr7 (chr7:74170019-74180019) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.45, p=0.1634
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=64.0, p=0.1237
+
+--- PEAK_15_chr9 (chr9:136337554-136347554) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-9.69, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=0.0, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_1_chr7 (chr7:101178654-101188654) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.21, p=0.0368  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=147.0, p=0.0258  <- significant at alpha=0.05
+
+--- PROM_2_chr8 (chr8:124839092-124849092) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-6.88, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=6.0, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_3_chr16 (chr16:229655-239655) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.93, p=0.0688
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=154.0, p=0.0108  <- significant at alpha=0.05
+
+--- PROM_4_chr7 (chr7:76978201-76988201) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.03, p=0.0004  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=170.0, p=0.0010  <- significant at alpha=0.05
+
+--- PROM_5_chr9 (chr9:92126034-92136034) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.65, p=0.1113
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=133.0, p=0.1129
+
+--- PROM_6_chr8 (chr8:106722194-106732194) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.34, p=0.1911
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=130.0, p=0.1478
+
+--- PROM_7_chr9 (chr9:137616511-137626511) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-2.92, p=0.0083  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=48.0, p=0.0229  <- significant at alpha=0.05
+
+--- PROM_8_chr16 (chr16:86713096-86723096) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=7.39, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=195.0, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_9_chr17 (chr17:50864531-50874531) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.70, p=0.4934
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=115.0, p=0.4484
+
+--- PROM_10_chr16 (chr16:30918872-30928872) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.38, p=0.7099
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=103.0, p=0.8362
+
+--- PROM_11_chr8 (chr8:116871507-116881507) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.26, p=0.0323  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=143.0, p=0.0409  <- significant at alpha=0.05
+
+--- PROM_12_chr9 (chr9:14689884-14699884) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=10.98, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=196.0, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_13_chr17 (chr17:35112255-35122255) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=6.40, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=193.0, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_14_chr7 (chr7:5278009-5288009) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=4.13, p=0.0003  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=176.0, p=0.0004  <- significant at alpha=0.05
+
+--- PROM_15_chr16 (chr16:24532435-24542435) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-0.75, p=0.4629
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=82.0, p=0.4763
+
+--- PROM_16_chr7 (chr7:77792783-77802783) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=0.24, p=0.8094
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=103.0, p=0.8362
+
+--- PROM_17_chr9 (chr9:129711644-129721644) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=2.14, p=0.0420  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=139.0, p=0.0628
+
+--- PROM_18_chr8 (chr8:85373218-85383218) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-6.99, p=0.0000  <- significant at alpha=0.05
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=7.0, p=0.0000  <- significant at alpha=0.05
+
+--- PROM_19_chr12 (chr12:55719384-55729384) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=1.72, p=0.0979
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=133.0, p=0.1129
+
+--- PROM_20_chr17 (chr17:76729642-76739642) [Welch's t + Mann-Whitney U] ---
+Welch's t-test [dwell_time]: K562 vs GM12878: t=-1.39, p=0.1786
+Mann-Whitney U [dwell_time]: K562 vs GM12878: U=70.0, p=0.2064
+
+Saved multi_locus_mannwhitney_robustness.csv (53 loci, 1 skipped)
+
+======================================================================
+SUMMARY: Welch's t-test vs. Mann-Whitney U agreement
+======================================================================
+50/53 loci agree on significance at alpha=0.05 (94.3%)
+Welch's t: 37/53 significant.  Mann-Whitney U: 38/53 significant.
+Loci where the two tests disagree: ['GAPDH', 'PROM_3_chr16', 'PROM_17_chr9']
+
+Total wall time: 249.4s

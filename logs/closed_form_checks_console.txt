@@ -1,0 +1,69 @@
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-jx6qqt5d because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Panel: 184 loci; CTCF sites with a measured motif CpG: 2093
+
+[1] Extracting CpG records with read depth
+  streaming ENCFF660IHA.bed.gz (one pass; this is the slow part)
+    4,000,000 rows read, 2 s
+    8,000,000 rows read, 5 s
+    12,000,000 rows read, 7 s
+    16,000,000 rows read, 9 s
+    20,000,000 rows read, 12 s
+    24,000,000 rows read, 14 s
+    28,000,000 rows read, 16 s
+    32,000,000 rows read, 18 s
+    36,000,000 rows read, 21 s
+    40,000,000 rows read, 23 s
+    44,000,000 rows read, 25 s
+    48,000,000 rows read, 27 s
+    51,719,517 rows read, 29 s
+  kept 767,074 CpG records -> wgbs_extract_K562.csv.gz
+  streaming GM12878_wgbs_methylation.bed.gz (one pass; this is the slow part)
+    4,000,000 rows read, 2 s
+    8,000,000 rows read, 5 s
+    12,000,000 rows read, 8 s
+    16,000,000 rows read, 10 s
+    20,000,000 rows read, 12 s
+    24,000,000 rows read, 15 s
+    28,000,000 rows read, 17 s
+    32,000,000 rows read, 20 s
+    36,000,000 rows read, 22 s
+    40,000,000 rows read, 24 s
+    44,000,000 rows read, 27 s
+    48,000,000 rows read, 29 s
+    52,000,000 rows read, 31 s
+    53,625,527 rows read, 33 s
+  kept 864,953 CpG records -> wgbs_extract_GM12878.csv.gz
+  K562: 767,074 records, 0 with zero reads
+  GM12878: 864,953 records, 0 with zero reads
+
+[2] Read-depth robustness at the 184 loci (exact tau_eq)
+  check: every-CpG tau_eq vs meanfield_exact.csv, max |difference| = 8.33e-17 s
+  reads >=  0: n=184 controls r=-0.985 genes r=-0.992 slope p=0.78 offset=-0.0068 s (p=0.27)
+  reads >=  5: n=183 controls r=-0.981 genes r=-0.989 slope p=0.78 offset=-0.0075 s (p=0.27)
+  reads >= 10: n=169 controls r=-0.982 genes r=-0.953 slope p=0.70 offset=-0.0131 s (p=0.10)
+
+[3] CTCF: exact local occupancy at all sites
+  check: motif methylation K562 vs ctcf_anchored_scan.csv, max |difference| = 1.11e-16
+  check: motif methylation GM12878 vs ctcf_anchored_scan.csv, max |difference| = 1.11e-16
+    250/2093 sites (3 s)
+    500/2093 sites (5 s)
+    750/2093 sites (8 s)
+    1000/2093 sites (10 s)
+    1250/2093 sites (13 s)
+    1500/2093 sites (15 s)
+    1750/2093 sites (18 s)
+    2000/2093 sites (20 s)
+  peak   interp reads>=0  n=2093  rho(LO,occ)=+0.379 [+0.34,+0.42]  rho(MM,occ)=-0.297  partial=+0.254 [+0.21,+0.30] p=2.82e-32
+  peak   sparse reads>=0  n=2093  rho(LO,occ)=+0.327 [+0.28,+0.37]  rho(MM,occ)=-0.297  partial=+0.176 [+0.13,+0.22] p=4.37e-16
+  peak   interp reads>=5  n=1381  rho(LO,occ)=+0.391 [+0.34,+0.44]  rho(MM,occ)=-0.313  partial=+0.252 [+0.20,+0.30] p=1.7e-21
+  peak   sparse reads>=5  n=1381  rho(LO,occ)=+0.347 [+0.30,+0.39]  rho(MM,occ)=-0.313  partial=+0.186 [+0.13,+0.24] p=2.92e-12
+  80 simulated sites: r(simulated, exact) = 0.918 (K562), 0.957 (GM12878); simulated/exact median 1.086, 1.078
+
+[4] chr9 region reported lost in K562
+  K562: 1,352 CpG records in chr9:20,750,000-26,590,000 (32 with >=5 reads; median depth 1.0)
+  GM12878: 71,327 CpG records in chr9:20,750,000-26,590,000 (57,430 with >=5 reads; median depth 8.0)
+Wrote supp_tables_v3.tex (Tables S15-S16)
+Wrote text_numbers.txt
+
+Done in 113 s. Send me the console output and text_numbers.txt.

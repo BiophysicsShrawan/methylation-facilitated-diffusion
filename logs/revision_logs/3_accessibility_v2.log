@@ -1,0 +1,124 @@
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-p89eny26 because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+K562: experiment ENCSR956DNB -> 3 candidate fold-change bigWig(s)
+   ENCFF674WKB reps=[1] preferred_default=None 0.21 GB
+   ENCFF892FEF reps=[2] preferred_default=None 0.33 GB
+   ENCFF798GCW reps=[1, 2] preferred_default=None 0.53 GB
+   -> using ENCFF798GCW
+  downloading ENCFF798GCW (0.53 GB) -> K562_ATAC_foldchange.bigWig
+  md5 OK (801c30de31dc301e8a5ad6cc7410d52a)
+GM12878: experiment ENCSR095QNB -> 3 candidate fold-change bigWig(s)
+   ENCFF316PVI reps=[1] preferred_default=None 0.46 GB
+   ENCFF745TKD reps=[2] preferred_default=None 0.55 GB
+   ENCFF487LOB reps=[1, 2] preferred_default=None 0.87 GB
+   -> using ENCFF487LOB
+  downloading ENCFF487LOB (0.87 GB) -> GM12878_ATAC_foldchange.bigWig
+  md5 OK (f95a4eeec1156e2e1dc392ab988ae28a)
+
+Fetching RefSeq TSSs and CpG islands from UCSC (cached after first run)...
+  TSS chr1: 3910
+  TSS chr2: 2715
+  TSS chr3: 2247
+  TSS chr4: 1608
+  TSS chr5: 1845
+  TSS chr6: 2080
+  TSS chr7: 1891
+  TSS chr8: 1523
+  TSS chr9: 1576
+  TSS chr10: 1650
+  TSS chr11: 2415
+  TSS chr12: 2033
+  TSS chr13: 863
+  TSS chr14: 1291
+  TSS chr15: 1384
+  TSS chr16: 1590
+  TSS chr17: 2135
+  TSS chr18: 640
+  TSS chr19: 2360
+  TSS chr20: 1038
+  TSS chr21: 577
+  TSS chr22: 910
+  TSS chrX: 1558
+  CGI chr1: 2535
+  CGI chr2: 1682
+  CGI chr3: 1156
+  CGI chr4: 1025
+  CGI chr5: 1236
+  CGI chr6: 1255
+  CGI chr7: 1582
+  CGI chr8: 1040
+  CGI chr9: 1237
+  CGI chr10: 1165
+  CGI chr11: 1371
+  CGI chr12: 1211
+  CGI chr13: 612
+  CGI chr14: 796
+  CGI chr15: 781
+  CGI chr16: 1501
+  CGI chr17: 1650
+  CGI chr18: 509
+  CGI chr19: 2492
+  CGI chr20: 847
+  CGI chr21: 446
+  CGI chr22: 737
+  CGI chrX: 889
+
+[1] Genome-wide promoter positive control (TSS +/- 1 kb)
+  chr1: 3910 TSSs
+  chr2: 2715 TSSs
+  chr3: 2247 TSSs
+  chr4: 1608 TSSs
+  chr5: 1845 TSSs
+  chr6: 2080 TSSs
+  chr7: 1891 TSSs
+  chr8: 1523 TSSs
+  chr9: 1576 TSSs
+  chr10: 1650 TSSs
+  chr11: 2415 TSSs
+  chr12: 2033 TSSs
+  chr13: 863 TSSs
+  chr14: 1291 TSSs
+  chr15: 1384 TSSs
+  chr16: 1590 TSSs
+  chr17: 2135 TSSs
+  chr18: 640 TSSs
+  chr19: 2360 TSSs
+  chr20: 1038 TSSs
+  chr21: 577 TSSs
+  chr22: 910 TSSs
+  chrX: 1558 TSSs
+  all_promoters     n= 39839  within K562 rho=-0.268  within GM12878 rho=-0.640  between-lines rho=-0.351 (|dmeth|>=0.2: -0.313, n=13326)
+  CGI_promoters     n= 18384  within K562 rho=-0.497  within GM12878 rho=-0.380  between-lines rho=-0.250 (|dmeth|>=0.2: -0.634, n=2788)
+  nonCGI_promoters  n= 21455  within K562 rho=-0.044  within GM12878 rho=-0.349  between-lines rho=-0.291 (|dmeth|>=0.2: -0.188, n=10538)
+
+[2] Panel re-test with fold-change accessibility
+  all184        W10k  T1 meth vs access      d_meth_W10k              n=184 rho=+0.014 p=0.855 q=0.905
+  all184        W10k  T1 meth vs access      meth_diff_dense10k       n=184 rho=+0.104 p=0.161 q=0.289
+  all184        W10k  T2 access vs sim dwell -                        n=184 rho=-0.080 p=0.277 q=0.428
+  all184        C1k   T1 meth vs access      d_meth_C1k               n=181 rho=-0.315 p=1.53e-05 q=0.000225
+  all184        C1k   T1 meth vs access      meth_diff_dense10k       n=184 rho=-0.042 p=0.571 q=0.701
+  all184        C1k   T2 access vs sim dwell -                        n=184 rho=+0.073 p=0.325 q=0.462
+  all184        TSS1k T1 meth vs access      d_meth_TSS1k             n=114 rho=-0.275 p=0.00307 q=0.0166
+  all184        TSS1k T1 meth vs access      meth_diff_dense10k       n=115 rho=+0.262 p=0.00473 q=0.0197
+  all184        TSS1k T2 access vs sim dwell -                        n=115 rho=-0.240 p=0.00979 q=0.033
+  original53    W10k  T1 meth vs access      d_meth_W10k              n= 53 rho=-0.042 p=0.765 q=0.843
+  original53    W10k  T1 meth vs access      meth_diff_dense10k       n= 53 rho=+0.099 p=0.481 q=0.645
+  original53    W10k  T2 access vs sim dwell -                        n= 53 rho=-0.020 p=0.886 q=0.907
+  original53    C1k   T1 meth vs access      d_meth_C1k               n= 53 rho=-0.315 p=0.0214 q=0.0643
+  original53    C1k   T1 meth vs access      meth_diff_dense10k       n= 53 rho=-0.013 p=0.924 q=0.924
+  original53    C1k   T2 access vs sim dwell -                        n= 53 rho=+0.135 p=0.333 q=0.462
+  original53    TSS1k T1 meth vs access      d_meth_TSS1k             n= 34 rho=-0.240 p=0.172 q=0.299
+  original53    TSS1k T1 meth vs access      meth_diff_dense10k       n= 34 rho=+0.222 p=0.206 q=0.33
+  original53    TSS1k T2 access vs sim dwell -                        n= 34 rho=-0.251 p=0.152 q=0.282
+  promoter+gene W10k  T1 meth vs access      d_meth_W10k              n= 83 rho=+0.065 p=0.559 q=0.701
+  promoter+gene W10k  T1 meth vs access      meth_diff_dense10k       n= 83 rho=+0.108 p=0.33 q=0.462
+  promoter+gene W10k  T2 access vs sim dwell -                        n= 83 rho=-0.168 p=0.128 q=0.256
+  promoter+gene C1k   T1 meth vs access      d_meth_C1k               n= 83 rho=-0.393 p=0.000236 q=0.00213
+  promoter+gene C1k   T1 meth vs access      meth_diff_dense10k       n= 83 rho=+0.015 p=0.891 q=0.907
+  promoter+gene C1k   T2 access vs sim dwell -                        n= 83 rho=-0.038 p=0.73 q=0.839
+  promoter+gene TSS1k T1 meth vs access      d_meth_TSS1k             n= 81 rho=-0.350 p=0.00136 q=0.00917
+  promoter+gene TSS1k T1 meth vs access      meth_diff_dense10k       n= 82 rho=+0.187 p=0.092 q=0.197
+  promoter+gene TSS1k T2 access vs sim dwell -                        n= 82 rho=-0.141 p=0.208 q=0.33
+
+Saved accessibility_v2_tss_genomewide.csv, accessibility_v2_panel.csv, accessibility_v2_tests.csv, accessibility_v2_summary.json
+READ THIS FIRST: if the genome-wide 'between-lines' rho for CGI promoters is not clearly negative, stop -- the accessibility measure, not the model, is the issue.

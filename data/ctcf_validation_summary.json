@@ -1,0 +1,83 @@
+{
+  "n_loci_total": 53,
+  "n_loci_zero_signal_both_lines": 27,
+  "n_loci_informative_subset": 26,
+  "n_loci_promoter_restricted": 17,
+  "n_loci_motif_restricted": 5,
+  "motif_restricted_skip_reason": null,
+  "motif_relative_threshold_used": 0.7,
+  "n_loci_k562_lower_raw": 22,
+  "n_loci_k562_higher_raw": 4,
+  "test1_raw": {
+    "full_panel": {
+      "pearson_r": 0.053388877847097255,
+      "pearson_p": 0.7041831261328544
+    },
+    "informative_subset": {
+      "pearson_r": 0.2114141204247179,
+      "pearson_p": 0.29984544703777827
+    },
+    "promoter_restricted": {
+      "pearson_r": 0.29973953660655656,
+      "pearson_p": 0.2424669319153135
+    },
+    "motif_restricted": {
+      "pearson_r": 0.7502878267673716,
+      "pearson_p": 0.14405127391083353
+    }
+  },
+  "test1_rank_normalized": {
+    "full_panel": {
+      "pearson_r": 0.135339689293515,
+      "pearson_p": 0.3339197877976275
+    },
+    "informative_subset": {
+      "pearson_r": 0.21235402127920439,
+      "pearson_p": 0.29765179309142376
+    },
+    "promoter_restricted": {
+      "pearson_r": -0.04686100555008019,
+      "pearson_p": 0.8582573230491042
+    },
+    "motif_restricted": {
+      "pearson_r": 0.40529981202534954,
+      "pearson_p": 0.4984548404217888
+    }
+  },
+  "test2_raw": {
+    "full_panel": {
+      "pearson_r": 0.04865369748687288,
+      "pearson_p": 0.7293703909242174
+    },
+    "informative_subset": {
+      "pearson_r": -0.09199192960960434,
+      "pearson_p": 0.6549117974940786
+    },
+    "promoter_restricted": {
+      "pearson_r": -0.17052252673462343,
+      "pearson_p": 0.5128875393190999
+    },
+    "motif_restricted": {
+      "pearson_r": -0.6759091874034611,
+      "pearson_p": 0.21037978007676764
+    }
+  },
+  "test2_rank_normalized": {
+    "full_panel": {
+      "pearson_r": -0.046946970579593905,
+      "pearson_p": 0.7385203419955044
+    },
+    "informative_subset": {
+      "pearson_r": -0.061142430450220116,
+      "pearson_p": 0.7666871359667561
+    },
+    "promoter_restricted": {
+      "pearson_r": 0.13043127579426841,
+      "pearson_p": 0.6178077842205002
+    },
+    "motif_restricted": {
+      "pearson_r": -0.4559450418463368,
+      "pearson_p": 0.4402657749210511
+    }
+  }
+}

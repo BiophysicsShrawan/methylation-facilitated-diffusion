@@ -1,0 +1,181 @@
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-j4ab0895 because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+K562 (ENCSR765JPC): 4 released CpG bed file(s)
+   ENCFF867JRG  bio_reps=[1]  preferred_default=None  0.65 GB
+   ENCFF721JMB  bio_reps=[2]  preferred_default=None  0.64 GB
+   ENCFF660IHA  bio_reps=[1]  preferred_default=True  0.59 GB   <- used in manuscript
+   ENCFF328NMN  bio_reps=[2]  preferred_default=None  0.61 GB
+   single-replicate files chosen: {1: 'ENCFF660IHA', 2: 'ENCFF328NMN'}
+GM12878 (ENCSR890UQO): 4 released CpG bed file(s)
+   ENCFF279HCL  bio_reps=[1]  preferred_default=None  0.67 GB
+   ENCFF835NTC  bio_reps=[2]  preferred_default=None  0.67 GB
+   ENCFF570TIL  bio_reps=[1]  preferred_default=True  0.65 GB   <- used in manuscript
+   ENCFF614QHA  bio_reps=[2]  preferred_default=None  0.64 GB
+   single-replicate files chosen: {1: 'ENCFF570TIL', 2: 'ENCFF614QHA'}
+  downloading ENCFF660IHA (0.59 GB) -> K562_rep1_ENCFF660IHA.bed.gz
+  md5 OK (b942bcb20f7c8f969f57d5f6c4ea8ac3)
+Building chromosome caches for K562_rep1_ENCFF660IHA.bed.gz (need: ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX'])...
+  ...scanned 5,000,000 rows, 1/23 needed chromosomes complete (8s elapsed)
+  ...scanned 10,000,000 rows, 3/23 needed chromosomes complete (17s elapsed)
+  ...scanned 15,000,000 rows, 6/23 needed chromosomes complete (25s elapsed)
+  ...scanned 20,000,000 rows, 8/23 needed chromosomes complete (33s elapsed)
+  ...scanned 25,000,000 rows, 11/23 needed chromosomes complete (41s elapsed)
+  ...scanned 30,000,000 rows, 14/23 needed chromosomes complete (50s elapsed)
+  ...scanned 35,000,000 rows, 16/23 needed chromosomes complete (58s elapsed)
+  ...scanned 40,000,000 rows, 18/23 needed chromosomes complete (66s elapsed)
+  ...scanned 45,000,000 rows, 19/23 needed chromosomes complete (74s elapsed)
+  ...scanned 50,000,000 rows, 22/23 needed chromosomes complete (83s elapsed)
+  all needed chromosomes found complete -- stopping scan early.
+  cached chr16: 1981076 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr16.csv
+  cached chr19: 1933392 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr19.csv
+  cached chr11: 2423850 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr11.csv
+  cached chr18: 1274421 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr18.csv
+  cached chr8: 2430607 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr8.csv
+  cached chr13: 1493752 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr13.csv
+  cached chr4: 2754472 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr4.csv
+  cached chr7: 2917392 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr7.csv
+  cached chr1: 4299189 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr1.csv
+  cached chr10: 2498235 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr10.csv
+  cached chr22: 1024107 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr22.csv
+  cached chr9: 2031932 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr9.csv
+  cached chr12: 2399594 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr12.csv
+  cached chr20: 1376717 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr20.csv
+  cached chr6: 2827113 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr6.csv
+  cached chr5: 2810814 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr5.csv
+  cached chr17: 2117065 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr17.csv
+  cached chr21: 698427 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr21.csv
+  cached chr3: 3045775 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr3.csv
+  cached chr15: 1562693 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr15.csv
+  cached chr2: 4001243 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr2.csv
+  cached chr14: 1541856 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chr14.csv
+  cached chrX: 2151386 rows -> replicate_cache/K562_rep1_ENCFF660IHA__chrX.csv
+Done caching K562_rep1_ENCFF660IHA.bed.gz in 115.9s (51,719,517 rows scanned).
+  downloading ENCFF328NMN (0.61 GB) -> K562_rep2_ENCFF328NMN.bed.gz
+  md5 OK (4675320ae32ea166ad4de06b37220542)
+Building chromosome caches for K562_rep2_ENCFF328NMN.bed.gz (need: ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX'])...
+  ...scanned 5,000,000 rows, 1/23 needed chromosomes complete (8s elapsed)
+  ...scanned 10,000,000 rows, 3/23 needed chromosomes complete (15s elapsed)
+  ...scanned 15,000,000 rows, 6/23 needed chromosomes complete (23s elapsed)
+  ...scanned 20,000,000 rows, 8/23 needed chromosomes complete (30s elapsed)
+  ...scanned 25,000,000 rows, 11/23 needed chromosomes complete (38s elapsed)
+  ...scanned 30,000,000 rows, 13/23 needed chromosomes complete (45s elapsed)
+  ...scanned 35,000,000 rows, 16/23 needed chromosomes complete (53s elapsed)
+  ...scanned 40,000,000 rows, 18/23 needed chromosomes complete (62s elapsed)
+  ...scanned 45,000,000 rows, 19/23 needed chromosomes complete (70s elapsed)
+  ...scanned 50,000,000 rows, 21/23 needed chromosomes complete (78s elapsed)
+  all needed chromosomes found complete -- stopping scan early.
+  cached chr16: 2009253 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr16.csv
+  cached chr19: 1955240 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr19.csv
+  cached chr11: 2452014 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr11.csv
+  cached chr18: 1296914 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr18.csv
+  cached chr8: 2456092 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr8.csv
+  cached chr13: 1527965 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr13.csv
+  cached chr4: 2791346 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr4.csv
+  cached chr7: 2957636 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr7.csv
+  cached chr1: 4367460 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr1.csv
+  cached chr10: 2534355 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr10.csv
+  cached chr22: 1047985 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr22.csv
+  cached chr9: 2080750 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr9.csv
+  cached chr12: 2434930 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr12.csv
+  cached chr20: 1395621 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr20.csv
+  cached chr6: 2857297 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr6.csv
+  cached chr5: 2846111 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr5.csv
+  cached chr17: 2154801 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr17.csv
+  cached chr21: 706952 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr21.csv
+  cached chr3: 3093814 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr3.csv
+  cached chr15: 1586724 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr15.csv
+  cached chr2: 4062325 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr2.csv
+  cached chr14: 1573918 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chr14.csv
+  cached chrX: 2201974 rows -> replicate_cache/K562_rep2_ENCFF328NMN__chrX.csv
+Done caching K562_rep2_ENCFF328NMN.bed.gz in 113.0s (52,544,467 rows scanned).
+  downloading ENCFF570TIL (0.65 GB) -> GM12878_rep1_ENCFF570TIL.bed.gz
+  md5 OK (024581714bc2289e08faedd2e335f3e8)
+Building chromosome caches for GM12878_rep1_ENCFF570TIL.bed.gz (need: ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX'])...
+  ...scanned 5,000,000 rows, 1/23 needed chromosomes complete (8s elapsed)
+  ...scanned 10,000,000 rows, 3/23 needed chromosomes complete (15s elapsed)
+  ...scanned 15,000,000 rows, 5/23 needed chromosomes complete (23s elapsed)
+  ...scanned 20,000,000 rows, 8/23 needed chromosomes complete (30s elapsed)
+  ...scanned 25,000,000 rows, 11/23 needed chromosomes complete (38s elapsed)
+  ...scanned 30,000,000 rows, 13/23 needed chromosomes complete (46s elapsed)
+  ...scanned 35,000,000 rows, 16/23 needed chromosomes complete (54s elapsed)
+  ...scanned 40,000,000 rows, 17/23 needed chromosomes complete (62s elapsed)
+  ...scanned 45,000,000 rows, 19/23 needed chromosomes complete (70s elapsed)
+  ...scanned 50,000,000 rows, 21/23 needed chromosomes complete (79s elapsed)
+  all needed chromosomes found complete -- stopping scan early.
+  cached chr16: 2041018 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr16.csv
+  cached chr19: 2000974 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr19.csv
+  cached chr11: 2492900 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr11.csv
+  cached chr18: 1325133 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr18.csv
+  cached chr8: 2487666 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr8.csv
+  cached chr13: 1589652 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr13.csv
+  cached chr4: 2825937 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr4.csv
+  cached chr7: 2966352 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr7.csv
+  cached chr1: 4379573 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr1.csv
+  cached chr10: 2597069 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr10.csv
+  cached chr22: 1097751 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr22.csv
+  cached chr9: 2242668 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr9.csv
+  cached chr12: 2480166 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr12.csv
+  cached chr20: 1432904 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr20.csv
+  cached chr6: 2869225 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr6.csv
+  cached chr5: 2868564 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr5.csv
+  cached chr17: 2227064 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr17.csv
+  cached chr21: 711175 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr21.csv
+  cached chr3: 3161380 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr3.csv
+  cached chr15: 1606555 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr15.csv
+  cached chr2: 4134168 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr2.csv
+  cached chr14: 1637600 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chr14.csv
+  cached chrX: 2296169 rows -> replicate_cache/GM12878_rep1_ENCFF570TIL__chrX.csv
+Done caching GM12878_rep1_ENCFF570TIL.bed.gz in 117.6s (53,625,527 rows scanned).
+  downloading ENCFF614QHA (0.64 GB) -> GM12878_rep2_ENCFF614QHA.bed.gz
+  md5 OK (c21abade0e713685807dadd863f9e49f)
+Building chromosome caches for GM12878_rep2_ENCFF614QHA.bed.gz (need: ['chr1', 'chr2', 'chr3', 'chr4', 'chr5', 'chr6', 'chr7', 'chr8', 'chr9', 'chr10', 'chr11', 'chr12', 'chr13', 'chr14', 'chr15', 'chr16', 'chr17', 'chr18', 'chr19', 'chr20', 'chr21', 'chr22', 'chrX'])...
+  ...scanned 5,000,000 rows, 1/23 needed chromosomes complete (8s elapsed)
+  ...scanned 10,000,000 rows, 3/23 needed chromosomes complete (15s elapsed)
+  ...scanned 15,000,000 rows, 6/23 needed chromosomes complete (23s elapsed)
+  ...scanned 20,000,000 rows, 8/23 needed chromosomes complete (31s elapsed)
+  ...scanned 25,000,000 rows, 11/23 needed chromosomes complete (38s elapsed)
+  ...scanned 30,000,000 rows, 13/23 needed chromosomes complete (46s elapsed)
+  ...scanned 35,000,000 rows, 16/23 needed chromosomes complete (54s elapsed)
+  ...scanned 40,000,000 rows, 18/23 needed chromosomes complete (61s elapsed)
+  ...scanned 45,000,000 rows, 19/23 needed chromosomes complete (69s elapsed)
+  ...scanned 50,000,000 rows, 21/23 needed chromosomes complete (77s elapsed)
+  all needed chromosomes found complete -- stopping scan early.
+  cached chr16: 1993895 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr16.csv
+  cached chr19: 1933556 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr19.csv
+  cached chr11: 2445975 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr11.csv
+  cached chr18: 1307611 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr18.csv
+  cached chr8: 2449860 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr8.csv
+  cached chr13: 1570482 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr13.csv
+  cached chr4: 2792555 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr4.csv
+  cached chr7: 2913594 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr7.csv
+  cached chr1: 4299822 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr1.csv
+  cached chr10: 2556703 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr10.csv
+  cached chr22: 1065902 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr22.csv
+  cached chr9: 2199266 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr9.csv
+  cached chr12: 2441206 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr12.csv
+  cached chr20: 1403583 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr20.csv
+  cached chr6: 2831686 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr6.csv
+  cached chr5: 2830861 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr5.csv
+  cached chr17: 2170816 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr17.csv
+  cached chr21: 697324 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr21.csv
+  cached chr3: 3122681 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr3.csv
+  cached chr15: 1580333 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr15.csv
+  cached chr2: 4075038 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr2.csv
+  cached chr14: 1613290 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chr14.csv
+  cached chrX: 2265000 rows -> replicate_cache/GM12878_rep2_ENCFF614QHA__chrX.csv
+Done caching GM12878_rep2_ENCFF614QHA.bed.gz in 112.1s (52,713,510 rows scanned).
+
+REPLICATE CONCORDANCE (window methylation, 184 loci)
+  meth_K562_rep1 vs meth_K562_rep2: r=0.9965, median |dev|=0.0138
+  meth_K562_rep1 vs file used: r=1.0000
+  meth_K562_rep2 vs file used: r=0.9965
+  meth_GM12878_rep1 vs meth_GM12878_rep2: r=0.9475, median |dev|=0.0454
+  meth_GM12878_rep1 vs file used: r=1.0000
+  meth_GM12878_rep2 vs file used: r=0.9475
+
+METHYLATION DIFFERENCE ACROSS 4 REPLICATE PAIRINGS
+  median |meth diff| (file used) 0.1316; median SD across pairings 0.0291
+  sign consistent across all pairings: 92.9% of loci
+  implied SD of dwell diff from WGBS replicate noise: median 0.0126 s
+  r(published dwell diff, meth diff) per pairing: -0.974, -0.935, -0.971, -0.935
+Saved wgbs_replicates_locus.csv, wgbs_replicates_summary.json

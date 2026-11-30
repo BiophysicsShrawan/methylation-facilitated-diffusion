@@ -1,0 +1,156 @@
+{
+  "subsample_n": null,
+  "subsample_seed": null,
+  "conditions": [
+    {
+      "condition": "baseline",
+      "n_genes": 6,
+      "n_controls": 47,
+      "r_genes": -0.8829423136521178,
+      "p_genes": 0.019751761312944545,
+      "direction_matched_genes": "5/6",
+      "r_controls": -0.9599620591771036,
+      "p_controls": 1.6636813107706725e-26,
+      "direction_matched_controls": "46/47",
+      "n_bonferroni_outliers": 0,
+      "outlier_loci": [],
+      "n_failures": 1,
+      "failures": [
+        {
+          "locus": "CDKN2A",
+          "error": "No CpGs found in chr9:21991000-22001000 (cache: locus_cache/ENCFF660IHA__chr9.csv)"
+        }
+      ]
+    },
+    {
+      "condition": "U_max x0.5",
+      "n_genes": 6,
+      "n_controls": 47,
+      "r_genes": -0.840813901451109,
+      "p_genes": 0.03599341605758972,
+      "direction_matched_genes": "6/6",
+      "r_controls": -0.9368823405824938,
+      "p_controls": 3.657429733251698e-22,
+      "direction_matched_controls": "44/47",
+      "n_bonferroni_outliers": 0,
+      "outlier_loci": [],
+      "n_failures": 1,
+      "failures": [
+        {
+          "locus": "CDKN2A",
+          "error": "No CpGs found in chr9:21991000-22001000 (cache: locus_cache/ENCFF660IHA__chr9.csv)"
+        }
+      ]
+    },
+    {
+      "condition": "U_max x2",
+      "n_genes": 6,
+      "n_controls": 47,
+      "r_genes": -0.9223388996588119,
+      "p_genes": 0.00881267313925578,
+      "direction_matched_genes": "6/6",
+      "r_controls": -0.9333277771504541,
+      "p_controls": 1.2082711758675407e-21,
+      "direction_matched_controls": "46/47",
+      "n_bonferroni_outliers": 0,
+      "outlier_loci": [],
+      "n_failures": 1,
+      "failures": [
+        {
+          "locus": "CDKN2A",
+          "error": "No CpGs found in chr9:21991000-22001000 (cache: locus_cache/ENCFF660IHA__chr9.csv)"
+        }
+      ]
+    },
+    {
+      "condition": "k_off0 x0.5",
+      "n_genes": 6,
+      "n_controls": 47,
+      "r_genes": -0.9441172230860628,
+      "p_genes": 0.004597069397356379,
+      "direction_matched_genes": "6/6",
+      "r_controls": -0.9451183070616946,
+      "p_controls": 1.71688656268481e-23,
+      "direction_matched_controls": "45/47",
+      "n_bonferroni_outliers": 0,
+      "outlier_loci": [],
+      "n_failures": 1,
+      "failures": [
+        {
+          "locus": "CDKN2A",
+          "error": "No CpGs found in chr9:21991000-22001000 (cache: locus_cache/ENCFF660IHA__chr9.csv)"
+        }
+      ]
+    },
+    {
+      "condition": "k_off0 x2",
+      "n_genes": 6,
+      "n_controls": 47,
+      "r_genes": -0.9577351438681733,
+      "p_genes": 0.002641727857778979,
+      "direction_matched_genes": "6/6",
+      "r_controls": -0.9712793812280495,
+      "p_controls": 1.0622300302101715e-29,
+      "direction_matched_controls": "46/47",
+      "n_bonferroni_outliers": 0,
+      "outlier_loci": [],
+      "n_failures": 1,
+      "failures": [
+        {
+          "locus": "CDKN2A",
+          "error": "No CpGs found in chr9:21991000-22001000 (cache: locus_cache/ENCFF660IHA__chr9.csv)"
+        }
+      ]
+    },
+    {
+      "condition": "k_on x0.5",
+      "n_genes": 6,
+      "n_controls": 47,
+      "r_genes": -0.979319255726016,
+      "p_genes": 0.000637117268908704,
+      "direction_matched_genes": "5/6",
+      "r_controls": -0.9552079109037085,
+      "p_controls": 1.9761123571095182e-25,
+      "direction_matched_controls": "44/47",
+      "n_bonferroni_outliers": 0,
+      "outlier_loci": [],
+      "n_failures": 1,
+      "failures": [
+        {
+          "locus": "CDKN2A",
+          "error": "No CpGs found in chr9:21991000-22001000 (cache: locus_cache/ENCFF660IHA__chr9.csv)"
+        }
+      ]
+    },
+    {
+      "condition": "k_on x2",
+      "n_genes": 6,
+      "n_controls": 47,
+      "r_genes": -0.8675389817553474,
+      "p_genes": 0.025156806727292407,
+      "direction_matched_genes": "6/6",
+      "r_controls": -0.9684645967128617,
+      "p_controls": 8.454013153169744e-29,
+      "direction_matched_controls": "46/47",
+      "n_bonferroni_outliers": 0,
+      "outlier_loci": [],
+      "n_failures": 1,
+      "failures": [
+        {
+          "locus": "CDKN2A",
+          "error": "No CpGs found in chr9:21991000-22001000 (cache: locus_cache/ENCFF660IHA__chr9.csv)"
+        }
+      ]
+    }
+  ],
+  "n_conditions_no_bonferroni_outlier": 7,
+  "n_conditions_total": 7,
+  "r_genes_range": [
+    -0.979319255726016,
+    -0.840813901451109
+  ],
+  "r_controls_range": [
+    -0.9712793812280495,
+    -0.9333277771504541
+  ]
+}

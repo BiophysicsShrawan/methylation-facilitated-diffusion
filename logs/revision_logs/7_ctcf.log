@@ -1,0 +1,12 @@
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-jmgkiojy because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Loaded existing scan (1500 sites). Delete ctcf_anchored_scan.csv to rescan.
+
+DATA-ONLY POSITIVE CONTROL (expect negative): rho=-0.48732226055188665 (n=23); |dmeth|>=0.2: rho=None (n=3)
+
+Simulating 23 CTCF-anchored windows ({'GM12878_up': 13, 'shared': 10}).
+  model_local_occ_vs_chip (expect +)               rho=0.22035573122529645 p=0.3123301820262032 n=23
+  model_window_dwell_vs_chip                       rho=0.05237154150197629 p=0.8124077904361993 n=23
+  motif_meth_vs_chip_on_simulated_set (expect -)   rho=-0.48732226055188665 p=0.018345200168574213 n=23
+  model_local_occ_vs_motif_meth (expect -)         rho=-0.5103453594755978 p=0.012841533395781079 n=23
+Saved ctcf_anchored_scan.csv, ctcf_anchored_sim.csv, ctcf_anchored_summary.json

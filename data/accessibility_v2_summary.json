@@ -1,0 +1,735 @@
+{
+  "bigwigs": {
+    "K562": {
+      "experiment": "ENCSR956DNB",
+      "file": "ENCFF798GCW",
+      "md5": "801c30de31dc301e8a5ad6cc7410d52a"
+    },
+    "GM12878": {
+      "experiment": "ENCSR095QNB",
+      "file": "ENCFF487LOB",
+      "md5": "f95a4eeec1156e2e1dc392ab988ae28a"
+    }
+  },
+  "genomewide_positive_control": {
+    "all_promoters": {
+      "n": 39839,
+      "within_K562": [
+        -0.26813021250908564,
+        0.0,
+        39188
+      ],
+      "within_GM12878": [
+        -0.6399973181412897,
+        0.0,
+        39300
+      ],
+      "between_delta": [
+        -0.3513294916021152,
+        0.0,
+        39148
+      ],
+      "between_delta_absdmeth_ge_0.2": [
+        -0.3126076380824458,
+        6.560308177503221e-300,
+        13326
+      ]
+    },
+    "CGI_promoters": {
+      "n": 18384,
+      "within_K562": [
+        -0.4966773466789809,
+        0.0,
+        18227
+      ],
+      "within_GM12878": [
+        -0.37972922895568967,
+        0.0,
+        18255
+      ],
+      "between_delta": [
+        -0.2496864356999567,
+        6.1850672901678584e-257,
+        18215
+      ],
+      "between_delta_absdmeth_ge_0.2": [
+        -0.633547787776005,
+        8.83533709975e-313,
+        2788
+      ]
+    },
+    "nonCGI_promoters": {
+      "n": 21455,
+      "within_K562": [
+        -0.04442158706041982,
+        1.2419755184258332e-10,
+        20961
+      ],
+      "within_GM12878": [
+        -0.34944685046329427,
+        0.0,
+        21045
+      ],
+      "between_delta": [
+        -0.29091119244446995,
+        0.0,
+        20933
+      ],
+      "between_delta_absdmeth_ge_0.2": [
+        -0.18828988731778076,
+        1.0717656071009497e-84,
+        10538
+      ]
+    }
+  },
+  "panel_tests": [
+    {
+      "subset": "all184",
+      "window": "W10k",
+      "meth_measure": "d_meth_W10k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 184,
+      "r": 0.14541527423371334,
+      "p": 0.04889019404804791,
+      "expected_sign": "negative",
+      "bh_q": 0.12571764183783748
+    },
+    {
+      "subset": "all184",
+      "window": "W10k",
+      "meth_measure": "d_meth_W10k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 184,
+      "r": 0.013594427767925412,
+      "p": 0.8546759494467435,
+      "expected_sign": "negative",
+      "bh_q": 0.9049510052965519
+    },
+    {
+      "subset": "all184",
+      "window": "W10k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 184,
+      "r": 0.2500742227912149,
+      "p": 0.0006179389626868982,
+      "expected_sign": "negative",
+      "bh_q": 0.0047669577121560724
+    },
+    {
+      "subset": "all184",
+      "window": "W10k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 184,
+      "r": 0.10385761392462048,
+      "p": 0.16061995481721383,
+      "expected_sign": "negative",
+      "bh_q": 0.2891159186709849
+    },
+    {
+      "subset": "all184",
+      "window": "W10k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "pearson",
+      "n": 184,
+      "r": -0.22287823814983077,
+      "p": 0.0023578634656184405,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.014147180793710643
+    },
+    {
+      "subset": "all184",
+      "window": "W10k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "spearman",
+      "n": 184,
+      "r": -0.08048972303064014,
+      "p": 0.277417723392473,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.42801591609124406
+    },
+    {
+      "subset": "all184",
+      "window": "C1k",
+      "meth_measure": "d_meth_C1k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 181,
+      "r": -0.27992441671521967,
+      "p": 0.0001353639949205133,
+      "expected_sign": "negative",
+      "bh_q": 0.0014619311451415436
+    },
+    {
+      "subset": "all184",
+      "window": "C1k",
+      "meth_measure": "d_meth_C1k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 181,
+      "r": -0.3153542590006678,
+      "p": 1.531432526908803e-05,
+      "expected_sign": "negative",
+      "bh_q": 0.00022512835599973566
+    },
+    {
+      "subset": "all184",
+      "window": "C1k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 184,
+      "r": -0.02945531606495512,
+      "p": 0.6914304177800129,
+      "expected_sign": "negative",
+      "bh_q": 0.8116791860895805
+    },
+    {
+      "subset": "all184",
+      "window": "C1k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 184,
+      "r": -0.04204319324080394,
+      "p": 0.5709412804286185,
+      "expected_sign": "negative",
+      "bh_q": 0.7007006623442136
+    },
+    {
+      "subset": "all184",
+      "window": "C1k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "pearson",
+      "n": 184,
+      "r": 0.05018618886210126,
+      "p": 0.498694152507315,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.6451981213470083
+    },
+    {
+      "subset": "all184",
+      "window": "C1k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "spearman",
+      "n": 184,
+      "r": 0.07302512574443967,
+      "p": 0.32456194399233884,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.4617401134157107
+    },
+    {
+      "subset": "all184",
+      "window": "TSS1k",
+      "meth_measure": "d_meth_TSS1k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 114,
+      "r": -0.4104894566929705,
+      "p": 5.730224012637519e-06,
+      "expected_sign": "negative",
+      "bh_q": 0.00022512835599973566
+    },
+    {
+      "subset": "all184",
+      "window": "TSS1k",
+      "meth_measure": "d_meth_TSS1k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 114,
+      "r": -0.2749600048601689,
+      "p": 0.003069368648672453,
+      "expected_sign": "negative",
+      "bh_q": 0.016574590702831245
+    },
+    {
+      "subset": "all184",
+      "window": "TSS1k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 115,
+      "r": 0.2501989686631449,
+      "p": 0.007000763522743025,
+      "expected_sign": "negative",
+      "bh_q": 0.027002945016294525
+    },
+    {
+      "subset": "all184",
+      "window": "TSS1k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 115,
+      "r": 0.2616428627791368,
+      "p": 0.004734945391227429,
+      "expected_sign": "negative",
+      "bh_q": 0.019668234702021628
+    },
+    {
+      "subset": "all184",
+      "window": "TSS1k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "pearson",
+      "n": 115,
+      "r": -0.22624313841775287,
+      "p": 0.015044927556138735,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.0477897698842054
+    },
+    {
+      "subset": "all184",
+      "window": "TSS1k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "spearman",
+      "n": 115,
+      "r": -0.23998264025881796,
+      "p": 0.009786601554623896,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.03302978024685565
+    },
+    {
+      "subset": "original53",
+      "window": "W10k",
+      "meth_measure": "d_meth_W10k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 53,
+      "r": 0.14589555277786123,
+      "p": 0.29722666447707446,
+      "expected_sign": "negative",
+      "bh_q": 0.4458399967156117
+    },
+    {
+      "subset": "original53",
+      "window": "W10k",
+      "meth_measure": "d_meth_W10k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 53,
+      "r": -0.042009353330108044,
+      "p": 0.765190384750142,
+      "expected_sign": "negative",
+      "bh_q": 0.8432710362552585
+    },
+    {
+      "subset": "original53",
+      "window": "W10k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 53,
+      "r": 0.283614543907887,
+      "p": 0.03959217691017332,
+      "expected_sign": "negative",
+      "bh_q": 0.10689887765746794
+    },
+    {
+      "subset": "original53",
+      "window": "W10k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 53,
+      "r": 0.09893565553942912,
+      "p": 0.48092244676324336,
+      "expected_sign": "negative",
+      "bh_q": 0.6451981213470083
+    },
+    {
+      "subset": "original53",
+      "window": "W10k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "pearson",
+      "n": 53,
+      "r": -0.204137066303224,
+      "p": 0.1425959562212111,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.27500648699804997
+    },
+    {
+      "subset": "original53",
+      "window": "W10k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "spearman",
+      "n": 53,
+      "r": -0.020158039025963557,
+      "p": 0.8860786284470719,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.9074507901182974
+    },
+    {
+      "subset": "original53",
+      "window": "C1k",
+      "meth_measure": "d_meth_C1k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 53,
+      "r": -0.23182379607769554,
+      "p": 0.09486018499909422,
+      "expected_sign": "negative",
+      "bh_q": 0.19701730730581107
+    },
+    {
+      "subset": "original53",
+      "window": "C1k",
+      "meth_measure": "d_meth_C1k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 53,
+      "r": -0.31535236252217386,
+      "p": 0.02144318785220809,
+      "expected_sign": "negative",
+      "bh_q": 0.06432956355662428
+    },
+    {
+      "subset": "original53",
+      "window": "C1k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 53,
+      "r": 0.07469140567299463,
+      "p": 0.5950453623112464,
+      "expected_sign": "negative",
+      "bh_q": 0.7140544347734956
+    },
+    {
+      "subset": "original53",
+      "window": "C1k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 53,
+      "r": -0.0133849379132398,
+      "p": 0.9242159748133716,
+      "expected_sign": "negative",
+      "bh_q": 0.9242159748133716
+    },
+    {
+      "subset": "original53",
+      "window": "C1k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "pearson",
+      "n": 53,
+      "r": 0.02601952956039376,
+      "p": 0.853276576001085,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.9049510052965519
+    },
+    {
+      "subset": "original53",
+      "window": "C1k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "spearman",
+      "n": 53,
+      "r": 0.13546202225447507,
+      "p": 0.3334789708002355,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.4617401134157107
+    },
+    {
+      "subset": "original53",
+      "window": "TSS1k",
+      "meth_measure": "d_meth_TSS1k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 34,
+      "r": -0.4396765004324803,
+      "p": 0.009271931377475012,
+      "expected_sign": "negative",
+      "bh_q": 0.03302978024685565
+    },
+    {
+      "subset": "original53",
+      "window": "TSS1k",
+      "meth_measure": "d_meth_TSS1k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 34,
+      "r": -0.2400305576776165,
+      "p": 0.17151809517750322,
+      "expected_sign": "negative",
+      "bh_q": 0.29877345611565076
+    },
+    {
+      "subset": "original53",
+      "window": "TSS1k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 34,
+      "r": 0.3150350101834114,
+      "p": 0.06955953523820342,
+      "expected_sign": "negative",
+      "bh_q": 0.16331369142882543
+    },
+    {
+      "subset": "original53",
+      "window": "TSS1k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 34,
+      "r": 0.22230710466004583,
+      "p": 0.20635218404344755,
+      "expected_sign": "negative",
+      "bh_q": 0.3303009099803232
+    },
+    {
+      "subset": "original53",
+      "window": "TSS1k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "pearson",
+      "n": 34,
+      "r": -0.3241557816210739,
+      "p": 0.06144273850478451,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.1508139945117438
+    },
+    {
+      "subset": "original53",
+      "window": "TSS1k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "spearman",
+      "n": 34,
+      "r": -0.25133689839572193,
+      "p": 0.1516149034235345,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.28231740637485736
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "W10k",
+      "meth_measure": "d_meth_W10k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 83,
+      "r": 0.14743996114205296,
+      "p": 0.18346776361542097,
+      "expected_sign": "negative",
+      "bh_q": 0.3096018511010229
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "W10k",
+      "meth_measure": "d_meth_W10k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 83,
+      "r": 0.06498467738550018,
+      "p": 0.5594373663921356,
+      "expected_sign": "negative",
+      "bh_q": 0.7007006623442136
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "W10k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 83,
+      "r": 0.30969689814234364,
+      "p": 0.004384491599107648,
+      "expected_sign": "negative",
+      "bh_q": 0.019668234702021628
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "W10k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 83,
+      "r": 0.10816086646236513,
+      "p": 0.33040054934888274,
+      "expected_sign": "negative",
+      "bh_q": 0.4617401134157107
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "W10k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "pearson",
+      "n": 83,
+      "r": -0.31074868291426755,
+      "p": 0.0042461622641585895,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.019668234702021628
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "W10k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "spearman",
+      "n": 83,
+      "r": -0.16846479996641614,
+      "p": 0.12790520551099274,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.2558104110219855
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "C1k",
+      "meth_measure": "d_meth_C1k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 83,
+      "r": -0.4636911995594845,
+      "p": 1.0109840535733857e-05,
+      "expected_sign": "negative",
+      "bh_q": 0.00022512835599973566
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "C1k",
+      "meth_measure": "d_meth_C1k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 83,
+      "r": -0.39314050627597497,
+      "p": 0.0002363895794176063,
+      "expected_sign": "negative",
+      "bh_q": 0.0021275062147584566
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "C1k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 83,
+      "r": -0.07475112307017594,
+      "p": 0.501820761047673,
+      "expected_sign": "negative",
+      "bh_q": 0.6451981213470083
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "C1k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 83,
+      "r": 0.015322614499811088,
+      "p": 0.8906461458568474,
+      "expected_sign": "negative",
+      "bh_q": 0.9074507901182974
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "C1k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "pearson",
+      "n": 83,
+      "r": 0.03490050824010495,
+      "p": 0.7541042942813672,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.8432710362552585
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "C1k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "spearman",
+      "n": 83,
+      "r": -0.03843247554678645,
+      "p": 0.730128990893607,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.8388716065586124
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "TSS1k",
+      "meth_measure": "d_meth_TSS1k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 81,
+      "r": -0.45857236146148483,
+      "p": 1.6676174518498937e-05,
+      "expected_sign": "negative",
+      "bh_q": 0.00022512835599973566
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "TSS1k",
+      "meth_measure": "d_meth_TSS1k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 81,
+      "r": -0.3500225835591689,
+      "p": 0.0013590277912544743,
+      "expected_sign": "negative",
+      "bh_q": 0.009173437590967701
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "TSS1k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "pearson",
+      "n": 82,
+      "r": 0.23061228715294793,
+      "p": 0.037123007410764755,
+      "expected_sign": "negative",
+      "bh_q": 0.10550749474638403
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "TSS1k",
+      "meth_measure": "meth_diff_dense10k",
+      "test": "T1 meth vs access",
+      "method": "spearman",
+      "n": 82,
+      "r": 0.18727484463599656,
+      "p": 0.0920363456965666,
+      "expected_sign": "negative",
+      "bh_q": 0.19701730730581107
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "TSS1k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "pearson",
+      "n": 82,
+      "r": -0.19360955315519274,
+      "p": 0.08136412754753133,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.1830692869819455
+    },
+    {
+      "subset": "promoter+gene",
+      "window": "TSS1k",
+      "meth_measure": "-",
+      "test": "T2 access vs sim dwell",
+      "method": "spearman",
+      "n": 82,
+      "r": -0.14051871442409206,
+      "p": 0.20796723961724053,
+      "expected_sign": "negative (model: less methylation -> longer dwell; biology: less methylation -> more access)",
+      "bh_q": 0.3303009099803232
+    }
+  ]
+}

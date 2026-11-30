@@ -1,0 +1,18 @@
+{
+  "n_loci_total": 53,
+  "n_loci_agree_on_significance": 50,
+  "pct_agree": 94.33962264150944,
+  "n_welch_significant": 37,
+  "n_mwu_significant": 38,
+  "disagreement_loci": [
+    "GAPDH",
+    "PROM_3_chr16",
+    "PROM_17_chr9"
+  ],
+  "failures": [
+    {
+      "locus": "CDKN2A",
+      "error": "No CpGs found in chr9:21991000-22001000 (cache: locus_cache/ENCFF660IHA__chr9.csv)"
+    }
+  ]
+}

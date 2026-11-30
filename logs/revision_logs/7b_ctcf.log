@@ -1,0 +1,130 @@
+nohup: ignoring input
+mkdir -p failed for path /media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work: [Errno 13] Permission denied: '/media/shrawan/Backup Plus'
+Matplotlib created a temporary cache directory at /tmp/matplotlib-pv4xfyq8 because there was an issue with the default path (/media/shrawan/Backup Plus/snHiCdrive/snHiC_Fig3/work); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Building union CTCF peak set...
+  52009 union sites; classes: {'GM12878_up': 34020, 'K562_up': 10315, 'other': 5953, 'shared': 1721}
+  Fetched JASPAR MA0139.1 (CTCF), motif length 19 bp, max score 26.06
+  scanned 200/5721 (154s)
+  scanned 400/5721 (299s)
+  scanned 600/5721 (422s)
+  scanned 800/5721 (551s)
+  scanned 1000/5721 (687s)
+  scanned 1200/5721 (817s)
+  scanned 1400/5721 (947s)
+  scanned 1600/5721 (1086s)
+  scanned 1800/5721 (1218s)
+  scanned 2000/5721 (1359s)
+  scanned 2200/5721 (1495s)
+  scanned 2400/5721 (1629s)
+  scanned 2600/5721 (1759s)
+  scanned 2800/5721 (1891s)
+  scanned 3000/5721 (2021s)
+  scanned 3200/5721 (2148s)
+  scanned 3400/5721 (2283s)
+  scanned 3600/5721 (2408s)
+  scanned 3800/5721 (2536s)
+  scanned 4000/5721 (2669s)
+  scanned 4200/5721 (2795s)
+  scanned 4400/5721 (2947s)
+  scanned 4600/5721 (3071s)
+  scanned 4800/5721 (3209s)
+  scanned 5000/5721 (3348s)
+  scanned 5200/5721 (3466s)
+  scanned 5400/5721 (3598s)
+  scanned 5600/5721 (3722s)
+
+SCAN DIAGNOSTICS by class
+            scanned  motif  motif_with_CpG  CpG_covered_both
+cls                                                         
+GM12878_up     2000   1798             657               652
+K562_up        2000   1458             665               658
+shared         1721   1535             785               783
+
+DATA-ONLY POSITIVE CONTROL (expect negative): rho=-0.29712620687453983 (n=2093); |dmeth|>=0.2: rho=-0.2919554594669271 (n=601)
+
+Simulating 80 CTCF-anchored windows ({'K562_up': 30, 'GM12878_up': 30, 'shared': 20}).
+  [1/80] chr6:169883507 K562_up done
+  [2/80] chr3:126133015 K562_up done
+  [3/80] chr21:42688929 K562_up done
+  [4/80] chr3:188947501 K562_up done
+  [5/80] chr12:64145429 K562_up done
+  [6/80] chr17:59107123 K562_up done
+  [7/80] chr14:104078122 K562_up done
+  [8/80] chr4:187671726 K562_up done
+  [9/80] chr3:9787022 K562_up done
+  [10/80] chr9:108854293 K562_up done
+  [11/80] chr3:5310713 K562_up done
+  [12/80] chr10:118627138 K562_up done
+  [13/80] chr11:134942391 K562_up done
+  [14/80] chr12:126663517 K562_up done
+  [15/80] chr16:72818646 K562_up done
+  [16/80] chr12:94849809 K562_up done
+  [17/80] chr7:151191711 K562_up done
+  [18/80] chr3:46756897 K562_up done
+  [19/80] chr5:133236871 K562_up done
+  [20/80] chr22:41666826 K562_up done
+  [21/80] chr9:133342164 K562_up done
+  [22/80] chr1:220813147 K562_up done
+  [23/80] chr17:19718996 K562_up done
+  [24/80] chr20:23421471 K562_up done
+  [25/80] chr4:122224506 K562_up done
+  [26/80] chr15:29127317 K562_up done
+  [27/80] chr10:77974589 K562_up done
+  [28/80] chr20:62572212 K562_up done
+  [29/80] chr5:141135189 K562_up done
+  [30/80] chr1:2132404 K562_up done
+  [31/80] chrX:152959068 GM12878_up done
+  [32/80] chr9:89603167 GM12878_up done
+  [33/80] chr10:11986791 GM12878_up done
+  [34/80] chr10:26882202 GM12878_up done
+  [35/80] chr3:172635800 GM12878_up done
+  [36/80] chr9:135412734 GM12878_up done
+  [37/80] chr1:245079221 GM12878_up done
+  [38/80] chr12:132687238 GM12878_up done
+  [39/80] chr4:182806532 GM12878_up done
+  [40/80] chr6:32235058 GM12878_up done
+  [41/80] chr22:18024616 GM12878_up done
+  [42/80] chr6:139051114 GM12878_up done
+  [43/80] chr17:36609361 GM12878_up done
+  [44/80] chr18:65206746 GM12878_up done
+  [45/80] chr6:119966699 GM12878_up done
+  [46/80] chr5:110757317 GM12878_up done
+  [47/80] chr2:152926053 GM12878_up done
+  [48/80] chr13:110616932 GM12878_up done
+  [49/80] chr8:22716249 GM12878_up done
+  [50/80] chr19:1513138 GM12878_up done
+  [51/80] chr19:4208946 GM12878_up done
+  [52/80] chr14:51441166 GM12878_up done
+  [53/80] chr14:86036092 GM12878_up done
+  [54/80] chr4:163107932 GM12878_up done
+  [55/80] chr12:76347230 GM12878_up done
+  [56/80] chr17:38673938 GM12878_up done
+  [57/80] chr2:124810339 GM12878_up done
+  [58/80] chr11:120953002 GM12878_up done
+  [59/80] chrX:118254804 GM12878_up done
+  [60/80] chr20:52083846 GM12878_up done
+  [61/80] chr3:9500713 shared done
+  [62/80] chr11:61385105 shared done
+  [63/80] chr8:56438020 shared done
+  [64/80] chr1:2046644 shared done
+  [65/80] chr11:116514093 shared done
+  [66/80] chr7:101743322 shared done
+  [67/80] chr9:93965986 shared done
+  [68/80] chr16:67326906 shared done
+  [69/80] chr18:46393430 shared done
+  [70/80] chr11:15819857 shared done
+  [71/80] chr20:48635970 shared done
+  [72/80] chr7:66837177 shared done
+  [73/80] chr6:161153098 shared done
+  [74/80] chr17:28381748 shared done
+  [75/80] chr9:137213825 shared done
+  [76/80] chr12:109927754 shared done
+  [77/80] chr16:21684404 shared done
+  [78/80] chr1:32893038 shared done
+  [79/80] chr1:31155473 shared done
+  [80/80] chr14:106186029 shared done
+  model_local_occ_vs_chip (expect +)               rho=0.27822315986872953 p=0.012458342243159566 n=80
+  model_window_dwell_vs_chip                       rho=0.2261134552273793 p=0.04371728002839714 n=80
+  motif_meth_vs_chip_on_simulated_set (expect -)   rho=-0.31214516468192094 p=0.004820847685980168 n=80
+  model_local_occ_vs_motif_meth (expect -)         rho=-0.7032381350340053 p=3.5129145527040433e-13 n=80
+Saved ctcf_anchored_scan.csv, ctcf_anchored_sim.csv, ctcf_anchored_summary.json
