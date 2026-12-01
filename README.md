@@ -6,7 +6,7 @@ The analyses drive a stochastic facilitated-diffusion model with ENCODE whole-ge
 
 ## Input data
 
-All inputs are public at the ENCODE portal (https://www.encodeproject.org) and are not stored here; the `fetch_encode_*.py` scripts download them.
+The inputs of the main analyses are public at the ENCODE portal (https://www.encodeproject.org) and are not stored here; the `fetch_encode_*.py` scripts download them. The scripts in `code/strengthening_kit/` also use public files from UCSC, JASPAR, Genome in a Bottle, dbSNP, GEO and ChIP-Atlas and the partially methylated domain annotation of Zhou et al. (2018), which they download themselves (see the README there).
 
 | Assay | K562 | GM12878 |
 | --- | --- | --- |
@@ -22,11 +22,12 @@ CTCF motif: JASPAR MA0139.1. Genome: GRCh38.
 ## Layout
 
 - `code/` scripts (table below)
-- `data/` Supplementary Data files S1-S18 (table below)
+- `code/strengthening_kit/` robustness, extension and demethylation analyses (Supplementary Section S1.6; README there)
+- `data/` Supplementary Data files S1-S19 (table below)
 - `data/summaries/` summary JSON files with every reported statistic
 - `data/extra/` panel definitions and per-promoter accessibility values
 - `logs/` unedited console output of the reported runs
-- `figures/` final figures (PNG 600 dpi and PDF; Figure 1 at higher resolution)
+- `figures/` final figures: PNG at 600 dpi at their printed size, and PDF
 - `figures/si_figures/`, `figures/publication_figures/` source data plotted in Supplementary Figures S1-S4 and S6; to redraw those figures run `python3 ../code/make_supp_figures.py` inside `figures/`
 
 ## Running
@@ -94,9 +95,10 @@ Put the scripts and the downloaded ENCODE files in one folder and run the script
 | S16 | `coverage_robustness_loci.csv` | Exact dwell times with every CpG and with >=5 or >=10 reads (Table S15) |
 | S17 | `ctcf_closed_form_sites.csv`, `closed_form_checks_summary.json` | Exact local occupancy at all 2,093 CTCF sites (Tables S15-S16) |
 | S18 | `ctcf_scale_sites.csv`, `ctcf_scale_profile.csv`, `ctcf_scale_summary.json` | CTCF scale profile: per-site differences at every half-width and the correlations (Figure 5, Table S17) |
+| S19 | `strengthening_kit_results.zip` | Robustness, extension and demethylation analyses: result files, per-site tables and console output (Section S1.6, Tables S18-S22) |
 
 ## Licence and citation
 
 MIT licence (see `LICENSE`). Please cite the article above; `CITATION.cff` holds the metadata Zenodo uses.
 
-Prepared 2026-11-30.
+Prepared 2026-12-01.

@@ -142,7 +142,7 @@ def figure_genes_vs_controls(d):
     lines = ["{} {}".format(r.locus, ordinal(stats.percentileofscore(ctl.dm, r.dm))) for r in order.itertuples()]
     ax.text(0.02, 0.98, "Gene percentiles\namong controls:\n" + "\n".join(lines), transform=ax.transAxes,
             ha="left", va="top", fontsize=5.8, color=BLUE, linespacing=1.05)
-    zero_line(ax)
+    ax.plot([0, 0], [0, top * 1.08], color=INK2, lw=0.6, zorder=1)   # zero line stops below the text
     frac = (ctl.dm < 0).mean()
     ax.text(0.98, 0.98, "K562 lower at\n{:.0f}% of controls".format(100 * frac), transform=ax.transAxes,
             ha="right", va="top", fontsize=6, color=INK)

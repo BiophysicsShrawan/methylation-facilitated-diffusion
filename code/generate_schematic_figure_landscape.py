@@ -6,7 +6,10 @@ Study-design figure (Figure 1), landscape layout.
      positions taken from genomewide_full_panel_results.csv (hg38).
 
 Usage:  python generate_schematic_figure_landscape.py genomewide_full_panel_results.csv [out_prefix]
-Writes  <out_prefix>.png (600 dpi), .pdf, .tiff
+Writes  <out_prefix>.png and .tiff at 600 dpi at the printed width (178 mm, 4204 px wide,
+        like Figures 2-5) and <out_prefix>.pdf (vector).
+The layout is drawn on a 12-in canvas and printed 178 mm wide (58%), so a font size of 8.6 here
+prints at 5.0 pt, the journal minimum; no text is set smaller than that.
 """
 import sys
 import numpy as np
@@ -73,7 +76,7 @@ for xc in xs_c:
     ax.plot([xc, xc], [-0.15, -0.62], color=cm(v), lw=2.0, solid_capstyle="butt")
     ax.plot(xc, -0.7, "o", ms=3.2, color=cm(v), mec="none")
 ax.text(50, -1.45, "CpG sites, shaded by measured methylation (ENCODE WGBS)", ha="center",
-        fontsize=8, color="#555", style="italic")
+        fontsize=8.6, color="#555", style="italic")
 
 def prot(xc, y=0.0):
     ax.plot(xc, y, "o", ms=10, mfc=BLUE, mec="white", mew=1.5, zorder=5)
@@ -133,7 +136,7 @@ for i, c in enumerate(order):
     bx.plot([i, i], [0, L], color="#B9B9C4", lw=11.5, solid_capstyle="round", zorder=1)
     bx.plot([i, i], [0, L], color="#E6E6EC", lw=9.5, solid_capstyle="round", zorder=1.1)
 bx.set_xlim(-0.9, n - 0.1); bx.set_ylim(268, -22)
-bx.set_xticks(range(n)); bx.set_xticklabels([c.replace("chr", "") for c in order], fontsize=8.5)
+bx.set_xticks(range(n)); bx.set_xticklabels([c.replace("chr", "") for c in order], fontsize=8.6)
 bx.set_ylabel("Position (Mb, hg38)")
 bx.set_xlabel("Chromosome")
 bx.set_yticks([0, 50, 100, 150, 200, 250])
@@ -159,13 +162,13 @@ for _, r in g.iterrows():
 h = []
 for t, (lab, mk, col) in TIERS.items():
     h.append(Line2D([], [], marker=mk, ls="", ms=6.5, mfc=col, mec="white", label=f"{lab} (n={counts.get(t, 0)})"))
-leg1 = bx.legend(handles=h, loc="lower right", bbox_to_anchor=(1.0, 0.0), ncol=1, frameon=True, fontsize=8.5,
+leg1 = bx.legend(handles=h, loc="lower right", bbox_to_anchor=(1.0, 0.0), ncol=1, frameon=True, fontsize=8.6,
           title="Control-locus class", title_fontsize=9, borderpad=0.8, framealpha=0.95, edgecolor="#DDD")
 
 bx.add_artist(leg1)
 gh = [Line2D([], [], marker="o", ls="", ms=9, mfc=GENE_COL[k], mec="white", label=k)
       for k in ["MYC", "SOCS1", "GAPDH", "ACTB", "CD19", "MPO"]]
-bx.legend(handles=gh, loc="lower right", bbox_to_anchor=(0.60, 0.0), ncol=2, frameon=True, fontsize=8.5,
+bx.legend(handles=gh, loc="lower right", bbox_to_anchor=(0.60, 0.0), ncol=2, frameon=True, fontsize=8.6,
           title="Named genes", title_fontsize=9, borderpad=0.8, framealpha=0.95, edgecolor="#DDD",
           labelspacing=0.6, columnspacing=1.4)
 
@@ -178,17 +181,17 @@ yy = np.arange(len(tiers))[::-1]
 cx.barh(yy, orig, color=[TIERS[t][2] for t in tiers], height=0.58, edgecolor="white")
 cx.barh(yy, ext, left=orig, color=[TIERS[t][2] for t in tiers], height=0.58, alpha=0.45, edgecolor="white")
 for y, o, e in zip(yy, orig, ext):
-    cx.text(o / 2, y, str(o), ha="center", va="center", color="white", fontsize=8, fontweight="bold")
-    cx.text(o + e / 2, y, str(e), ha="center", va="center", color="#222", fontsize=8)
+    cx.text(o / 2, y, str(o), ha="center", va="center", color="white", fontsize=8.6, fontweight="bold")
+    cx.text(o + e / 2, y, str(e), ha="center", va="center", color="#222", fontsize=8.6)
     cx.text(o + e + 2, y, str(o + e), ha="left", va="center", fontsize=9, fontweight="bold")
-cx.set_yticks(yy); cx.set_yticklabels(["Accessibility-\nanchored", "Promoter-\nanchored", "Blind\nrandom"], fontsize=8.5)
+cx.set_yticks(yy); cx.set_yticklabels(["Accessibility-\nanchored", "Promoter-\nanchored", "Blind\nrandom"], fontsize=8.6)
 cx.set_xlim(0, 100); cx.set_xlabel("Control loci")
 for s in ("top", "right"):
     cx.spines[s].set_visible(False)
 cx.tick_params(axis="y", length=0)
 cx.legend(handles=[plt.Rectangle((0, 0), 1, 1, fc="#777", ec="none", label=f"original 6 chr ({n_orig})"),
                    plt.Rectangle((0, 0), 1, 1, fc="#777", alpha=0.45, ec="none", label=f"added chr ({n_ext})")],
-          loc="center right", fontsize=7.5, frameon=False, bbox_to_anchor=(1.02, 0.30))
+          loc="center right", fontsize=8.6, frameon=False, bbox_to_anchor=(1.02, 0.30))
 
 # panel letters / titles
 def title(ax_, letter, text, dy=0.012):
@@ -199,6 +202,16 @@ title(ax, "A", "Facilitated-diffusion model on a methylation-derived energy land
 title(bx, "B", f"{n_genes} named genes + {n_ctrl} control loci chosen blind to gene identity, across {n_chr} chromosomes")
 title(cx, "C", "Panel composition")
 
-for ext_, kw in (("png", dict(dpi=1200)), ("pdf", {}), ("tiff", dict(dpi=1200))):
-    fig.savefig(f"{out}.{ext_}", facecolor="white", **kw)
+# Output at the printed size: 178 mm wide at 600 dpi (4204 px), the same as the other figures.
+# The 12-in canvas is rendered at 600 * 7.01 / 12 = 350.4 dpi, which gives exactly those pixels,
+# and the files are then tagged 600 dpi, so their physical size is the printed size.
+from PIL import Image
+PRINT_IN, DPI = 178 / 25.4, 600
+fig.savefig(f"{out}.png", dpi=DPI * PRINT_IN / fig.get_figwidth(), facecolor="white")
+fig.savefig(f"{out}.pdf", facecolor="white")                           # vector
+im = Image.open(f"{out}.png")
+im.load()
+im.save(f"{out}.png", dpi=(DPI, DPI))
+im.convert("RGB").save(f"{out}.tiff", dpi=(DPI, DPI), compression="tiff_lzw")
+print(f"{out}.png/.tiff: {im.size[0]} x {im.size[1]} px, {DPI} dpi = {im.size[0] / DPI * 25.4:.0f} mm wide; .pdf vector")
 print(f"{out}: {n_genes} genes + {n_ctrl} controls ({n_orig} original-6-chr + {n_ext} new) on {n_chr} chromosomes; tiers {counts}")
