@@ -96,9 +96,10 @@ Put the scripts and the downloaded ENCODE files in one folder and run the script
 | S17 | `ctcf_closed_form_sites.csv`, `closed_form_checks_summary.json` | Exact local occupancy at all 2,093 CTCF sites (Tables S15-S16) |
 | S18 | `ctcf_scale_sites.csv`, `ctcf_scale_profile.csv`, `ctcf_scale_summary.json` | CTCF scale profile: per-site differences at every half-width and the correlations (Figure 5, Table S17) |
 | S19 | `strengthening_kit_results.zip` | Robustness, extension and demethylation analyses: result files, per-site tables and console output (Section S1.6, Tables S18-S22) |
+| S20 | `reactivation_results.zip` | Reactivation test after demethylation: cohort summaries, model results, frozen-model checksums, figure data and console output (Section S1.7, Tables S23-S30, Figure 6); code in `code/reactivation_kit/` (steps R00-R14) and `code/make_fig_reactivation.py` |
 
 ## Licence and citation
 
 MIT licence (see `LICENSE`). Please cite the article above; `CITATION.cff` holds the metadata Zenodo uses.
 
-Prepared 2026-12-01.
+Prepared 2026-12-08.
