@@ -23,7 +23,7 @@ CTCF motif: JASPAR MA0139.1. Genome: GRCh38.
 
 - `code/` scripts (table below)
 - `code/strengthening_kit/` robustness, extension and demethylation analyses (Supplementary Section S1.6; README there)
-- `data/` Supplementary Data files S1-S19 (table below)
+- `data/` Supplementary Data files S1-S20 (table below)
 - `data/summaries/` summary JSON files with every reported statistic
 - `data/extra/` panel definitions and per-promoter accessibility values
 - `logs/` unedited console output of the reported runs
