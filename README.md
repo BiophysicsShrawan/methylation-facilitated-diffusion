@@ -1,6 +1,8 @@
 # Code and data: methylation-driven facilitated diffusion tested against genome-scale data
 
-Code, per-locus results and console logs for Choudhary S.K. and Bhattacherjee A., "What genome-scale methylation data can and cannot test in facilitated-diffusion models of transcription-factor search" (submitted to NAR Genomics and Bioinformatics).
+Code, per-locus results and console logs for Choudhary S.K. and Bhattacherjee A., "Limits of inferring transcription-factor search kinetics from genome-wide DNA methylation and occupancy data" (submitted to NAR Genomics and Bioinformatics).
+
+Archived version: https://doi.org/10.5281/zenodo.24964151. Repository: https://github.com/BiophysicsShrawan/methylation-facilitated-diffusion.
 
 The analyses drive a stochastic facilitated-diffusion model with ENCODE whole-genome bisulfite sequencing data from K562 and GM12878 cells at six gene promoters and 178 blind control loci, and test it against chromatin accessibility and CTCF occupancy. Because the model obeys detailed balance, its dwell time, bound fraction and local occupancy also have exact closed forms (Supplementary Section S1.5), which `closed_form_checks.py`, `ctcf_scale_followup.py` and `meanfield_and_sparse.py` compute.
 
@@ -59,17 +61,17 @@ Put the scripts and the downloaded ENCODE files in one folder and run the script
 | `accessibility_v2.py` | Fold-change accessibility tests and positive control (Table S11) |
 | `ctcf_anchored_panel.py` | CTCF-site panel and positive control (Table S14) |
 | `closed_form_checks.py` | Read-depth filters and exact CTCF occupancy at all sites (Tables S15-S16) |
-| `ctcf_scale_followup.py` | CTCF scale profile and partial correlations; Figure 5 and Table S17 |
+| `ctcf_scale_followup.py` | CTCF scale profile and partial correlations; Figure 4 and Table S17 |
 | `add_mannwhitney_robustness.py` | Welch vs Mann-Whitney (Table S9) |
 | `full_panel_parameter_sensitivity.py` | Full-panel parameter sweep (Table S7) |
 | `bh_fdr.py` | Benjamini-Hochberg correction of the superseded tests (Table S6) |
 | `generate_schematic_figure_landscape.py` | Figure 1 |
-| `make_figures_v3.py` | Figures 2, 3 and S5; confidence intervals of Table S14 |
-| `generate_validation_figures.py` | Figure 4 (accessibility) |
+| `make_figures_v3.py` | Figures 2, 5 and S5; confidence intervals of Table S14 |
+| `generate_validation_figures.py` | Figure 6 (accessibility) |
 | `make_supp_figures.py` | Figures S1-S4 and S6 at 600 dpi, from the source data in figures/si_figures and figures/publication_figures |
 | `generate_publication_figures.py` | Source data for Figure S6 (figures/publication_figures) |
 | `generate_si_figures.py` | Source data for Figures S1-S4 (figures/si_figures) |
-| `generate_fig6.py` | Superseded genome-wide figure (now Figure 2C) |
+| `generate_fig6.py` | Superseded genome-wide figure (now Figure 5C) |
 | `make_supp_tables.py` | Tables S8-S10 |
 | `make_supp_tables_v2.py` | Tables S11-S14 |
 
@@ -86,17 +88,17 @@ Put the scripts and the downloaded ENCODE files in one folder and run the script
 | S7 | `ctcf_validation_summary.json` | Superseded general-panel CTCF correlations (Table S6) |
 | S8 | `full_panel_parameter_sensitivity.json` | 53-locus parameter sweep (Table S7) |
 | S9 | `multi_locus_mannwhitney_robustness.csv` | Welch and Mann-Whitney p-values, 53 loci (Table S9) |
-| S10 | `genomewide_full_panel_results.csv` | All 184 loci (Figure 2, Table S10) |
-| S11 | `meanfield_exact.csv` | Closed-form dwell times on both landscapes, 184 loci (Figures 2C, 3, S5) |
+| S10 | `genomewide_full_panel_results.csv` | All 184 loci (Figure 5, Table S10) |
+| S11 | `meanfield_exact.csv` | Closed-form dwell times on both landscapes, 184 loci (Figures 2, 5C, S5) |
 | S12 | `perworker_interp_locus_summary.csv`, `perworker_sparse_locus_summary.csv` | Per-locus dwell-time differences with 95% CIs on both landscapes (Table S12) |
-| S13 | `accessibility_v2_tests.csv`, `accessibility_v2_summary.json`, `followup_window_scale.csv` | Accessibility tests, positive control, window scale (Figure 4, Table S11) |
+| S13 | `accessibility_v2_tests.csv`, `accessibility_v2_summary.json`, `followup_window_scale.csv` | Accessibility tests, positive control, window scale (Figure 6, Table S11) |
 | S14 | `wgbs_replicates_locus.csv`, `followup_replicate_tau.csv` | WGBS replicate analysis (Table S13) |
 | S15 | `ctcf_anchored_scan.csv`, `ctcf_anchored_sim.csv` | CTCF-site scan and simulations (Table S14) |
 | S16 | `coverage_robustness_loci.csv` | Exact dwell times with every CpG and with >=5 or >=10 reads (Table S15) |
 | S17 | `ctcf_closed_form_sites.csv`, `closed_form_checks_summary.json` | Exact local occupancy at all 2,093 CTCF sites (Tables S15-S16) |
-| S18 | `ctcf_scale_sites.csv`, `ctcf_scale_profile.csv`, `ctcf_scale_summary.json` | CTCF scale profile: per-site differences at every half-width and the correlations (Figure 5, Table S17) |
+| S18 | `ctcf_scale_sites.csv`, `ctcf_scale_profile.csv`, `ctcf_scale_summary.json` | CTCF scale profile: per-site differences at every half-width and the correlations (Figure 4, Table S17) |
 | S19 | `strengthening_kit_results.zip` | Robustness, extension and demethylation analyses: result files, per-site tables and console output (Section S1.6, Tables S18-S22) |
-| S20 | `reactivation_results.zip` | Reactivation test after demethylation: cohort summaries, model results, frozen-model checksums, figure data and console output (Section S1.7, Tables S23-S30, Figure 6); code in `code/reactivation_kit/` (steps R00-R14) and `code/make_fig_reactivation.py` |
+| S20 | `reactivation_results.zip` | Reactivation test after demethylation: cohort summaries, model results, frozen-model checksums, figure data and console output (Section S1.7, Tables S23-S30, Figure 3); code in `code/reactivation_kit/` (steps R00-R14) and `code/make_fig_reactivation.py` |
 
 ## Licence and citation
 

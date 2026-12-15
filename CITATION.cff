@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the article."
-title: "Code and data for: What genome-scale methylation data can and cannot test in facilitated-diffusion models of transcription-factor search"
+title: "Code and data for: Limits of inferring transcription-factor search kinetics from genome-wide DNA methylation and occupancy data"
 authors:
   - family-names: Choudhary
     given-names: Shrawan Kumar
@@ -10,4 +10,6 @@ authors:
     affiliation: "School of Computational and Integrative Sciences, Jawaharlal Nehru University, New Delhi, India"
 license: MIT
 version: "1.0"
-date-released: "2026-12-01"
+date-released: "2026-12-15"
+doi: 10.5281/zenodo.24964151
+repository-code: "https://github.com/BiophysicsShrawan/methylation-facilitated-diffusion"
